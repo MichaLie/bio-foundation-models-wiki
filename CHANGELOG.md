@@ -2,6 +2,26 @@
 
 All notable public changes to this resource are documented here.
 
+## 2.5.0 — 2026-12-04
+
+- Added 55 models, platforms and benchmarks (42 from this cycle's discovery
+  lanes, 13 from a second review of November's discovery leads) and promoted
+  8 previously held records, taking the displayed catalog to 601. Every
+  addition and promotion passed a separate review agent instructed to refute
+  it. Some are established resources the index lacked (e.g. ANI, μSAM,
+  ProteinWorkshop, DGEB, SELFIES-TED).
+- Re-reviewed all 77 held records (7 promoted, 1 split, 2 retired) and all 93
+  November leads; 110 candidates are now under review, each with a stated
+  condition.
+- Corrected 20 existing records: new versions (ESMFold2.1, K-Fold 1.2, Rosetta
+  Foundry 1.0, UBio-MolFM V1.5, CodonFM-Encodon 5B), access and licence wording
+  (Cell-DINO weights are non-commercial and request-gated; MGM2 code is now
+  MIT; OMNI's remaining weights are CC BY-NC-ND 4.0 behind an access request),
+  journal versions, and moved or broken links.
+- Recorded method, coverage limits and every decision in
+  `evidence/DISCOVERY_AUDIT_2026-12-04.md` and `evidence/refresh-2026-12-04/`.
+- Set the immutable release reference after owner review and publication authorization.
+
 ## 2.4.0 — 2026-11-06
 
 - Added 52 models, platforms and benchmarks (41 from this cycle's discovery
