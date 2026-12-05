@@ -1,0 +1,1716 @@
+{
+ "checked": "2026-12-05",
+ "note": "Hugging Face answered most audit requests with 429 (restricted); every non-reachable Hugging Face URL was re-checked through the Hub API (repository-level status). Network and HTTP errors were re-fetched with curl.",
+ "results": [
+  {
+   "url": "https://huggingface.co/AIRI-Institute/moderngena-base",
+   "repo": "models/AIRI-Institute/moderngena-base",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/Acellera/AceFF-2-RESP-1",
+   "repo": "models/Acellera/AceFF-2-RESP-1",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/Acellera/AceFF-2.0",
+   "repo": "models/Acellera/AceFF-2.0",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/Bitbol-Lab/ProteomeLM-ess",
+   "repo": "models/Bitbol-Lab/ProteomeLM-ess",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/BoHuangLab/CELL-FM",
+   "repo": "models/BoHuangLab/CELL-FM",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/DOEJGI/genomeocean-moe-8x2.4b-upcycled-from-4b",
+   "repo": "models/DOEJGI/genomeocean-moe-8x2.4b-upcycled-from-4b",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/DeepChem/MoLFormer-c3-1.1B",
+   "repo": "models/DeepChem/MoLFormer-c3-1.1B",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/Deku21/RegFM",
+   "repo": "models/Deku21/RegFM",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/Exscientia/IgT5",
+   "repo": "models/Exscientia/IgT5",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/QizhiPei/BioMatrix-4B-SFT",
+   "repo": "models/QizhiPei/BioMatrix-4B-SFT",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/Rainy-fog/CerS-Path",
+   "repo": "models/Rainy-fog/CerS-Path",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/RamonK/DistillPath-IS16-HOpt0",
+   "repo": "models/RamonK/DistillPath-IS16-HOpt0",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/RamonK/DistillPath-KS16-UNI2h",
+   "repo": "models/RamonK/DistillPath-KS16-UNI2h",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/RamonK/DistillPath-KS16-Virchow2",
+   "repo": "models/RamonK/DistillPath-KS16-Virchow2",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/Rostlab",
+   "recheck": "not a repo URL"
+  },
+  {
+   "url": "https://huggingface.co/SII-GAIR-NLP/RIBOSPAN-10K-15",
+   "repo": "models/SII-GAIR-NLP/RIBOSPAN-10K-15",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/SII-GAIR-NLP/RIBOSPAN-1K-15",
+   "repo": "models/SII-GAIR-NLP/RIBOSPAN-1K-15",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/SII-GAIR-NLP/RIBOSPAN-1K-40",
+   "repo": "models/SII-GAIR-NLP/RIBOSPAN-1K-40",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/SII-GAIR-NLP/RIBOSPAN-FM/blob/main/LICENSE",
+   "repo": "models/SII-GAIR-NLP/RIBOSPAN-FM",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/SUM0N/Lemon",
+   "repo": "models/SUM0N/Lemon",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/SchwallerGroup/CheMatE-v0",
+   "repo": "models/SchwallerGroup/CheMatE-v0",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/SchwallerGroup/CheMatE-v0-MLM",
+   "repo": "models/SchwallerGroup/CheMatE-v0-MLM",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/ScientaLab/eva-rna",
+   "repo": "models/ScientaLab/eva-rna",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/SeonghwanSeo/atlasfold-260703",
+   "repo": "models/SeonghwanSeo/atlasfold-260703",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/SeonghwanSeo/atlasfold-m-260725",
+   "repo": "models/SeonghwanSeo/atlasfold-m-260725",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/SeonghwanSeo/atlaslm-3b-base",
+   "repo": "models/SeonghwanSeo/atlaslm-3b-base",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/Soilytix/LOAM-100M",
+   "repo": "models/Soilytix/LOAM-100M",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/Soilytix/LOAM-25M",
+   "repo": "models/Soilytix/LOAM-25M",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/Soilytix/LOAM-340M",
+   "repo": "models/Soilytix/LOAM-340M",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/Soilytix/LOAM-624M",
+   "repo": "models/Soilytix/LOAM-624M",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/Soilytix/LOAM-624M/blob/main/LICENSE",
+   "repo": "models/Soilytix/LOAM-624M",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/SophontAI/OpenMidnight",
+   "repo": "models/SophontAI/OpenMidnight",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/THGLab/ECENet-1.7M-SPICE",
+   "repo": "models/THGLab/ECENet-1.7M-SPICE",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/THGLab/ECENet-4.8M-SPICE",
+   "repo": "models/THGLab/ECENet-4.8M-SPICE",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/The-Institute-for-AI-Molecular-Design/ODesign",
+   "repo": "models/The-Institute-for-AI-Molecular-Design/ODesign",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/WeiHua/OmniBioTE",
+   "repo": "models/WeiHua/OmniBioTE",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/YifengJiao/ChromFound",
+   "repo": "models/YifengJiao/ChromFound",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/YusenWithR/PhaGen",
+   "repo": "models/YusenWithR/PhaGen",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/ZYMScott/mRNA-GPT-archaea",
+   "repo": "models/ZYMScott/mRNA-GPT-archaea",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/ZYMScott/mRNA-GPT-bacteria",
+   "repo": "models/ZYMScott/mRNA-GPT-bacteria",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/ZYMScott/mRNA-GPT-eukaryote",
+   "repo": "models/ZYMScott/mRNA-GPT-eukaryote",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/Zatom-AI/Zatom-1",
+   "repo": "models/Zatom-AI/Zatom-1",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/Zatom-AI/Zatom-2",
+   "repo": "models/Zatom-AI/Zatom-2",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/ZhejiangLab/OneGenome-Rice",
+   "repo": "models/ZhejiangLab/OneGenome-Rice",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/Ziyao1010/LIMBER",
+   "repo": "models/Ziyao1010/LIMBER",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/ajy112/Suiren-Base",
+   "repo": "models/ajy112/Suiren-Base",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/aliceblondel/LEMON",
+   "repo": "models/aliceblondel/LEMON",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/arcinstitute/SE-600M",
+   "repo": "models/arcinstitute/SE-600M",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/arcinstitute/bolero-models",
+   "repo": "models/arcinstitute/bolero-models",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/athanzli/MicroGlot",
+   "repo": "models/athanzli/MicroGlot",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/athanzli/MicroGlot/blob/main/LICENSE",
+   "repo": "models/athanzli/MicroGlot",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/atom-jepa/atom-jepa",
+   "repo": "models/atom-jepa/atom-jepa",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/atombio/mrnautilus",
+   "repo": "models/atombio/mrnautilus",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/aurekaresearch/OpenDDE",
+   "repo": "models/aurekaresearch/OpenDDE",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/biohub",
+   "recheck": "not a repo URL"
+  },
+  {
+   "url": "https://huggingface.co/biohub/ESMFold2",
+   "repo": "models/biohub/ESMFold2",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/biohub/ESMFold2.1",
+   "repo": "models/biohub/ESMFold2.1",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/biohub/ESMFold2.1-Fast",
+   "repo": "models/biohub/ESMFold2.1-Fast",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/biohub/esm2_t33_650M_UR50D",
+   "repo": "models/biohub/esm2_t33_650M_UR50D",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/biohub/esm3-sm-open-v1",
+   "repo": "models/biohub/esm3-sm-open-v1",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/biomap-research/ProteinSage",
+   "repo": "models/biomap-research/ProteinSage",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/biomap-research/xtrimopglm-1b-mlm",
+   "repo": "models/biomap-research/xtrimopglm-1b-mlm",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/bioptimus/H-optimus-0",
+   "repo": "models/bioptimus/H-optimus-0",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/bioptimus/H-optimus-1",
+   "repo": "models/bioptimus/H-optimus-1",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/bjing-mit/promera",
+   "repo": "models/bjing-mit/promera",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/boltzgen/boltzgen-1",
+   "repo": "models/boltzgen/boltzgen-1",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/bryocad/BryoCAD-Large",
+   "repo": "models/bryocad/BryoCAD-Large",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/bryocad/BryoCAD-Small",
+   "repo": "models/bryocad/BryoCAD-Small",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/bryocad/BryoCAD-Small-ATAC-Mpolymorpha-Ctrl-LoRA",
+   "repo": "models/bryocad/BryoCAD-Small-ATAC-Mpolymorpha-Ctrl-LoRA",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/bryocad/GeneCAD-BryoCAD-Small-4bryo",
+   "repo": "models/bryocad/GeneCAD-BryoCAD-Small-4bryo",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/bunnelab/virtues-m2",
+   "repo": "models/bunnelab/virtues-m2",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/caithmac/GRASP",
+   "repo": "models/caithmac/GRASP",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/chaidiscovery/chai-1",
+   "repo": "models/chaidiscovery/chai-1",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/chandar-lab/NovoMolGen_157M_SMILES_AtomWise",
+   "repo": "models/chandar-lab/NovoMolGen_157M_SMILES_AtomWise",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/chandar-lab/recamplify",
+   "repo": "models/chandar-lab/recamplify",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/charlesnovak/InstructPro2",
+   "repo": "models/charlesnovak/InstructPro2",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/collections/AI4PD/protgpt3-family",
+   "repo": "models/collections/AI4PD",
+   "hub_api_status": 200,
+   "hub_api_url": "https://huggingface.co/api/collections/AI4PD/protgpt3-family"
+  },
+  {
+   "url": "https://huggingface.co/collections/Aignostics/rudolfv-2",
+   "repo": "models/collections/Aignostics",
+   "hub_api_status": 200,
+   "hub_api_url": "https://huggingface.co/api/collections/Aignostics/rudolfv-2"
+  },
+  {
+   "url": "https://huggingface.co/collections/Genentech/grelu-model-zoo",
+   "repo": "models/collections/Genentech",
+   "hub_api_status": 200,
+   "hub_api_url": "https://huggingface.co/api/collections/Genentech/grelu-model-zoo"
+  },
+  {
+   "url": "https://huggingface.co/collections/Hanlard/protscribe-9b-protein-design-6b10f41faeef5d8f199d549d",
+   "repo": "models/collections/Hanlard",
+   "hub_api_status": 200,
+   "hub_api_url": "https://huggingface.co/api/collections/Hanlard/protscribe-9b-protein-design-6b10f41faeef5d8f199d549d"
+  },
+  {
+   "url": "https://huggingface.co/collections/InstaDeepAI/nucleotide-transformer-v3-6ab15d5afd21c2a62b45117e",
+   "repo": "models/collections/InstaDeepAI",
+   "hub_api_status": 200,
+   "hub_api_url": "https://huggingface.co/api/collections/InstaDeepAI/nucleotide-transformer-v3-6ab15d5afd21c2a62b45117e"
+  },
+  {
+   "url": "https://huggingface.co/collections/LucaGroup/lucaone",
+   "repo": "models/collections/LucaGroup",
+   "hub_api_status": 200,
+   "hub_api_url": "https://huggingface.co/api/collections/LucaGroup/lucaone"
+  },
+  {
+   "url": "https://huggingface.co/collections/RamonK/distillpath-6a7dd53de74663a73cde73b4",
+   "repo": "models/collections/RamonK",
+   "hub_api_status": 200,
+   "hub_api_url": "https://huggingface.co/api/collections/RamonK/distillpath-6a7dd53de74663a73cde73b4"
+  },
+  {
+   "url": "https://huggingface.co/collections/Soilytix/loam",
+   "repo": "models/collections/Soilytix",
+   "hub_api_status": 200,
+   "hub_api_url": "https://huggingface.co/api/collections/Soilytix/loam"
+  },
+  {
+   "url": "https://huggingface.co/collections/appliedscientific/vcbench-v100-single-cell-foundation-model-benchmark",
+   "repo": "models/collections/appliedscientific",
+   "hub_api_status": 200,
+   "hub_api_url": "https://huggingface.co/api/collections/appliedscientific/vcbench-v100-single-cell-foundation-model-benchmark"
+  },
+  {
+   "url": "https://huggingface.co/collections/chandar-lab/novomolgen-681bce8b0e73b5dc7a3b0ff1",
+   "repo": "models/collections/chandar-lab",
+   "hub_api_status": 200,
+   "hub_api_url": "https://huggingface.co/api/collections/chandar-lab/novomolgen-681bce8b0e73b5dc7a3b0ff1"
+  },
+  {
+   "url": "https://huggingface.co/collections/google/alphagenome",
+   "repo": "models/collections/google",
+   "hub_api_status": 200,
+   "hub_api_url": "https://huggingface.co/api/collections/google/alphagenome"
+  },
+  {
+   "url": "https://huggingface.co/collections/kaist-ai-bio/k-fold",
+   "repo": "models/collections/kaist-ai-bio",
+   "hub_api_status": 200,
+   "hub_api_url": "https://huggingface.co/api/collections/kaist-ai-bio/k-fold"
+  },
+  {
+   "url": "https://huggingface.co/collections/kuleshov-group/plantcad2-67e437e241a382671371a572",
+   "repo": "models/collections/kuleshov-group",
+   "hub_api_status": 200,
+   "hub_api_url": "https://huggingface.co/api/collections/kuleshov-group/plantcad2-67e437e241a382671371a572"
+  },
+  {
+   "url": "https://huggingface.co/collections/morrislab/mrnabench-6825747c0b9253c3226078d9",
+   "repo": "models/collections/morrislab",
+   "hub_api_status": 200,
+   "hub_api_url": "https://huggingface.co/api/collections/morrislab/mrnabench-6825747c0b9253c3226078d9"
+  },
+  {
+   "url": "https://huggingface.co/collections/nvidia/codonfm",
+   "repo": "models/collections/nvidia",
+   "hub_api_status": 200,
+   "hub_api_url": "https://huggingface.co/api/collections/nvidia/codonfm"
+  },
+  {
+   "url": "https://huggingface.co/collections/sofieneb/omni-models",
+   "repo": "models/collections/sofieneb",
+   "hub_api_status": 200,
+   "hub_api_url": "https://huggingface.co/api/collections/sofieneb/omni-models"
+  },
+  {
+   "url": "https://huggingface.co/collections/wanglab/bioreason-pro",
+   "repo": "models/collections/wanglab",
+   "hub_api_status": 200,
+   "hub_api_url": "https://huggingface.co/api/collections/wanglab/bioreason-pro"
+  },
+  {
+   "url": "https://huggingface.co/ctheodoris/Geneformer",
+   "repo": "models/ctheodoris/Geneformer",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/cuhkaih/rnafm",
+   "repo": "models/cuhkaih/rnafm",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/darlednik/LDARNet-110M",
+   "repo": "models/darlednik/LDARNet-110M",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/darlednik/LDARNet-2M",
+   "repo": "models/darlednik/LDARNet-2M",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/databio/atacformer-base-hg38",
+   "repo": "models/databio/atacformer-base-hg38",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/GENTEL-Lab/AlphaEnzyme-data",
+   "repo": "datasets/GENTEL-Lab/AlphaEnzyme-data",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/HFMI-PROFOUND/BILBY-PRO",
+   "repo": "datasets/HFMI-PROFOUND/BILBY-PRO",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/IQuestLab/UBio-Protein26",
+   "repo": "datasets/IQuestLab/UBio-Protein26",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/InstaDeepAI/InstaNovo",
+   "repo": "datasets/InstaDeepAI/InstaNovo",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/InstaDeepAI/InstaNovo-FM-embeddings",
+   "repo": "datasets/InstaDeepAI/InstaNovo-FM-embeddings",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/InstaDeepAI/NTv3_benchmark_dataset_revised",
+   "repo": "datasets/InstaDeepAI/NTv3_benchmark_dataset_revised",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/MahmoodLab/Patho-Bench",
+   "repo": "datasets/MahmoodLab/Patho-Bench",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/MahmoodLab/hest",
+   "repo": "datasets/MahmoodLab/hest",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/MahmoodLab/hest-bench",
+   "repo": "datasets/MahmoodLab/hest-bench",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/NickDST/EMBER-data",
+   "repo": "datasets/NickDST/EMBER-data",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/ProteinGym/ProteinGym2.0",
+   "repo": "datasets/ProteinGym/ProteinGym2.0",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/YDXX/ViroBench",
+   "repo": "datasets/YDXX/ViroBench",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/alicemkyn/PRISM-embeddings",
+   "repo": "datasets/alicemkyn/PRISM-embeddings",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/arcinstitute/bolero-data",
+   "repo": "datasets/arcinstitute/bolero-data",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/binchenlab/InsilicoCell",
+   "repo": "datasets/binchenlab/InsilicoCell",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/charlesnovak/InstructPro2Bench",
+   "repo": "datasets/charlesnovak/InstructPro2Bench",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/darlednik/geneb-tasks",
+   "repo": "datasets/darlednik/geneb-tasks",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/dnagpt/omnigene4-cpt-corpus",
+   "repo": "datasets/dnagpt/omnigene4-cpt-corpus",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/dsadd4/UltraMSdata",
+   "repo": "datasets/dsadd4/UltraMSdata",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/gagneurlab/ukbbgym",
+   "repo": "datasets/gagneurlab/ukbbgym",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/genbio-ai/tissue-downstream-tasks",
+   "repo": "datasets/genbio-ai/tissue-downstream-tasks",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/gnikesh/FunDLM-1024bp",
+   "repo": "datasets/gnikesh/FunDLM-1024bp",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/jheuschkel/clustered-cds-dataset",
+   "repo": "datasets/jheuschkel/clustered-cds-dataset",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/jleechung/prompteina-data",
+   "repo": "datasets/jleechung/prompteina-data",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/jxliu2/idiom-db",
+   "repo": "datasets/jxliu2/idiom-db",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/living-models/Botanic1-pretraining",
+   "repo": "datasets/living-models/Botanic1-pretraining",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/marin-dna/genomes-v5-genome_set-animals-intervals-v5_255_128",
+   "repo": "datasets/marin-dna/genomes-v5-genome_set-animals-intervals-v5_255_128",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/marin-dna/zoonomia-v1-v3_ccre_non_promoter",
+   "repo": "datasets/marin-dna/zoonomia-v1-v3_ccre_non_promoter",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/nvidia/RFD4-Proteina",
+   "repo": "datasets/nvidia/RFD4-Proteina",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/polymathic-ai/LORE-examples",
+   "repo": "datasets/polymathic-ai/LORE-examples",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/roman-bushuiev/GeMS",
+   "repo": "datasets/roman-bushuiev/GeMS",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/tattabio/OMG",
+   "repo": "datasets/tattabio/OMG",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/tattabio/ec_classification",
+   "repo": "datasets/tattabio/ec_classification",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/tonynzh/RigidSSL",
+   "repo": "datasets/tonynzh/RigidSSL",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/xiangyguo/scOntoFM-pretrain-corpus",
+   "repo": "datasets/xiangyguo/scOntoFM-pretrain-corpus",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/yhsure/BEND2",
+   "repo": "datasets/yhsure/BEND2",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/datasets/yongchand/PRETZEL",
+   "repo": "datasets/yongchand/PRETZEL",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/deepmodelingcommunity/DPA4-OMol",
+   "repo": "models/deepmodelingcommunity/DPA4-OMol",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/deepmodelingcommunity/DPA4C-OMol",
+   "repo": "models/deepmodelingcommunity/DPA4C-OMol",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/dinghhhhhhhhhhhhhhh/CPDD-147M",
+   "repo": "models/dinghhhhhhhhhhhhhhh/CPDD-147M",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/dinghhhhhhhhhhhhhhh/CreatiPhage-1.5",
+   "repo": "models/dinghhhhhhhhhhhhhhh/CreatiPhage-1.5",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/dinghhhhhhhhhhhhhhh/CreatiPhage-1.6-300M",
+   "repo": "models/dinghhhhhhhhhhhhhhh/CreatiPhage-1.6-300M",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/dinghhhhhhhhhhhhhhh/CreatiPhage-145M",
+   "repo": "models/dinghhhhhhhhhhhhhhh/CreatiPhage-145M",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/dnagpt/OmniGene-4-CPT-v2-merged",
+   "repo": "models/dnagpt/OmniGene-4-CPT-v2-merged",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/dnagpt/OmniGene-4-MM-LoRA",
+   "repo": "models/dnagpt/OmniGene-4-MM-LoRA",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/dnagpt/OmniGene-4-MM-merged",
+   "repo": "models/dnagpt/OmniGene-4-MM-merged",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/dnagpt/OmniGene-4-SFT-v5-merged",
+   "repo": "models/dnagpt/OmniGene-4-SFT-v5-merged",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/dsadd4/UltraMS-Search",
+   "repo": "models/dsadd4/UltraMS-Search",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/dsadd4/UltraMS-Unsupervised",
+   "repo": "models/dsadd4/UltraMS-Unsupervised",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/elonlit/GeneJEPA",
+   "repo": "models/elonlit/GeneJEPA",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/eshasadia/C-LiTE",
+   "repo": "models/eshasadia/C-LiTE",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/facebook/UMA",
+   "repo": "models/facebook/UMA",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/fengb/BioKinema",
+   "repo": "models/fengb/BioKinema",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/fennol-tools/FeNNix-Bio1",
+   "repo": "models/fennol-tools/FeNNix-Bio1",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/futurehouse/ether0",
+   "repo": "models/futurehouse/ether0",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/gbrixi/minerva-mlm",
+   "repo": "models/gbrixi/minerva-mlm",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/gbrixi/minerva-mlm-8k",
+   "repo": "models/gbrixi/minerva-mlm-8k",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/genbio-ai",
+   "recheck": "not a repo URL"
+  },
+  {
+   "url": "https://huggingface.co/genbio-ai/GB.Cell-10M",
+   "repo": "models/genbio-ai/GB.Cell-10M",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/genbio-ai/GB.Cell-10M/blob/main/LICENSE",
+   "repo": "models/genbio-ai/GB.Cell-10M",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/genbio-ai/GB.DNA-7B",
+   "repo": "models/genbio-ai/GB.DNA-7B",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/genbio-ai/GB.DNA-7B/blob/main/LICENSE",
+   "repo": "models/genbio-ai/GB.DNA-7B",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/genbio-ai/GB.Protein-16B",
+   "repo": "models/genbio-ai/GB.Protein-16B",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/genbio-ai/GB.RNA-1.6B",
+   "repo": "models/genbio-ai/GB.RNA-1.6B",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/genbio-ai/GB.Tissue-3M",
+   "repo": "models/genbio-ai/GB.Tissue-3M",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/genbio-ai/GB.Tissue-60M",
+   "repo": "models/genbio-ai/GB.Tissue-60M",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/genbio-ai/genbio-pathfm",
+   "repo": "models/genbio-ai/genbio-pathfm",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/genbio-ai/scFoundation",
+   "repo": "models/genbio-ai/scFoundation",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/genesisml/decaf",
+   "repo": "models/genesisml/decaf",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/gnikesh/FunDLM-Medium-1024bp",
+   "repo": "models/gnikesh/FunDLM-Medium-1024bp",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/gnikesh/FunDLM-Small-1024bp",
+   "repo": "models/gnikesh/FunDLM-Small-1024bp",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/google/alphagenome-all-folds",
+   "repo": "models/google/alphagenome-all-folds",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/google/gemma-4-26B-A4B-it",
+   "repo": "models/google/gemma-4-26B-A4B-it",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/google/path-foundation",
+   "repo": "models/google/path-foundation",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/google/txgemma-9b-chat",
+   "repo": "models/google/txgemma-9b-chat",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/guangzhaocs/Brieno",
+   "repo": "models/guangzhaocs/Brieno",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/helical-ai/helix-mRNA",
+   "repo": "models/helical-ai/helix-mRNA",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/helical-ai/mamba2-mRNA",
+   "repo": "models/helical-ai/mamba2-mRNA",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/heqin-zhu/structRFM",
+   "repo": "models/heqin-zhu/structRFM",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/ibm-research/MoLFormer-XL-both-10pct",
+   "repo": "models/ibm-research/MoLFormer-XL-both-10pct",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/ibm-research/biomed.dna.ref.modernbert.113m.v1",
+   "repo": "models/ibm-research/biomed.dna.ref.modernbert.113m.v1",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/ibm-research/biomed.dna.snp.modernbert.113m.v1",
+   "repo": "models/ibm-research/biomed.dna.snp.modernbert.113m.v1",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/ibm-research/biomed.omics.bl.sm.ma-ted-458m",
+   "repo": "models/ibm-research/biomed.omics.bl.sm.ma-ted-458m",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/ibm-research/biomed.rna.bert.110m.wced.multitask.v1",
+   "repo": "models/ibm-research/biomed.rna.bert.110m.wced.multitask.v1",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/ibm-research/biomed.rna.llama.47m.wced.multitask.v1",
+   "repo": "models/ibm-research/biomed.rna.llama.47m.wced.multitask.v1",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/ibm-research/materials.mhg-ged",
+   "repo": "models/ibm-research/materials.mhg-ged",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/ibm-research/materials.selfies-ted",
+   "repo": "models/ibm-research/materials.selfies-ted",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/ibm-research/materials.selfies-ted2m",
+   "repo": "models/ibm-research/materials.selfies-ted2m",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/ibm-research/materials.smi-ted",
+   "repo": "models/ibm-research/materials.smi-ted",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/ibm-research/materials.smi_ssed",
+   "repo": "models/ibm-research/materials.smi_ssed",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/ingenix/Thalamus-Reasoning-9B",
+   "repo": "models/ingenix/Thalamus-Reasoning-9B",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/insilicomedicine/nach0_base",
+   "repo": "models/insilicomedicine/nach0_base",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/insilicomedicine/nach0_large",
+   "repo": "models/insilicomedicine/nach0_large",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/isayevlab/aimnet2-rxn",
+   "repo": "models/isayevlab/aimnet2-rxn",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/isayevlab/aimnet2-wb97m-d3",
+   "repo": "models/isayevlab/aimnet2-wb97m-d3",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/jheuschkel/SynCodonLM",
+   "repo": "models/jheuschkel/SynCodonLM",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/jheuschkel/SynCodonLM-V2",
+   "repo": "models/jheuschkel/SynCodonLM-V2",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/jheuschkel/SynCodonLM-V2-NoTokenType",
+   "repo": "models/jheuschkel/SynCodonLM-V2-NoTokenType",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/jinyuan22/ProGen2-base",
+   "repo": "models/jinyuan22/ProGen2-base",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/jleechung/prompteina",
+   "repo": "models/jleechung/prompteina",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/jlu-wsj/scRep",
+   "repo": "models/jlu-wsj/scRep",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/johahi/neurips-scooby",
+   "repo": "models/johahi/neurips-scooby",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/johahi/neurips-scooby-2",
+   "repo": "models/johahi/neurips-scooby-2",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/johahi/onek1k-scooby-2",
+   "repo": "models/johahi/onek1k-scooby-2",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/jxliu2/idiom-300M",
+   "repo": "models/jxliu2/idiom-300M",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/jxliu2/idiomsae-300M-L18-k32",
+   "repo": "models/jxliu2/idiomsae-300M-L18-k32",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/k-fold-structure/triprorep-3B",
+   "repo": "models/k-fold-structure/triprorep-3B",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/kabeywar/shepherd2",
+   "repo": "models/kabeywar/shepherd2",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/kaist-ai-bio/kfold",
+   "repo": "models/kaist-ai-bio/kfold",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/katarinayuan/scCello-zeroshot",
+   "repo": "models/katarinayuan/scCello-zeroshot",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/kuleshov-group/PlantCAD2-Large-l48-d1536",
+   "repo": "models/kuleshov-group/PlantCAD2-Large-l48-d1536",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/kuleshov-group/PlantCAD2-Small-l24-d0768",
+   "repo": "models/kuleshov-group/PlantCAD2-Small-l24-d0768",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/kuleshov-group/PlantCaduceus_l32",
+   "repo": "models/kuleshov-group/PlantCaduceus_l32",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/lab-cosmo/pet-rho",
+   "repo": "models/lab-cosmo/pet-rho",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/langmei/CodonMamba",
+   "repo": "models/langmei/CodonMamba",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/langmei/EukaUTR",
+   "repo": "models/langmei/EukaUTR",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/lareaulab/Trias",
+   "repo": "models/lareaulab/Trias",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/lareaulab/Trias-Small",
+   "repo": "models/lareaulab/Trias-Small",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/lauradmartens/epicardioids-scooby",
+   "repo": "models/lauradmartens/epicardioids-scooby",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/lauradmartens/onek1k-scooby",
+   "repo": "models/lauradmartens/onek1k-scooby",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/living-models/Botanic0-L",
+   "repo": "models/living-models/Botanic0-L",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/living-models/Botanic0-M",
+   "repo": "models/living-models/Botanic0-M",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/living-models/Botanic0-S",
+   "repo": "models/living-models/Botanic0-S",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/living-models/Botanic1-L",
+   "repo": "models/living-models/Botanic1-L",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/living-models/Botanic1-M",
+   "repo": "models/living-models/Botanic1-M",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/living-models/Botanic1-M-sae-k64-codebook8192",
+   "repo": "models/living-models/Botanic1-M-sae-k64-codebook8192",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/living-models/Botanic1-S",
+   "repo": "models/living-models/Botanic1-S",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/living-models/Botanic1-S/blob/main/LICENSE",
+   "repo": "models/living-models/Botanic1-S",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/lotfollahi-lab/PerturbGen",
+   "repo": "models/lotfollahi-lab/PerturbGen",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/lotfollahi-lab/TERRA-112M",
+   "repo": "models/lotfollahi-lab/TERRA-112M",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/lotfollahi-lab/TERRA-96M",
+   "repo": "models/lotfollahi-lab/TERRA-96M",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/luoxd96/ELF",
+   "repo": "models/luoxd96/ELF",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/marin-dna",
+   "recheck": "not a repo URL"
+  },
+  {
+   "url": "https://huggingface.co/marin-dna/marin-dna-exp135-m5.1",
+   "repo": "models/marin-dna/marin-dna-exp135-m5.1",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/medarc/OpenMidnight-1.1",
+   "repo": "models/medarc/OpenMidnight-1.1",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/metagene-ai/METAGENE-1",
+   "repo": "models/metagene-ai/METAGENE-1",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/microsoft/NatureLM-8x7B",
+   "repo": "models/microsoft/NatureLM-8x7B",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/microsoft/bioemu",
+   "repo": "models/microsoft/bioemu",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/microsoft/bioemu2",
+   "repo": "models/microsoft/bioemu2",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/mist-models",
+   "recheck": "not a repo URL"
+  },
+  {
+   "url": "https://huggingface.co/mogam-ai/Ab-RoBERTa",
+   "repo": "models/mogam-ai/Ab-RoBERTa",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/multimolecule",
+   "recheck": "not a repo URL"
+  },
+  {
+   "url": "https://huggingface.co/multimolecule/ernierna",
+   "repo": "models/multimolecule/ernierna",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/multimolecule/rnafm",
+   "repo": "models/multimolecule/rnafm",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/multimolecule/splicebert",
+   "repo": "models/multimolecule/splicebert",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/nappenstance/proust_v0",
+   "repo": "models/nappenstance/proust_v0",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/nazbijari/nammu",
+   "repo": "models/nazbijari/nammu",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/nazbijari/nammu/blob/main/config.json",
+   "repo": "models/nazbijari/nammu",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/ncfrey/ChemGPT-1.2B",
+   "repo": "models/ncfrey/ChemGPT-1.2B",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/neuralbioinfo/prokbert-mini",
+   "repo": "models/neuralbioinfo/prokbert-mini",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/neuralbioinfo/prokbert-mini-c",
+   "repo": "models/neuralbioinfo/prokbert-mini-c",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/neuralbioinfo/prokbert-mini-long",
+   "repo": "models/neuralbioinfo/prokbert-mini-long",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/nferruz/ProtGPT2",
+   "repo": "models/nferruz/ProtGPT2",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-CDWT-v1",
+   "repo": "models/nvidia/CodonFM-Encodon-5B-CDWT-v1",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1",
+   "repo": "models/nvidia/CodonFM-Encodon-5B-v1",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/nvidia/NV-CodonFM-Encodon-1B-v1",
+   "repo": "models/nvidia/NV-CodonFM-Encodon-1B-v1",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/nvidia/NV-CodonFM-Encodon-80M-v1",
+   "repo": "models/nvidia/NV-CodonFM-Encodon-80M-v1",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/nvidia/NV-KERMT-70M-v2",
+   "repo": "models/nvidia/NV-KERMT-70M-v2",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/nvidia/NV-ReaSyn-AR-166M-v2",
+   "repo": "models/nvidia/NV-ReaSyn-AR-166M-v2",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/nvidia/NV-ReaSyn-EB-174M-v2",
+   "repo": "models/nvidia/NV-ReaSyn-EB-174M-v2",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/nvidia/RFD4-Proteina",
+   "repo": "models/nvidia/RFD4-Proteina",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/nvidia/RNAPro-Public-Best-500M",
+   "repo": "models/nvidia/RNAPro-Public-Best-500M",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/openbmb/MiniCPM-V-2_6",
+   "repo": "models/openbmb/MiniCPM-V-2_6",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/openbmb/SciCore-Omics",
+   "repo": "models/openbmb/SciCore-Omics",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/paige-ai/Prism",
+   "repo": "models/paige-ai/Prism",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/paige-ai/Prism2",
+   "repo": "models/paige-ai/Prism2",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/paige-ai/Prism2-survival",
+   "repo": "models/paige-ai/Prism2-survival",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/paige-ai/Virchow",
+   "repo": "models/paige-ai/Virchow",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/paige-ai/Virchow2",
+   "repo": "models/paige-ai/Virchow2",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/palsetuf/BacPT-large",
+   "repo": "models/palsetuf/BacPT-large",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/palsetuf/BacPT-small",
+   "repo": "models/palsetuf/BacPT-small",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/pantoniadis/RAGenome",
+   "repo": "models/pantoniadis/RAGenome",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/papers/2209.01712",
+   "repo": "models/papers/2209.01712",
+   "hub_api_status": 200,
+   "hub_api_url": "https://huggingface.co/api/papers/2209.01712"
+  },
+  {
+   "url": "https://huggingface.co/papers/2502.10807",
+   "repo": "models/papers/2502.10807",
+   "hub_api_status": 200,
+   "hub_api_url": "https://huggingface.co/api/papers/2502.10807"
+  },
+  {
+   "url": "https://huggingface.co/polymathic-ai/MIMIC",
+   "repo": "models/polymathic-ai/MIMIC",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/prov-gigapath/prov-gigapath-flash",
+   "repo": "models/prov-gigapath/prov-gigapath-flash",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/prov-gigatime/gigatime-flash",
+   "repo": "models/prov-gigatime/gigatime-flash",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/qiaoqian0214/APCyc",
+   "repo": "models/qiaoqian0214/APCyc",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/ratschlab/DeepSpotM",
+   "repo": "models/ratschlab/DeepSpotM",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/recursionpharma/nesso",
+   "repo": "models/recursionpharma/nesso",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/rednaSander/omicsfm",
+   "repo": "models/rednaSander/omicsfm",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/roitberg-group",
+   "recheck": "not a repo URL"
+  },
+  {
+   "url": "https://huggingface.co/roitberg-group/ani2x",
+   "repo": "models/roitberg-group/ani2x",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/roman-bushuiev/DreaMS",
+   "repo": "models/roman-bushuiev/DreaMS",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/sais-org/MKB",
+   "repo": "models/sais-org/MKB",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/seyonec/ChemBERTa-zinc-base-v1",
+   "repo": "models/seyonec/ChemBERTa-zinc-base-v1",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/sofieneb/omni-base",
+   "repo": "models/sofieneb/omni-base",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/sofieneb/omni-large",
+   "repo": "models/sofieneb/omni-large",
+   "hub_api_status": 401
+  },
+  {
+   "url": "https://huggingface.co/sofieneb/omni-small",
+   "repo": "models/sofieneb/omni-small",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/sofieneb/omni-tiny",
+   "repo": "models/sofieneb/omni-tiny",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/songlab/PhyloGPN",
+   "repo": "models/songlab/PhyloGPN",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/songlab/gpn-star-hg38-m447-200m",
+   "repo": "models/songlab/gpn-star-hg38-m447-200m",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/songlab/gpn-star-hg38-p243-200m",
+   "repo": "models/songlab/gpn-star-hg38-p243-200m",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/songlab/gpn-star-hg38-v100-200m",
+   "repo": "models/songlab/gpn-star-hg38-v100-200m",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/spaces/Alkaidxxy/SciCore-Omics",
+   "repo": "spaces/Alkaidxxy/SciCore-Omics",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/spaces/InstaDeepAI/ntv3",
+   "repo": "spaces/InstaDeepAI/ntv3",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/spaces/SUM0N/Lemon-zest",
+   "repo": "spaces/SUM0N/Lemon-zest",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/spaces/anton-bushuiev/DreaMS",
+   "repo": "spaces/anton-bushuiev/DreaMS",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/spaces/darlednik/geneb-leaderboard",
+   "repo": "spaces/darlednik/geneb-leaderboard",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/spaces/hugging-apps/aceff-2",
+   "repo": "spaces/hugging-apps/aceff-2",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/spaces/tattabio/DGEB",
+   "repo": "spaces/tattabio/DGEB",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/sunhaotong0605/MicroGenomer-470M",
+   "repo": "models/sunhaotong0605/MicroGenomer-470M",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/tattabio/gLM2_150M",
+   "repo": "models/tattabio/gLM2_150M",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/tattabio/gLM2_650M",
+   "repo": "models/tattabio/gLM2_650M",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/the-ahuja-lab/ChemicalDice",
+   "repo": "models/the-ahuja-lab/ChemicalDice",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/the-matter-lab/nahual",
+   "repo": "models/the-matter-lab/nahual",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/theislab/scConcept",
+   "repo": "models/theislab/scConcept",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/theodoris-lab/MaxToki",
+   "repo": "models/theodoris-lab/MaxToki",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/thonzik/sc-unveil",
+   "repo": "models/thonzik/sc-unveil",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/tinywind123/spaGFM",
+   "repo": "models/tinywind123/spaGFM",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/tomatoai2026/TomatoPGFM",
+   "repo": "models/tomatoai2026/TomatoPGFM",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/tonynzh/RigidSSL",
+   "repo": "models/tonynzh/RigidSSL",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/tzcfly/PertMind",
+   "repo": "models/tzcfly/PertMind",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/wanglab/bioreason-pro-rl",
+   "repo": "models/wanglab/bioreason-pro-rl",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/wanglab/bioreason-pro-sft",
+   "repo": "models/wanglab/bioreason-pro-sft",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/westlake-repl/Evolla-10B-hf",
+   "repo": "models/westlake-repl/Evolla-10B-hf",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/westlake-repl/Evolla-80B",
+   "repo": "models/westlake-repl/Evolla-80B",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/westlake-repl/ProTrek_650M",
+   "repo": "models/westlake-repl/ProTrek_650M",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/wisdomik/QuiltNet-B-16",
+   "repo": "models/wisdomik/QuiltNet-B-16",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/wisdomik/QuiltNet-B-16-PMB",
+   "repo": "models/wisdomik/QuiltNet-B-16-PMB",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/wisdomik/QuiltNet-B-32",
+   "repo": "models/wisdomik/QuiltNet-B-32",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/xiangjx/MuPaD-256",
+   "repo": "models/xiangjx/MuPaD-256",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/xiangyguo/scOntoFM",
+   "repo": "models/xiangyguo/scOntoFM",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/yangheng/PlantRNA-FM",
+   "repo": "models/yangheng/PlantRNA-FM",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/yangyz1230/space",
+   "repo": "models/yangyz1230/space",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/yikuuun/proteus",
+   "repo": "models/yikuuun/proteus",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/ynyou/CIFM",
+   "repo": "models/ynyou/CIFM",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/yoakiyama/MSA-Pairformer",
+   "repo": "models/yoakiyama/MSA-Pairformer",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/zehui127/Omni-DNA-1B",
+   "repo": "models/zehui127/Omni-DNA-1B",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/zhihan1996/DNABERT-2-117M",
+   "repo": "models/zhihan1996/DNABERT-2-117M",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/zhihan1996/DNABERT-S",
+   "repo": "models/zhihan1996/DNABERT-S",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/zhihuanglab/CytoFormer",
+   "repo": "models/zhihuanglab/CytoFormer",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/zjunlp/InstructCell-chat",
+   "repo": "models/zjunlp/InstructCell-chat",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/zjunlp/InstructCell-instruct",
+   "repo": "models/zjunlp/InstructCell-instruct",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/zjunlp/chatcell-large",
+   "repo": "models/zjunlp/chatcell-large",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://huggingface.co/zongxu/SQUALL",
+   "repo": "models/zongxu/SQUALL",
+   "hub_api_status": 200
+  },
+  {
+   "url": "https://doi.org/10.1063/1.5023802",
+   "curl_status": 403
+  },
+  {
+   "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1013828",
+   "curl_status": 200
+  },
+  {
+   "url": "https://odesign.lglab.ac.cn/",
+   "curl_status": 0
+  },
+  {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12365531/fullTextXML",
+   "curl_status": 200
+  },
+  {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12863687/fullTextXML",
+   "curl_status": 0
+  },
+  {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13683378/fullTextXML",
+   "curl_status": 200
+  },
+  {
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13787612/fullTextXML",
+   "curl_status": 200
+  }
+ ]
+}
