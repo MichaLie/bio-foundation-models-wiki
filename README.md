@@ -22,6 +22,16 @@ The displayed catalog is generated deterministically from [`models_final.json`](
 - [JSON-LD metadata](https://michalie.github.io/bio-foundation-models-wiki/metadata.jsonld)
 - [Human-readable Markdown](https://michalie.github.io/bio-foundation-models-wiki/biological_foundation_models_wiki.md)
 - [Review register](https://michalie.github.io/bio-foundation-models-wiki/records_under_review.json)
+- [AI reading guide (`llms.txt`)](https://michalie.github.io/bio-foundation-models-wiki/llms.txt)
+
+## Querying this catalog (for AI assistants and scripts)
+
+See [`llms.txt`](llms.txt) for the full plain-text reading guide. Key rules when answering questions from this repository:
+
+- **Check both [`models_final.json`](models_final.json) and [`records_under_review.json`](records_under_review.json)** before saying a model is absent. Held candidates sit in `records_under_review.json` (`entries[*]`, each a `{record, review}` object) and are excluded from the public index; if a model is found there, report that it is under editorial review and quote `review.reason_code`, `review.reason`, `review.hold_since`, and `review.reconsider_when`.
+- **Parse the JSON files directly** (Python or `jq`). `models_final.json` exceeds 1 MB, so GitHub's REST Contents API omits inline bodies and web-fetch tools often truncate mid-file.
+- **Match across `id` (`bfm-*`), `name`, and `aliases`**, and quote the verbatim `status` string, `audit_state` (`verified` / `verified_with_limits` — read `audit_note`), `noncommercial`, and `verified` date (plus `date_modified` if newer; rebuilding does not refresh `verified`).
+- **`noncommercial: false` is not proof of a permissive licence**; always confirm repository licence and weight availability before reuse. Check [`evidence/link_audit.tsv`](evidence/link_audit.tsv) (displayed models only) or open [`link-check` issues](https://github.com/MichaLie/bio-foundation-models-wiki/issues?q=is%3Aissue+is%3Aopen+label%3Alink-check) when confirming live URLs.
 
 ## Contribute
 

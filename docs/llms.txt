@@ -1,0 +1,45 @@
+# Biological Foundation Models — Researcher Index
+
+> Curated index of reusable foundation models for biological sequences, molecules, structures, omics, cells, and tissue images, plus clearly labelled platforms and benchmarks. Curated by Michaela Liegertová (IMG CAS affiliation; dedicated to ELIXIR-CZ). Content is CC BY 4.0.
+
+## Canonical Files
+
+- Interactive index (JavaScript table; no records visible without JS): https://michalie.github.io/bio-foundation-models-wiki/
+- Canonical displayed catalog JSON (~1.4 MB): https://michalie.github.io/bio-foundation-models-wiki/models_final.json
+- Raw GitHub displayed catalog JSON: https://raw.githubusercontent.com/MichaLie/bio-foundation-models-wiki/main/models_final.json
+- Editorial under-review register JSON (held records, not shown in the public index; ~550 KB): https://michalie.github.io/bio-foundation-models-wiki/records_under_review.json
+- Under-review summary (Markdown): https://michalie.github.io/bio-foundation-models-wiki/UNDER_REVIEW.md
+- Full displayed catalog (Markdown): https://michalie.github.io/bio-foundation-models-wiki/biological_foundation_models_wiki.md
+- JSON Schemas (Draft 2020-12):
+  - Displayed catalog: https://michalie.github.io/bio-foundation-models-wiki/schema.json
+  - Under-review register: https://michalie.github.io/bio-foundation-models-wiki/records_under_review.schema.json
+- FAIR metadata (DCAT / Schema.org JSON-LD): https://michalie.github.io/bio-foundation-models-wiki/metadata.jsonld
+- Repository and evidence trail: https://github.com/MichaLie/bio-foundation-models-wiki
+- Most recent link audit table (displayed catalog only): https://raw.githubusercontent.com/MichaLie/bio-foundation-models-wiki/main/evidence/link_audit.tsv
+- Open weekly link-check issues: https://github.com/MichaLie/bio-foundation-models-wiki/issues?q=is%3Aissue+is%3Aopen+label%3Alink-check
+
+## Reading the Data
+
+- **Check both stores before saying a model is absent.** `models_final.json` is a JSON array of displayed models. `records_under_review.json` is a JSON object whose `entries` array holds `{record, review}` objects for candidates under editorial hold (`policy.displayed_in_index: false`).
+- `models_final.json` exceeds 1 MB. GitHub's REST Contents API omits inline bodies above 1 MB, and web-fetch tools often truncate around 40 KB. When working in a local checkout or shell, parse `models_final.json` and `records_under_review.json` directly with Python or `jq` instead of inspecting raw slices.
+- Match models case-insensitively across `id` (`bfm-*`), `name`, and `aliases` in both `models_final.json` and `records_under_review.json` (`entries[*].record`).
+- **Dates (`verified` vs `date_modified`):** `verified` is the date a record's claims and primary sources were checked (rebuilding does not update `verified`). `date_modified` records the latest material edit and may be newer than `verified`.
+- **Live link checks:** Check `evidence/link_audit.tsv` and open `link-check` issues when confirming live URLs for displayed models (note: `link_audit.tsv` covers `models_final.json` only, not `records_under_review.json`). In `link_audit.tsv`, `outcome` is one of `reachable`, `restricted` (HTTP 403/429 bot or rate-limit challenge), `missing` (HTTP 404/410), `network_error`, or `http_error`.
+
+## Citation and Reporting Rules
+
+1. If a model is found in `records_under_review.json` (not in `models_final.json`), state explicitly that it is **held under editorial review and not shown in the public index**. Quote `review.reason_code`, `review.reason`, `review.hold_since`, and `review.reconsider_when`. Never describe a held entry as either "missing from the repository" or "included in the catalog".
+2. For displayed records in `models_final.json`, quote `id`, `modality`, the full verbatim `status` string (access and licence wording), `noncommercial`, `audit_state`, `audit_note`, and `verified` date (plus `date_modified` if newer).
+3. Do not treat `noncommercial: false` as proof of a permissive or commercial licence; always verify each repository's licence and weight availability before reuse.
+4. State the catalog boundary: this is a curated discovery aid, not proof of scientific superiority, clinical fitness, or legal reuse rights.
+
+## Controlled Vocabularies and Page Labels
+
+- **`modality`:** `dna` (DNA / Genome), `rna` (RNA), `protein` (Protein — sequence, fitness, and design models), `complex` (Structure / Complex — structure and biomolecular complex models), `molecule` (Small molecule), `singlecell` (Single-cell / Omics), `spatial` (Spatial / Pathology), `multimodal` (Multimodal / Bio-LLM), `platform` (Platform / Hub), `benchmark` (Benchmark / Dataset).
+- **`audit_state`:** `verified` (Verified), `verified_with_limits` (With limits — read `audit_note`), `hold` (HOLD — used only in `records_under_review.json`).
+- **`audit_priority`:** `P1`, `P2`, `P3`, `P4`.
+- **`status`:** Free-text access and licence detail. The web page derives coarse display badges (`Open` = open code + weights, `Partial` = gated or partial weights, `Hub` = weights via HF/NGC/CZI, `API/Web` = hosted/commercial, `Platform` = framework/serving, `Paper-only` = no confirmed code); always quote the verbatim `status` field from JSON.
+- **`noncommercial`:** boolean (`true` = non-commercial terms noted; `false` is not proof of a permissive licence).
+- **`canonical`:** boolean (`true` = canonical / most-used model in its area, starred on the web page).
+- **Links:** `paper_links` and `code_links` are arrays of `{label, url}` objects; `sources` is an array of evidence URLs.
+- **Under-review `review.reason_code` values:** `scope`, `artifact`, `family_identity`, `terms`, `duplication`, `multiple`.

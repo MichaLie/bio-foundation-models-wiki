@@ -276,7 +276,7 @@ __EVIDENCE_STATEMENT__ Access tags are best-effort — <b>always verify the lice
 <footer>
 <b>__TOTAL__</b> models &amp; resources · __NVERIFIED__ verified · __NLIMITED__ verified with limits · ⭐ = canonical / most-used in its area · <span class="tag tag-nc">NC</span> = non-commercial terms noted.
 A discovery index — always confirm each repository's license and weight availability before use.
-<div class="legend"><span><b>Machine-readable:</b> <a href="models_final.json">JSON catalog</a> · <a href="metadata.jsonld">JSON-LD metadata</a> · <a href="schema.json">JSON Schema</a> · <a href="https://github.com/MichaLie/bio-foundation-models-wiki">source and provenance</a></span></div>
+<div class="legend"><span><b>Machine-readable:</b> <a href="models_final.json">JSON catalog</a> · <a href="metadata.jsonld">JSON-LD metadata</a> · <a href="schema.json">JSON Schema</a> · <a href="llms.txt">AI reading guide</a> · <a href="https://github.com/MichaLie/bio-foundation-models-wiki">source and provenance</a></span></div>
 <div class="legend"><span>Catalog content: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. External resources and logos retain their own terms; affiliation and dedication do not imply endorsement.</span></div>
 <div class="legend">
 <span><span class="badge b-open">Open</span> code + weights public</span>

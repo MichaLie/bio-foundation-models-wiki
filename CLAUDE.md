@@ -1,5 +1,7 @@
 # Claude adapter — Biological Foundation Models
 
+> **Querying this catalog (read-only)?** Read [`llms.txt`](llms.txt) or the "Querying this catalog" section in [`README.md`](README.md). The protocol below applies when editing or maintaining the repository.
+
 Read [MAINTENANCE.md](MAINTENANCE.md) completely before acting. It is the canonical protocol for scope, evidence, schema, deterministic builds, FAIR metadata, release validation, and publication authority.
 
 For discovery work, also use `.claude/skills/update-bio-fm-wiki/SKILL.md`; that skill is subordinate to `MAINTENANCE.md`.
