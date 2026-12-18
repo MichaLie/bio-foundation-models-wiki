@@ -55,7 +55,7 @@ python3 scripts/audit_links.py --workers 24 --timeout 20
 git diff --check
 ```
 
-The public, agent-neutral harness in [`maintenance/`](maintenance/README.md) runs these gates, full JSON Schema 2020-12 format validation, normalized identity/date checks, report generation, and isolated synthetic fault injection. The checked-in GitHub workflow runs quality gates on changes and a live-link audit on a schedule; it has read-only repository permissions and contains no deployment job.
+The public, agent-neutral harness in [`maintenance/`](maintenance/README.md) runs these gates, full JSON Schema 2020-12 format validation, normalized identity/date checks, report generation, and isolated synthetic fault injection. The checked-in GitHub workflow runs quality gates on changes and a live-link audit on a schedule; its permissions are read-only, except that the scheduled link job may open or update one `link-check` issue, and it contains no deployment job.
 
 `build.py` rebuilds twice and fails if generated artifacts are not byte-stable. Preview validation permits unresolved governance items only as explicit warnings.
 
