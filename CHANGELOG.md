@@ -2,6 +2,10 @@
 
 All notable public changes to this resource are documented here.
 
+## Unreleased
+
+- Added plain-text AI reading guide (`llms.txt`, synced to `docs/llms.txt` by `build.py` and linked from `README.md`, `docs/index.html`, and `docs/sitemap.xml`), a querying section in `README.md`, and read-only query signposts in `AGENTS.md`, `CLAUDE.md`, and `MAINTENANCE.md`. No catalog records, audit verdicts, or verification dates changed.
+
 ## 2.5.0 — 2026-12-04
 
 - Added 55 models, platforms and benchmarks (42 from this cycle's discovery
