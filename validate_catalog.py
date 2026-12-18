@@ -304,6 +304,7 @@ def main(release: bool = False) -> int:
         (data_path, docs / metadata["data_file"]),
         (schema_path, docs / metadata["schema_file"]),
         (Path("metadata.jsonld"), docs / "metadata.jsonld"),
+        (Path("llms.txt"), docs / "llms.txt"),
         (Path("biological_foundation_models_wiki.md"), docs / "biological_foundation_models_wiki.md"),
         (under_review_path, docs / under_review_path.name),
         (under_review_schema_path, docs / under_review_schema_path.name),

@@ -39,6 +39,7 @@ OUTPUTS = {
         "docs/schema.json",
         "docs/metadata.jsonld",
         "docs/biological_foundation_models_wiki.md",
+        "docs/llms.txt",
         "docs/robots.txt",
         "docs/sitemap.xml",
         "UNDER_REVIEW.md",
