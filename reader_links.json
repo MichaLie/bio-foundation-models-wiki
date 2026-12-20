@@ -1,0 +1,346 @@
+{
+  "tasks": [
+    {
+      "label": "Protein embeddings",
+      "ids": [
+        "bfm-esm-c-esm-cambrian",
+        "bfm-esm-2",
+        "bfm-prottrans-prott5-protbert",
+        "bfm-ankh",
+        "bfm-saprot",
+        "bfm-amplify"
+      ]
+    },
+    {
+      "label": "Protein variant effect / fitness",
+      "ids": [
+        "bfm-esm-1b-esm-1v",
+        "bfm-tranception",
+        "bfm-eve",
+        "bfm-poet",
+        "bfm-proteinnpt"
+      ]
+    },
+    {
+      "label": "Protein structure from sequence",
+      "ids": [
+        "bfm-esmfold",
+        "bfm-alphafold2",
+        "bfm-openfold",
+        "bfm-omegafold"
+      ]
+    },
+    {
+      "label": "Protein / binder design",
+      "ids": [
+        "bfm-proteinmpnn",
+        "bfm-ligandmpnn",
+        "bfm-rfdiffusion",
+        "bfm-rfdiffusion2",
+        "bfm-chai-2"
+      ]
+    },
+    {
+      "label": "De novo protein generation",
+      "ids": [
+        "bfm-esm3",
+        "bfm-progen-progen2",
+        "bfm-chroma",
+        "bfm-dplm",
+        "bfm-evodiff",
+        "bfm-genie-2"
+      ]
+    },
+    {
+      "label": "Antibody modeling",
+      "ids": [
+        "bfm-iglm",
+        "bfm-antiberty",
+        "bfm-ablang",
+        "bfm-balm-bio-inspired-antibody-language-model",
+        "bfm-p-iggen",
+        "bfm-igfold",
+        "bfm-antifold"
+      ]
+    },
+    {
+      "label": "Long genomic DNA modeling",
+      "ids": [
+        "bfm-hyenadna",
+        "bfm-caduceus",
+        "bfm-nucleotide-transformer",
+        "bfm-evo-2"
+      ]
+    },
+    {
+      "label": "Regulatory genomics / variant effect",
+      "ids": [
+        "bfm-enformer",
+        "bfm-borzoi",
+        "bfm-alphagenome",
+        "bfm-sei",
+        "bfm-evo-2",
+        "bfm-gpn-msa"
+      ]
+    },
+    {
+      "label": "RNA sequence / function",
+      "ids": [
+        "bfm-rna-fm",
+        "bfm-rinalmo",
+        "bfm-ernie-rna",
+        "bfm-orthrus",
+        "bfm-utr-lm"
+      ]
+    },
+    {
+      "label": "RNA structure (3D)",
+      "ids": [
+        "bfm-rhofold-plus",
+        "bfm-trrosettarna",
+        "bfm-rosettafoldna"
+      ]
+    },
+    {
+      "label": "Single-cell embeddings",
+      "ids": [
+        "bfm-geneformer",
+        "bfm-scgpt",
+        "bfm-scfoundation",
+        "bfm-uce",
+        "bfm-scprint",
+        "bfm-scimilarity"
+      ]
+    },
+    {
+      "label": "Perturbation / virtual cell",
+      "ids": [
+        "bfm-scgpt",
+        "bfm-state-arc-institute",
+        "bfm-tahoe-x1",
+        "bfm-scfoundation"
+      ]
+    },
+    {
+      "label": "Pathology / histology (WSI)",
+      "ids": [
+        "bfm-uni-uni2-h",
+        "bfm-virchow-virchow2-and-virchow2g",
+        "bfm-conch",
+        "bfm-h-optimus-0-h-optimus-1",
+        "bfm-prov-gigapath",
+        "bfm-titan"
+      ]
+    },
+    {
+      "label": "Spatial transcriptomics",
+      "ids": [
+        "bfm-nicheformer",
+        "bfm-scgpt-spatial"
+      ]
+    },
+    {
+      "label": "Cell imaging / morphology",
+      "ids": [
+        "bfm-openphenom-s-16-phenom-family",
+        "bfm-subcell",
+        "bfm-cell-dino"
+      ]
+    },
+    {
+      "label": "Molecular property / embeddings",
+      "ids": [
+        "bfm-molformer",
+        "bfm-uni-mol",
+        "bfm-chemberta-chemberta-2",
+        "bfm-molclr",
+        "bfm-uni-mol2"
+      ]
+    },
+    {
+      "label": "Molecular generation",
+      "ids": [
+        "bfm-genmol",
+        "bfm-safe-gpt",
+        "bfm-molgpt",
+        "bfm-megamolbart",
+        "bfm-megalodon"
+      ]
+    },
+    {
+      "label": "Biomolecular complexes",
+      "ids": [
+        "bfm-alphafold-3",
+        "bfm-chai-1",
+        "bfm-boltz-1-boltz-2",
+        "bfm-protenix",
+        "bfm-rosettafold-all-atom",
+        "bfm-helixfold3"
+      ]
+    },
+    {
+      "label": "Protein-ligand docking",
+      "ids": [
+        "bfm-diffdock",
+        "bfm-diffdock-l",
+        "bfm-umol",
+        "bfm-flowdock"
+      ]
+    },
+    {
+      "label": "Unified access layer",
+      "ids": [
+        "bfm-helical",
+        "bfm-czi-virtual-cells-platform",
+        "bfm-nvidia-bionemo",
+        "bfm-aido-aido-modelgenerator"
+      ]
+    },
+    {
+      "label": "Benchmarks to evaluate on",
+      "ids": [
+        "bfm-proteingym",
+        "bfm-bend",
+        "bfm-sceval",
+        "bfm-therapeutics-data-commons-tdc",
+        "bfm-open-problems-in-single-cell-analysis"
+      ]
+    }
+  ],
+  "routes": {
+    "bfm-proteingym": [
+      {
+        "kind": "benchmark",
+        "label": "See the benchmark and its limits",
+        "url": "https://michalie.github.io/life-science-benchmarks/index.html#item-proteingym",
+        "source": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/cac723e5ff29f65e3fcbb0739ae91bee-Abstract-Datasets_and_Benchmarks.html"
+      }
+    ],
+    "bfm-open-problems-in-single-cell-analysis": [
+      {
+        "kind": "benchmark",
+        "label": "See the benchmark and its limits",
+        "url": "https://michalie.github.io/life-science-benchmarks/index.html#item-open-problems",
+        "source": "https://www.nature.com/articles/s41587-025-02694-w"
+      }
+    ],
+    "bfm-virtual-cell-challenge": [
+      {
+        "kind": "benchmark",
+        "label": "Compare the 2025 and 2026 editions",
+        "url": "https://michalie.github.io/life-science-benchmarks/index.html#item-virtual-cell",
+        "source": "https://doi.org/10.1016/j.cell.2025.06.008"
+      }
+    ],
+    "bfm-scchat": [
+      {
+        "kind": "agent",
+        "label": "See scChat in Science Agents",
+        "url": "https://michalie.github.io/autonomous-stem-agents-wiki/#asa-scchat",
+        "source": "https://github.com/li-group/scChat"
+      }
+    ],
+    "bfm-scgpt": [
+      {
+        "kind": "example",
+        "label": "Worked example in single-cell research",
+        "url": "https://michalie.github.io/life-science-benchmarks/walkthrough.html"
+      },
+      {
+        "kind": "risk",
+        "label": "Check the unit of replication",
+        "url": "https://michalie.github.io/agent-risk-atlas/#B5"
+      }
+    ],
+    "bfm-geneformer": [
+      {
+        "kind": "example",
+        "label": "Worked example in single-cell research",
+        "url": "https://michalie.github.io/life-science-benchmarks/walkthrough.html"
+      },
+      {
+        "kind": "risk",
+        "label": "Check the unit of replication",
+        "url": "https://michalie.github.io/agent-risk-atlas/#B5"
+      }
+    ],
+    "bfm-geneformerv2": [
+      {
+        "kind": "example",
+        "label": "Worked example in single-cell research",
+        "url": "https://michalie.github.io/life-science-benchmarks/walkthrough.html"
+      },
+      {
+        "kind": "risk",
+        "label": "Check the unit of replication",
+        "url": "https://michalie.github.io/agent-risk-atlas/#B5"
+      }
+    ],
+    "bfm-storm": [
+      {
+        "kind": "different",
+        "label": "Looking for the literature tool? See Stanford STORM",
+        "url": "https://michalie.github.io/autonomous-stem-agents-wiki/#asa-storm-stanford-oval"
+      }
+    ]
+  },
+  "review_pairs": [
+    {
+      "current": "bfm-virtual-cell-challenge",
+      "pending": "bfm-virtual-cell-challenge-2",
+      "text": "The catalogue includes the 2025 data. The 2026 data remain under review.",
+      "current_terms": [
+        "Virtual Cell Challenge 2025",
+        "2025 Virtual Cell Challenge",
+        "VCC 2025"
+      ],
+      "pending_terms": [
+        "Virtual Cell Challenge 2026",
+        "2026 Virtual Cell Challenge",
+        "VCC 2026"
+      ]
+    }
+  ],
+  "source_notes": {
+    "bfm-proteindj": [
+      {
+        "checked": "2026-12-20",
+        "source": "https://github.com/HardyLaboratory/proteindj/releases/tag/v3.0.2",
+        "unavailable": false,
+        "text": "The 4 December review covers v3.0.2. The supporting file is available in that release. Later versions may differ."
+      }
+    ],
+    "bfm-ceno": [
+      {
+        "checked": "2026-12-20",
+        "source": "https://huggingface.co/CladeTeam/CENO-1B-base",
+        "unavailable": false,
+        "text": "The model hub redirects this citation to a different checkpoint name in the same account. Check the version before comparing results."
+      }
+    ],
+    "bfm-instanovo-fm": [
+      {
+        "checked": "2026-12-20",
+        "source": "https://huggingface.co/datasets/InstaDeepAI/InstaNovo",
+        "unavailable": false,
+        "text": "The cited dataset now redirects to InstaNovo-FM within the same account. Check the dataset version when comparing results."
+      }
+    ],
+    "bfm-odesign": [
+      {
+        "checked": "2026-12-20",
+        "source": "https://odesign1.github.io/",
+        "unavailable": false,
+        "text": "The project page works. Its web server presented a certificate for a different hostname, so the catalogue omits the direct server link."
+      }
+    ],
+    "bfm-xtrimopglm": [
+      {
+        "checked": "2026-12-20",
+        "source": "https://huggingface.co/biomap-research/xtrimopglm-1b-mlm",
+        "unavailable": false,
+        "text": "The model link redirects to a renamed listing in the same account. Check the identifier when citing a version."
+      }
+    ]
+  }
+}

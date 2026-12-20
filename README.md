@@ -6,14 +6,21 @@ A researcher-oriented index of foundation models for biological sequences, molec
 
 ![Biological Foundation Models index](assets/readme-preview.png)
 
-## What the index provides
+## Using the index
 
-- Search and filters across biological modalities, access routes, audit status, and publication year.
-- Concise input/output and use-case descriptions for researcher triage.
-- Direct links to papers, code, model hubs, and official services.
-- Stable record identifiers, provenance, evidence dates, and machine-readable distributions.
+Search by name, alias or stable ID. Try **EVA** to see how the reader separates a precise match from other models and benchmarks with similar names. **Show other mentions** broadens a name search. **Clear filters** keeps the search. **Reset all** restores the whole catalogue and its original order.
 
-The displayed catalog is generated deterministically from [`models_final.json`](models_final.json). Records that need more evidence or fall outside the current inclusion policy are preserved separately in [`records_under_review.json`](records_under_review.json) and are not shown in the index.
+Open a row to read its original access statement, inputs, outputs, uses and dated evidence. Choose its ID to share the record. For example, [`#bfm-scchat`](https://michalie.github.io/bio-foundation-models-wiki/#bfm-scchat) opens scChat. Searches stay in the browser.
+
+**Browse by task** shows the examples together. The reader keeps your other choices in place. Each example refers to a published ID. **Models only** excludes platforms and benchmarks. **Year** uses the recorded publication year. **Unspecified** includes entries without one.
+
+**Code + weights** covers model entries with a short, explicit statement that both are public. A record can also carry a **Non-commercial** flag. Read **Detailed terms** for other releases, including versions with different access conditions. Check the original terms for code, weights, data and services before reuse. A resource link alone says nothing about permission or download availability.
+
+**Evidence checked** gives the record’s review date. **Edited** marks a material change, which can be later. **With limits** points to qualifications in the review. Stars identify catalogue reference entries. The catalogue makes no claim of scientific superiority or clinical suitability.
+
+The reader uses [published records](models_final.json) for all results and counts. Candidates in the [review register](UNDER_REVIEW.md) can trigger a separate notice. For example, **Virtual Cell Challenge** distinguishes published data for the 2025 edition from the 2026 data under review. The [full register](records_under_review.json) explains each decision and its conditions for reconsideration.
+
+The [reader configuration](reader_links.json) contains example sets, links to companion resources, edition hints and dated source notices. See the [reader review](evidence/2026-12-20-reader-preview.md) for the interface checks and the [2.5.1 release note](evidence/RELEASE_2026-12-20.md) for the three reference corrections.
 
 ## Machine-readable access
 

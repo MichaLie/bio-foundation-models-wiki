@@ -2,9 +2,14 @@
 
 All notable public changes to this resource are documented here.
 
-## Unreleased
+## 2.5.1 — 2026-12-20
 
-- Added plain-text AI reading guide (`llms.txt`, synced to `docs/llms.txt` by `build.py` and linked from `README.md`, `docs/index.html`, and `docs/sitemap.xml`), a querying section in `README.md`, and read-only query signposts in `AGENTS.md`, `CLAUDE.md`, and `MAINTENANCE.md`. No catalog records, audit verdicts, or verification dates changed.
+- Corrected [three references](evidence/RELEASE_2026-12-20.md). ProteinDJ cites the version reviewed in December. ODesign retains the official project page while its server has a certificate error. OmniBioTE links to the same paper on PubMed Central. The other 598 records are unchanged.
+
+- Updated the [interactive reader](evidence/2026-12-20-reader-preview.md) to separate published results, similar names and candidates under review. Added direct record links, edition notices, year filtering and links to matching collection entries.
+- Replaced the inferred download filter with a narrow **Code + weights** label. Expanded rows show the original access statement, verification date, later edits and evidence sources. The update preserves membership, review decisions, verification dates and licence classifications.
+- Added deterministic checks and an optional browser test suite for search, filters, source notices, direct links and mobile layouts.
+- Added plain-text AI reading guide (`llms.txt`, synced to `docs/llms.txt` by `build.py` and linked from `README.md`, `docs/index.html`, and `docs/sitemap.xml`), a querying section in `README.md`, and read-only query signposts in `AGENTS.md`, `CLAUDE.md`, and `MAINTENANCE.md`. The reading guide itself changes no records or verification dates.
 
 ## 2.5.0 — 2026-12-04
 
