@@ -16773,13 +16773,9 @@
       {
         "label": "Hugging Face",
         "url": "https://huggingface.co/The-Institute-for-AI-Molecular-Design/ODesign"
-      },
-      {
-        "label": "Web server",
-        "url": "https://odesign.lglab.ac.cn/"
       }
     ],
-    "status": "Open code + weights (Apache-2.0), ungated on Hugging Face; the README-linked web server failed TLS validation on 2026-11-06 (certificate issued for another host), so it is unverified",
+    "status": "Open code + weights (Apache-2.0), ungated on Hugging Face; the README-linked web server failed TLS validation on 2026-11-06 and 2026-12-20 (certificate issued for another host). Server access remains unverified",
     "io": "Target structure + epitope/hotspot specification + design modality -> designed all-atom binder complexes (protein, small-molecule ligand or nucleic acid) with sequences",
     "use_cases": "Epitope-targeted protein binder design, structure-based ligand design, protein-binding RNA/DNA design, cyclic-peptide binder design, atom and motif scaffolding, partial redesign of an existing binder, cross-modality interaction design",
     "year": "2025",
@@ -16788,18 +16784,17 @@
       "https://arxiv.org/abs/2510.22304",
       "https://github.com/OTeam-AI4S/ODesign",
       "https://huggingface.co/The-Institute-for-AI-Molecular-Design/ODesign",
-      "https://odesign1.github.io/",
-      "https://odesign.lglab.ac.cn/"
+      "https://odesign1.github.io/"
     ],
     "audit_state": "verified_with_limits",
-    "audit_note": "Adversarially re-verified 2026-10-10 from the arXiv API record (2510.22304v2), the official repository README, LICENSE, license_file_list.md and ckpt/get_odesign_ckpt.sh, and the Hugging Face API. Four ODesign base checkpoints (~4.3 GB each) plus four OInvFold inverse-folding checkpoints and a separate ODesign-AB checkpoint are public, ungated and tagged apache-2.0; no weights downloaded. The GitHub repo was renamed from The-Institute-for-AI-Molecular-Design/ODesign to OTeam-AI4S/ODesign (old path redirects); the Hugging Face org keeps the old name and is official because the repo's own downloader points at it. GitHub licence detection reports NOASSERTION because the Apache 2.0 text carries a custom header; the file grants commercial use. Not inspected: the Google Drive inference/training data folder (no licence seen, ~850 GB archive) and the web server's own terms (JS-only page), so neither is evidence of open access. Default training initialises from an external Protenix v0.5.0 checkpoint. Unrefereed preprint: Europe PMC search returned no journal version on 2026-10-10. Design model: the protein-design lane may also claim it; deduplicate across lanes (precedent: Proteina-Complexa is 'complex', BoltzGen and PXDesign are 'protein'). Checked 2026-11-06: the web server odesign.lglab.ac.cn is still linked from the official README and project page but failed TLS validation (certificate for origene.lglab.ac.cn) and plain HTTP timed out, so its availability is unverified; checkpoints, licence and repository unchanged.",
+    "audit_note": "Adversarially re-verified 2026-10-10 from the arXiv API record (2510.22304v2), the official repository README, LICENSE, license_file_list.md and ckpt/get_odesign_ckpt.sh, and the Hugging Face API. Four ODesign base checkpoints (~4.3 GB each) plus four OInvFold inverse-folding checkpoints and a separate ODesign-AB checkpoint are public, ungated and tagged apache-2.0; no weights downloaded. The GitHub repo was renamed from The-Institute-for-AI-Molecular-Design/ODesign to OTeam-AI4S/ODesign (old path redirects); the Hugging Face org keeps the old name and is official because the repo's own downloader points at it. GitHub licence detection reports NOASSERTION because the Apache 2.0 text carries a custom header; the file grants commercial use. Not inspected: the Google Drive inference/training data folder (no licence seen, ~850 GB archive) and the web server's own terms (JS-only page), so neither is evidence of open access. Default training initialises from an external Protenix v0.5.0 checkpoint. Unrefereed preprint: Europe PMC search returned no journal version on 2026-10-10. Design model: the protein-design lane may also claim it; deduplicate across lanes (precedent: Proteina-Complexa is 'complex', BoltzGen and PXDesign are 'protein'). Checked 2026-11-06: the web server odesign.lglab.ac.cn is still linked from the official README and project page but failed TLS validation (certificate for origene.lglab.ac.cn) and plain HTTP timed out, so its availability is unverified; checkpoints, licence and repository unchanged. 2026-12-20: The official project page still lists the web server. The server certificate again failed hostname validation. The catalogue omits the direct server link pending a valid certificate.",
     "id": "bfm-odesign",
     "date_added": "2026-10-10",
     "verified": "2026-10-10",
     "canonical": false,
     "audit_priority": "P3",
     "audit_source": "evidence/refresh-2026-11-06/candidate_decisions.json",
-    "date_modified": "2026-11-06"
+    "date_modified": "2026-12-20"
   },
   {
     "name": "BOTANIC-1 (Botanic1-S / -M / -L)",
@@ -24332,6 +24327,10 @@
         "url": "https://doi.org/10.1371/journal.pone.0341501"
       },
       {
+        "label": "PubMed Central",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12863687/"
+      },
+      {
         "label": "arXiv",
         "url": "https://arxiv.org/abs/2408.16245"
       }
@@ -24358,7 +24357,7 @@
     "sources": [
       "https://arxiv.org/abs/2408.16245",
       "https://doi.org/10.1371/journal.pone.0341501",
-      "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12863687/fullTextXML",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12863687/",
       "https://github.com/nyuolab/OmniBioTE",
       "https://huggingface.co/WeiHua/OmniBioTE",
       "https://zenodo.org/api/records/17945682",
@@ -24371,7 +24370,8 @@
     "verified": "2026-12-04",
     "canonical": false,
     "audit_priority": "P3",
-    "audit_source": "evidence/refresh-2026-12-04/candidate_decisions.json"
+    "audit_source": "evidence/refresh-2026-12-04/candidate_decisions.json",
+    "date_modified": "2026-12-20"
   },
   {
     "name": "Ovo",
@@ -24468,7 +24468,7 @@
         "url": "https://github.com/HardyLaboratory/proteindj"
       }
     ],
-    "status": "Custom 'MIT (Modified)' code licence: MIT terms plus a mandatory citation of the Protein Science paper in any academic publication, report or presentation (GitHub reports NOASSERTION); releases to v3.0.2 (2026-09-15), source-only, no release assets. No bundled weights - scripts/download_models.sh fetches RFdiffusion checkpoints (BSD, covers weights), AlphaFold2 2022-12-06 parameters (CC-BY-4.0), Boltz-2, BoltzGen design checkpoints, ProteinMPNN vanilla/soluble and HyperMPNN weights (MIT, ungated) from upstream hosts, about 16 GB in total; Apptainer containers come from the GitHub Container Registry or are built locally. The BindCraft route runs the PyRosetta-free FreeBindCraft fork, which is under the Elastic License 2.0 (no offering as a hosted or managed service)",
+    "status": "Custom 'MIT (Modified)' code licence: MIT terms plus a mandatory citation of the Protein Science paper in any academic publication, report or presentation (GitHub reports NOASSERTION); release reviewed on 2026-12-04 was v3.0.2 (2026-09-15), source-only, no release assets. No bundled weights - scripts/download_models.sh fetches RFdiffusion checkpoints (BSD, covers weights), AlphaFold2 2022-12-06 parameters (CC-BY-4.0), Boltz-2, BoltzGen design checkpoints, ProteinMPNN vanilla/soluble and HyperMPNN weights (MIT, ungated) from upstream hosts, about 16 GB in total; Apptainer containers come from the GitHub Container Registry or are built locally. The BindCraft route runs the PyRosetta-free FreeBindCraft fork, which is under the Elastic License 2.0 (no offering as a hosted or managed service)",
     "io": "Target structure or design specification + Nextflow parameters -> generated backbones, designed sequences, predicted structures and interface/structural metrics; the authors report hundreds of designs per hour on a cluster",
     "use_cases": "High-throughput de novo binder design campaigns on HPC, monomer and scaffold generation, motif scaffolding, inverse folding, in-silico validation and filtering of designs, reproducible containerised design workflows",
     "year": "2025",
@@ -24482,7 +24482,7 @@
       "https://api.github.com/repos/HardyLaboratory/proteindj/releases?per_page=10",
       "https://api.github.com/repos/HardyLaboratory/proteindj/readme",
       "https://api.github.com/repos/HardyLaboratory/proteindj/contents/scripts/download_models.sh",
-      "https://api.github.com/repos/HardyLaboratory/proteindj/contents/apptainer/bindcraft.def",
+      "https://github.com/HardyLaboratory/proteindj/releases/tag/v3.0.2",
       "https://api.github.com/repos/HardyLaboratory/proteindj/contents/modules/bindcraft.nf",
       "https://api.github.com/repos/HardyLaboratory/proteindj/contents/docs/modes.md",
       "https://api.github.com/repos/cytokineking/FreeBindCraft/license",
@@ -24494,13 +24494,14 @@
       "https://github.com/HardyLaboratory/proteindj"
     ],
     "audit_state": "verified_with_limits",
-    "audit_note": "Pipeline/platform record, not a model: it orchestrates separately downloaded third-party models and hosts none of its own (same treatment as bfm-biopipelines). Code licence is a custom 'MIT (Modified)' text whose citation clause goes beyond MIT; GitHub's licence API reports NOASSERTION. noncommercial=false covers the pipeline code: the weights it downloads keep their providers' terms (RFdiffusion BSD covering weights, AlphaFold2 parameters CC-BY-4.0 per the official AlphaFold README, Boltz-2 and BoltzGen MIT and ungated on Hugging Face, ProteinMPNN and HyperMPNN MIT), and the BindCraft route uses the FreeBindCraft fork under the Elastic License 2.0, which permits commercial use but forbids offering the software as a hosted or managed service. PyRosetta is NOT required: modules/bindcraft.nf runs 'bindcraft.py --no-pyrosetta' and apptainer/bindcraft.def states PyRosetta is replaced; an earlier draft of this record claiming a PyRosetta licence requirement was wrong. Repository identity: the paper's abstract gives https://github.com/PapenfussLab/proteindj, which redirects to HardyLaboratory/proteindj (same GitHub repo id 1064986205, transferred owner); vizcayal/proteindj and MSDLLCpapers/ovo-proteindj are unrelated third-party copies/plugins. Older than the 2026-12-04 window (bioRxiv preprint 10.1101/2025.09.24.678028, 2025-09-26; v1.0.0 release 2025-09-27; journal 2026-01-21), recorded as a catch-up miss; year=2025 follows first public release/preprint, while bfm-biopipelines used its journal year, so the convention is not uniform. The Wiley DOI landing page returns HTTP 403 to scripted access, so a PMC paper link is added for the link audit. Scope claims come from the Europe PMC abstract plus the repository docs; the PMC full text was not read line by line. No install or execution test, so throughput figures are the authors'. FAMPNN weights are not in download_models.sh (presumed container-resident); not verified.",
+    "audit_note": "Pipeline/platform record, not a model: it orchestrates separately downloaded third-party models and hosts none of its own (same treatment as bfm-biopipelines). Code licence is a custom 'MIT (Modified)' text whose citation clause goes beyond MIT; GitHub's licence API reports NOASSERTION. noncommercial=false covers the pipeline code: the weights it downloads keep their providers' terms (RFdiffusion BSD covering weights, AlphaFold2 parameters CC-BY-4.0 per the official AlphaFold README, Boltz-2 and BoltzGen MIT and ungated on Hugging Face, ProteinMPNN and HyperMPNN MIT), and the BindCraft route uses the FreeBindCraft fork under the Elastic License 2.0, which permits commercial use but forbids offering the software as a hosted or managed service. PyRosetta is NOT required: modules/bindcraft.nf runs 'bindcraft.py --no-pyrosetta' and apptainer/bindcraft.def states PyRosetta is replaced; an earlier draft of this record claiming a PyRosetta licence requirement was wrong. Repository identity: the paper's abstract gives https://github.com/PapenfussLab/proteindj, which redirects to HardyLaboratory/proteindj (same GitHub repo id 1064986205, transferred owner); vizcayal/proteindj and MSDLLCpapers/ovo-proteindj are unrelated third-party copies/plugins. Older than the 2026-12-04 window (bioRxiv preprint 10.1101/2025.09.24.678028, 2025-09-26; v1.0.0 release 2025-09-27; journal 2026-01-21), recorded as a catch-up miss; year=2025 follows first public release/preprint, while bfm-biopipelines used its journal year, so the convention is not uniform. The Wiley DOI landing page returns HTTP 403 to scripted access, so a PMC paper link is added for the link audit. Scope claims come from the Europe PMC abstract plus the repository docs; the PMC full text was not read line by line. No install or execution test, so throughput figures are the authors'. FAMPNN weights are not in download_models.sh (presumed container-resident); not verified. 2026-12-20: The supporting file cited at the 4 December review remains in the v3.0.2 release. Its unversioned address returned 404. The evidence now cites that release. Later versions have not been assessed here.",
     "id": "bfm-proteindj",
     "date_added": "2026-12-04",
     "verified": "2026-12-04",
     "canonical": false,
     "audit_priority": "P3",
-    "audit_source": "evidence/refresh-2026-12-04/candidate_decisions.json"
+    "audit_source": "evidence/refresh-2026-12-04/candidate_decisions.json",
+    "date_modified": "2026-12-20"
   },
   {
     "name": "HyInv",

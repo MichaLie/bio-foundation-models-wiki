@@ -21,3 +21,21 @@ python3 -m unittest discover -s maintenance -p "test_*.py"
 - `simulate_maintenance.py` copies the repository into isolated temporary directories and proves that a valid synthetic addition passes while invalid vocabulary, alias collisions, impossible dates, stale public distributions, and unresolved release governance are caught. It never adds the synthetic record to the real catalogue.
 
 Reports are written to `.maintenance-output/` and are ignored by Git. CI uploads them as workflow artifacts. A passing automated report is necessary but not sufficient for publication: primary-source appraisal, rendered review, and explicit human approval remain mandatory.
+
+## Checking the interactive reader
+
+Edit `build_html.py`, `index_reader.html`, `index_reader.css`, `index_reader.js` and `reader_links.json`. Run `python3 build.py` to regenerate the two HTML copies. The generated page embeds the records and uses the existing local font. It needs no web server.
+
+The offline tests in `maintenance/test_reader.py` run with the unit tests above. They compare both HTML copies with the current catalogue and keep the register lookup limited to identifiers, names, aliases, reason class and date. They also check local links, access wording, review pairs and annotations.
+
+For optional browser testing, use a local Playwright installation with the browsers you want to test. Set `PLAYWRIGHT_ROOT` to the absolute path of the Playwright package if Node cannot find it.
+
+```bash
+node maintenance/check_reader.cjs chromium
+node maintenance/check_reader.cjs firefox
+node maintenance/check_reader.cjs webkit
+```
+
+The browser tests open `docs/index.html` as a file. You can also set `READER_URL` to the equivalent page served on loopback. The harness blocks other destinations. It checks every name, alias, stable ID, task set, pair of filters, year choice and sort control. It opens each record, compares the full access text and visible links, exercises reserved IDs and checks the sticky table and small-screen layout.
+
+When the data change, review dated notices against the cited source and confirm that the edition hints still point to the right sides of the register. A broken secondary citation and a missing project are different questions. Check each companion link on the live site, including the selected anchor. For a comparison, verify the shared publication or repository. A worked example describes a research question and carries no claim about model performance.

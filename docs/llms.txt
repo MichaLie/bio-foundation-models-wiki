@@ -41,8 +41,15 @@
 
 - **`modality`:** `dna` (DNA / Genome), `rna` (RNA), `protein` (Protein — sequence, fitness, and design models), `complex` (Structure / Complex — structure and biomolecular complex models), `molecule` (Small molecule), `singlecell` (Single-cell / Omics), `spatial` (Spatial / Pathology), `multimodal` (Multimodal / Bio-LLM), `platform` (Platform / Hub), `benchmark` (Benchmark / Dataset).
 - **`audit_state`:** `verified` (Verified), `verified_with_limits` (With limits — read `audit_note`), `hold` (HOLD — used only in `records_under_review.json`).
-- **`status`:** Free-text access and licence detail. The web page derives coarse display badges (`Open` = open code + weights, `Partial` = gated or partial weights, `Hub` = weights via HF/NGC/CZI, `API/Web` = hosted/commercial, `Platform` = framework/serving, `Paper-only` = no confirmed code) from `status` and `modality`; always quote the verbatim `status` field from JSON.
+- **`status`** contains the original description of access and licensing. Quote it verbatim.
 - **`noncommercial`:** boolean (`true` = non-commercial terms noted; `false` is not proof of a permissive licence).
-- **`canonical`:** boolean (`true` = canonical / most-used model in its area, starred on the web page).
+- **`canonical`** identifies a reference entry. The reader marks these entries with a star. This flag does not measure popularity or performance.
 - **Links:** `paper_links` and `code_links` are arrays of `{label, url}` objects; `sources` is an array of evidence URLs.
 - **Under-review `review.reason_code` values:** `scope`, `artifact`, `family_identity`, `terms`, `duplication`, `multiple`.
+
+## Interactive reader
+
+- The page runs searches locally. A URL fragment such as `#bfm-scchat` opens the published record. A reserved ID leads to a review notice with no result row. The [reader configuration](https://raw.githubusercontent.com/MichaLie/bio-foundation-models-wiki/main/reader_links.json) contains navigation and source notices. These annotations do not alter or reverify the release data.
+- A title hint, a spacing variant or a related mention may help locate a record. Use the exact name, ID, aliases and cited sources to establish identity. Distinguish the benchmark edition or model version. Do not treat a search hint as a new alias.
+- The **Code + weights** filter uses only the brief “Open code + weights” and “Public code + weights” statements for model records, including those with the standard non-commercial qualification. It omits longer statements even when they describe public weights. Other labels group the leading wording under **Gated / by request**, **Model hub**, **Web / API**, **Paper / project** or **Detailed terms**. Quote the full `status` from JSON. The grouping does not establish a right to reuse any component.
+- A resource link may lead to documentation, a service, data or a repository. Read the dated notices before relying on cited addresses. Earlier releases preserve superseded citations. Check the [release notes](https://github.com/MichaLie/bio-foundation-models-wiki/blob/main/CHANGELOG.md) for corrections.
