@@ -6,4 +6,6 @@ Suggested attribution: **Biological Foundation Models — Researcher Index, Mich
 
 This licence applies only to material for which the publisher has authority to grant reuse rights. It does not relicense third-party papers, model weights, source code, datasets, hosted services, quotations, or other linked resources. Institutional and community names, logos, and trademarks—including IMG CAS and ELIXIR marks—are excluded and remain subject to their owners' rules. Affiliation or dedication does not imply endorsement.
 
+Adapted search vocabulary files derived from Research Tool Navigator, EDAM, and EDAM Bioimaging (`search_terms.json` and the corresponding embedded reader vocabulary) are excluded from the CC BY 4.0 licence above and remain licensed under the [Creative Commons Attribution-ShareAlike 4.0 International licence](https://creativecommons.org/licenses/by-sa/4.0/) (CC BY-SA 4.0), with attribution to EDAM and EDAM Bioimaging contributors.
+
 Maintenance and build software are separately licensed under the MIT License in `LICENSE-CODE`.

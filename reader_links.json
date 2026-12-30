@@ -304,18 +304,10 @@
   "source_notes": {
     "bfm-proteindj": [
       {
-        "checked": "2026-12-20",
+        "checked": "2026-12-30",
         "source": "https://github.com/HardyLaboratory/proteindj/releases/tag/v3.0.2",
         "unavailable": false,
-        "text": "The 4 December review covers v3.0.2. The supporting file is available in that release. Later versions may differ."
-      }
-    ],
-    "bfm-ceno": [
-      {
-        "checked": "2026-12-20",
-        "source": "https://huggingface.co/CladeTeam/CENO-1B-base",
-        "unavailable": false,
-        "text": "The model hub redirects this citation to a different checkpoint name in the same account. Check the version before comparing results."
+        "text": "The 4 December review covers v3.0.2. The supporting file is available in that release. Tag v3.1.0 was observed on 30 December and has not yet undergone full downstream licence re-audit."
       }
     ],
     "bfm-instanovo-fm": [
@@ -332,14 +324,6 @@
         "source": "https://odesign1.github.io/",
         "unavailable": false,
         "text": "The project page works. Its web server presented a certificate for a different hostname, so the catalogue omits the direct server link."
-      }
-    ],
-    "bfm-xtrimopglm": [
-      {
-        "checked": "2026-12-20",
-        "source": "https://huggingface.co/biomap-research/xtrimopglm-1b-mlm",
-        "unavailable": false,
-        "text": "The model link redirects to a renamed listing in the same account. Check the identifier when citing a version."
       }
     ]
   }

@@ -24,7 +24,7 @@ Reports are written to `.maintenance-output/` and are ignored by Git. CI uploads
 
 ## Checking the interactive reader
 
-Edit `build_html.py`, `index_reader.html`, `index_reader.css`, `index_reader.js` and `reader_links.json`. Run `python3 build.py` to regenerate the two HTML copies. The generated page embeds the records and uses the existing local font. It needs no web server.
+Edit `build_html.py`, `index_reader.html`, `index_reader.css`, `index_reader.js`, `task_search.js`, `search_terms.json` and `reader_links.json`. Run `python3 build.py` to regenerate the two HTML copies. The generated page embeds the records and uses the existing local font. It needs no web server.
 
 The offline tests in `maintenance/test_reader.py` run with the unit tests above. They compare both HTML copies with the current catalogue and keep the register lookup limited to identifiers, names, aliases, reason class and date. They also check local links, access wording, review pairs and annotations.
 
@@ -39,3 +39,5 @@ node maintenance/check_reader.cjs webkit
 The browser tests open `docs/index.html` as a file. You can also set `READER_URL` to the equivalent page served on loopback. The harness blocks other destinations. It checks every name, alias, stable ID, task set, pair of filters, year choice and sort control. It opens each record, compares the full access text and visible links, exercises reserved IDs and checks the sticky table and small-screen layout.
 
 When the data change, review dated notices against the cited source and confirm that the edition hints still point to the right sides of the register. A broken secondary citation and a missing project are different questions. Check each companion link on the live site, including the selected anchor. For a comparison, verify the shared publication or repository. A worked example describes a research question and carries no claim about model performance.
+
+See [monthly reader search checks](../MAINTENANCE.md#monthly-reader-search-checks) for the offline task and update tests.

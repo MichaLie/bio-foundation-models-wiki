@@ -63,7 +63,7 @@ __READER_STYLE__
   <details id="search-help">
     <summary>Search tips</summary>
     <p>Try <strong>scGPT</strong>, <strong>EVA</strong> or <strong>bfm-storm</strong>. A precise name, alias or ID takes priority. Short names can identify several records. Check the full name and modality. Other mentions appear separately. Spaces and hyphens can vary in names.</p>
-    <p>Keyword searches match all words across names, descriptions, uses, inputs, outputs, access and evidence notes. Try <strong>spatial transcriptomics</strong>. Search stays in this browser.</p>
+    <p>Try <strong>single-cell counts to cell embeddings</strong>. Task search recognises related terms. Choose <strong>Search as keywords</strong> to look for the words you typed. Try fewer words or a broader term if needed. Search stays in this browser.</p>
     <p>Choose several modalities, access labels or evidence states to include any selection within that group. Year and each “Limit to” option narrow the results further. Counts on buttons refer to the full catalogue. <strong>Clear filters</strong> keeps the search. <strong>Reset all</strong> also clears the search and sorting.</p>
     <p>Press Enter in the search box to jump to results. Escape clears your search. Choose a record’s ID to share a direct link. It contains only that ID.</p>
   </details>
@@ -74,7 +74,7 @@ __READER_STYLE__
   <div class="searchrow">
     <div class="searchfield">
       <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="6.8"/><path d="M16 16l5 5"/></svg>
-      <input id="q" type="search" aria-label="Search the catalogue" aria-describedby="hint" placeholder="Name, alias, keyword or ID" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <input id="q" type="search" aria-label="Search the catalogue" aria-describedby="hint" placeholder="Name, ID or task, e.g. cell embeddings" autocomplete="off" autocapitalize="off" spellcheck="false">
       <span class="sr" id="hint">Enter jumps to results. Escape clears your search. Searches stay in this browser.</span>
       <button id="clear-search" type="button" aria-label="Clear search" hidden>
         <svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4l12 12M16 4L4 16"/></svg>
@@ -102,6 +102,10 @@ __READER_STYLE__
 </section>
 
 <section id="results" class="interactive" tabindex="-1" aria-label="Matching records">
+  <div id="relatedSearch" hidden>
+    <span role="status" id="matchTerms"></span>
+    <button type="button" class="inline" id="searchMode"></button>
+  </div>
   <div id="readerNote" tabindex="-1" aria-live="polite" hidden></div>
   <div class="tablewrap">
     <table class="main">
@@ -130,11 +134,17 @@ __READER_STYLE__
   </nav>
   <p>Explore related catalogues · <a href="https://michalie.github.io/research-coding-agents-wiki/">Coding Agents</a> · <a href="https://michalie.github.io/autonomous-stem-agents-wiki/">Science Agents</a></p>
   <p>Catalogue by Michaela Liegertová · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. External resources and logos retain their own terms. Affiliation and dedication do not imply endorsement.</p>
+  <p>Search vocabulary adapted from Research Tool Navigator and the <a href="https://edamontology.org/">EDAM</a> and EDAM Bioimaging contributors · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
 </footer>
 </div>
 <script id="catalogue-data" type="application/json">__READER_DATA__</script>
+<script id="search-terms" type="application/json">__SEARCH_TERMS__</script>
 <script>
+'use strict';
+{
+__TASK_SCRIPT__
 __READER_SCRIPT__
+}
 </script>
 </body>
 </html>

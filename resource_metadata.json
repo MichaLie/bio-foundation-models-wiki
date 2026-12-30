@@ -3,21 +3,21 @@
   "profile": "foundation-models",
   "title": "Biological Foundation Models - Researcher Index",
   "description": "A curated, filterable catalog of foundation models and related resources for biological sequences, molecules, structures, omics, cells, and tissue images.",
-  "resource_version": "2.5.1",
+  "resource_version": "2.6.0",
   "issued": "2026-06-16",
-  "modified": "2026-12-20",
-  "evidence_review_date": "2026-12-04",
+  "modified": "2026-12-30",
+  "evidence_review_date": "2026-12-30",
   "data_file": "models_final.json",
   "schema_file": "schema.json",
   "under_review_file": "records_under_review.json",
   "under_review_schema_file": "records_under_review.schema.json",
   "repository": "https://github.com/MichaLie/bio-foundation-models-wiki",
-  "baseline_commit": "aad2a26854694613b956104e4782b2d107b36de5",
-  "baseline_commit_url": "https://github.com/MichaLie/bio-foundation-models-wiki/commit/aad2a26854694613b956104e4782b2d107b36de5",
-  "release_ref": "https://github.com/MichaLie/bio-foundation-models-wiki/releases/tag/v2.5.1",
+  "baseline_commit": "aabab9988ddb7016de2c2ce5e5ca992ff1401999",
+  "baseline_commit_url": "https://github.com/MichaLie/bio-foundation-models-wiki/commit/aabab9988ddb7016de2c2ce5e5ca992ff1401999",
+  "release_ref": "https://github.com/MichaLie/bio-foundation-models-wiki/releases/tag/v2.6.0",
   "legacy_snapshot_commit": "e608549ed498aca31921d08a16e424b99ef233aa",
   "legacy_snapshot_date": "2026-06-16",
-  "baseline_data_date": "2026-12-04",
+  "baseline_data_date": "2026-12-30",
   "id_prefix": "bfm",
   "creator": {
     "type": "Person",
@@ -42,7 +42,7 @@
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "code_license": "https://spdx.org/licenses/MIT.html",
   "rights_statement": "Catalog data, metadata, and original documentation are licensed under CC BY 4.0; maintenance and build software are licensed under MIT. Third-party papers, model artifacts, external software, services, logos, and trademarks remain under their own terms. IMG CAS is the curator's affiliation, not the publisher or an endorsement.",
-  "provenance": "The catalogue draws on primary publications, official project pages, repositories, model hubs and access statements. The 4 December 2026 review covered all ten modalities, new and held candidates and targeted corrections. The 20 December update revises the reader and three references. It preserves the record IDs, review register, evidence dates and access classifications. The public files are built from the canonical JSON.",
+  "provenance": "The catalogue draws on primary publications, official project pages, repositories, model hubs, and explicit licence or access statements. The 30 December 2026 review covered all ten modalities across independent discovery lanes, all 110 held candidates, targeted retained-record updates, and adversarial cross-catalogue review. It adds 22 records, promotes 1 previously held record (bfm-haiku), updates 55 retained records (54 adjudicated updates plus 1 curator-flagged cross-catalogue duplicate), refreshes evidence on 29 held candidates, and places 28 deduplicated candidates on the under-review register. The canonical displayed catalogue contains 624 records; 137 unresolved candidates remain in the separate under-review register. Unchanged records and narrow link or version updates preserve their prior verification dates. The public files are built deterministically from the canonical JSON.",
   "is_part_of": "https://michalie.github.io/",
   "keywords": [
     "biological foundation models",
@@ -53,5 +53,5 @@
     "single-cell",
     "ELIXIR"
   ],
-  "evidence_statement": "The catalogue contains 601 records. Of these, 227 are verified and 374 carry qualifications. Another 110 candidates remain under review. The evidence review on 4 December 2026 covered new and promoted entries, targeted corrections, earlier leads and the review register. Link corrections on 20 December preserve the original verification dates. Consult each record for its evidence and access conditions."
+  "evidence_statement": "The catalogue contains 624 records. Of these, 226 are verified and 398 carry qualifications. Another 137 candidates remain under review. The evidence review on 30 December 2026 covered 22 new additions, 1 promoted record, 13 fully re-verified retained records, 42 narrow link or version updates preserving original verification dates, and the under-review register. Consult each record for its evidence and access conditions."
 }

@@ -19,6 +19,8 @@ python3 scripts/audit_links.py --workers 24 --timeout 20
 git diff --check
 ```
 
+Follow the Chrome fallback in `MAINTENANCE.md` for inconclusive links or missing evidence before deciding on a record or advancing its verification date.
+
 7. Inspect the local rendered site and machine-readable distributions. Run `python3 validate_catalog.py --release` only as the final eligibility check.
 
 Never push, deploy Pages, create a release/DOI, or publish a FAIR badge unless the human owner explicitly authorizes that action after reviewing the complete preview and a passing release gate.

@@ -22,7 +22,7 @@
       "dcat:accessURL": {
         "@id": "https://michalie.github.io/bio-foundation-models-wiki/"
       },
-      "dcat:byteSize": 1435932,
+      "dcat:byteSize": 1514808,
       "dcat:downloadURL": {
         "@id": "https://michalie.github.io/bio-foundation-models-wiki/models_final.json"
       },
@@ -36,7 +36,7 @@
         "spdx:algorithm": {
           "@id": "http://spdx.org/rdf/terms#checksumAlgorithm_sha256"
         },
-        "spdx:checksumValue": "5ff53d134772ba71be9e549477fe1684ba900a8de81808ec35ab7f87c166e2e0"
+        "spdx:checksumValue": "1d6f52c192b3fb4748b34923b4676b11c441cf72f3df0c59fd5e03c4bd297f59"
       }
     },
     {
@@ -134,9 +134,9 @@
   },
   "dct:modified": {
     "@type": "xsd:date",
-    "@value": "2026-12-20"
+    "@value": "2026-12-30"
   },
-  "dct:provenance": "The catalogue draws on primary publications, official project pages, repositories, model hubs and access statements. The 4 December 2026 review covered all ten modalities, new and held candidates and targeted corrections. The 20 December update revises the reader and three references. It preserves the record IDs, review register, evidence dates and access classifications. The public files are built from the canonical JSON.",
+  "dct:provenance": "The catalogue draws on primary publications, official project pages, repositories, model hubs, and explicit licence or access statements. The 30 December 2026 review covered all ten modalities across independent discovery lanes, all 110 held candidates, targeted retained-record updates, and adversarial cross-catalogue review. It adds 22 records, promotes 1 previously held record (bfm-haiku), updates 55 retained records (54 adjudicated updates plus 1 curator-flagged cross-catalogue duplicate), refreshes evidence on 29 held candidates, and places 28 deduplicated candidates on the under-review register. The canonical displayed catalogue contains 624 records; 137 unresolved candidates remain in the separate under-review register. Unchanged records and narrow link or version updates preserve their prior verification dates. The public files are built deterministically from the canonical JSON.",
   "dct:publisher": {
     "@id": "https://github.com/MichaLie",
     "@type": "schema:Person",
@@ -154,7 +154,7 @@
     "dct:description": "Audited candidates excluded from the displayed canonical index until their scope, artifact, identity, duplication, or reuse-term issue is resolved.",
     "dct:title": "Biological Foundation Models — records under review",
     "dct:type": "Editorial under-review register; not part of the canonical displayed catalog",
-    "schema:numberOfItems": 110
+    "schema:numberOfItems": 137
   },
   "dct:rights": "Catalog data, metadata, and original documentation are licensed under CC BY 4.0; maintenance and build software are licensed under MIT. Third-party papers, model artifacts, external software, services, logos, and trademarks remain under their own terms. IMG CAS is the curator's affiliation, not the publisher or an endorsement.",
   "dct:source": {
@@ -162,22 +162,22 @@
   },
   "dct:title": "Biological Foundation Models - Researcher Index",
   "prov:wasDerivedFrom": {
-    "@id": "https://github.com/MichaLie/bio-foundation-models-wiki/commit/aad2a26854694613b956104e4782b2d107b36de5"
+    "@id": "https://github.com/MichaLie/bio-foundation-models-wiki/commit/aabab9988ddb7016de2c2ce5e5ca992ff1401999"
   },
   "prov:wasGeneratedBy": {
-    "@id": "https://github.com/MichaLie/bio-foundation-models-wiki/releases/tag/v2.5.1",
+    "@id": "https://github.com/MichaLie/bio-foundation-models-wiki/releases/tag/v2.6.0",
     "@type": "prov:Activity",
     "dct:type": "Versioned release build",
     "prov:endedAtTime": {
       "@type": "xsd:date",
-      "@value": "2026-12-20"
+      "@value": "2026-12-30"
     },
     "prov:used": [
       {
         "@id": "https://github.com/MichaLie/bio-foundation-models-wiki"
       },
       {
-        "@id": "https://github.com/MichaLie/bio-foundation-models-wiki/commit/aad2a26854694613b956104e4782b2d107b36de5"
+        "@id": "https://github.com/MichaLie/bio-foundation-models-wiki/commit/aabab9988ddb7016de2c2ce5e5ca992ff1401999"
       }
     ]
   },
@@ -192,7 +192,7 @@
     "schema:email": "mailto:michaela.liegertova@img.cas.cz",
     "schema:name": "Michaela Liegertová"
   },
-  "schema:dateModified": "2026-12-20",
+  "schema:dateModified": "2026-12-30",
   "schema:description": "A curated, filterable catalog of foundation models and related resources for biological sequences, molecules, structures, omics, cells, and tissue images.",
   "schema:identifier": "https://michalie.github.io/bio-foundation-models-wiki/",
   "schema:isAccessibleForFree": true,
@@ -200,12 +200,12 @@
     "@id": "https://creativecommons.org/licenses/by/4.0/"
   },
   "schema:name": "Biological Foundation Models - Researcher Index",
-  "schema:numberOfItems": 601,
+  "schema:numberOfItems": 624,
   "schema:sameAs": {
     "@id": "https://github.com/MichaLie/bio-foundation-models-wiki"
   },
   "schema:url": {
     "@id": "https://michalie.github.io/bio-foundation-models-wiki/"
   },
-  "schema:version": "2.5.1"
+  "schema:version": "2.6.0"
 }
