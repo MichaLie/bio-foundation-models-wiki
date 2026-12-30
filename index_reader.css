@@ -313,7 +313,10 @@ footer p { margin: 8px 0 }
 @media (forced-colors:active) {
   [aria-pressed=true],.open .exp { outline: 2px solid Highlight; outline-offset: -3px }
 }
+#relatedSearch { margin: 4px 0 8px; color: var(--muted); font-size: .97rem; overflow-wrap: anywhere }
+#relatedSearch .inline { margin-left: .4rem; min-height: 34px; text-decoration: underline; text-underline-offset: .18em }
 @media print {
+  #searchMode { display: none }
   .pathnav,.guides,.controls,#filter-panel,#back,.skip { display:none }
   thead th { position:static }
   .row { break-inside:avoid }

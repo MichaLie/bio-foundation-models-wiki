@@ -2,6 +2,14 @@
 
 All notable public changes to this resource are documented here.
 
+## 2.6.0 — 2026-12-30
+
+- Added 22 verified models, platforms, and benchmarks across eight modalities (9 from the sequence/omics/molecule lane, 13 from the structure/spatial/multimodal/platform/benchmark lane after deduplicating `bfm-pi-ultraprot` into a single `protein` record) and promoted 1 previously held record (`bfm-haiku`, preserving its reserved ID after release v1.0.0 added the Penn Academic Software License Agreement), taking the displayed catalog from 601 to **624** records (`226` verified, `398` verified with limits).
+- Re-reviewed all 110 held candidates (1 promoted, 29 deep-live-verified with refreshed evidence, 80 automated-probe kept) and placed 28 deduplicated new candidates on the under-review register (19 from Lane A, 9 from Lane B, deduplicating `bfm-fishi-c` into `dna` and matching `hEVO` to existing `bfm-hevo`), taking the separate register from 110 to **137** entries with zero active/held ID overlap.
+- Updated 55 existing displayed records: 54 adjudicated updates (12 fully re-verified with `verified: 2026-12-30` — peer-reviewed journal versions for AIDO.Protein-16B/ProteinMoE, Pinal, AbLang2/TCRLang, NaFM, and ChemDFM; KERMT v2.1.0; TEDDY Apache-2.0 weights confirmation; OpenDDE v2.0.1 and OpenDDE-v2 Community License; μSAM v2.1.0; BioNeMo Inference Runtime v0.3.0; ChatCell preprint withdrawal notice; HoloCell GPL-3.0 licence note — plus 42 narrow link, redirect, or version updates strictly preserving their prior `verified` dates) and 1 curator-flagged cross-catalogue duplicate update (`bfm-scchat`, re-verified `2026-12-30` to disclose its unlicensed LLM co-pilot status and exact overlap with `asa-scchat` while preserving its stable ID pending human removal sign-off; 13 retained records re-verified to `2026-12-30` in total).
+- Hardened the standalone reader and vocabulary: fixed `index_reader.js` I/O arrow splitting to handle two-way arrows (`<->`, `↔`, `⇆`, `⇄`) and multi-clause `;` descriptions left-to-right; aligned `task_search.js` plural `(?:models?|llms?) locally` guard across all three readers; deduplicated repeated evidence tokens (`searching`, `analyses`) in `search_terms.json`; added an explicit CC BY-SA 4.0 carve-out for the adapted EDAM/Navigator search vocabulary in `LICENSE-CONTENT.md`; and updated `reader_links.json` source notices (`bfm-proteindj` refreshed; resolved redirect notices removed for `bfm-ceno` and `bfm-xtrimopglm`).
+- Recorded method, coverage limits, and every adjudicated decision in `evidence/DISCOVERY_AUDIT_2026-12-30.md` and `evidence/refresh-2026-12-30/`.
+
 ## 2.5.1 — 2026-12-20
 
 - Corrected [three references](evidence/RELEASE_2026-12-20.md). ProteinDJ cites the version reviewed in December. ODesign retains the official project page while its server has a certificate error. OmniBioTE links to the same paper on PubMed Central. The other 598 records are unchanged.

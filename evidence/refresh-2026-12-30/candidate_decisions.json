@@ -1,0 +1,1940 @@
+[
+  {
+    "id": "bfm-granitechem",
+    "name": "GraniteChem",
+    "modality": "molecule",
+    "decision": "add",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "noncommercial": false,
+    "audit_state": "verified_with_limits",
+    "sources": [
+      "https://arxiv.org/abs/2612.15588",
+      "https://huggingface.co/ibm-research/granite-chem",
+      "https://github.com/ai4sd/llm-chem-bench",
+      "https://huggingface.co/spaces/jannisborn/GraniteChem"
+    ],
+    "note": ""
+  },
+  {
+    "id": "bfm-pi-ultraprot",
+    "name": "π-UltraProt",
+    "modality": "protein",
+    "decision": "add",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "noncommercial": false,
+    "audit_state": "verified_with_limits",
+    "sources": [
+      "https://doi.org/10.64898/2026.12.12.773531",
+      "https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.12.773531",
+      "https://github.com/AIMS-Lab-HKUSTGZ/UltraProt",
+      "https://huggingface.co/PanLiu/UltraProt"
+    ],
+    "note": "Merged single record under modality='protein' (per bfm-instanovo-fm precedent; supersedes fm-evidence-img multimodal duplicate)."
+  },
+  {
+    "id": "bfm-riboloop",
+    "name": "RiboLoop",
+    "modality": "rna",
+    "decision": "add",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "noncommercial": true,
+    "audit_state": "verified_with_limits",
+    "sources": [
+      "https://arxiv.org/abs/2612.12434",
+      "https://github.com/mbzuai-pai/RiboLoop",
+      "https://huggingface.co/mbzuai-pai-lab",
+      "https://huggingface.co/mbzuai-pai-lab/RiboLoop-FM-160M-Beta-Base",
+      "https://huggingface.co/mbzuai-pai-lab/RiboLoop-FM-100M-Alpha-Base",
+      "https://pa-interp.github.io/riboloop/"
+    ],
+    "note": ""
+  },
+  {
+    "id": "bfm-hvilm",
+    "name": "HViLM",
+    "modality": "dna",
+    "decision": "add",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "noncommercial": false,
+    "audit_state": "verified_with_limits",
+    "sources": [
+      "https://doi.org/10.1128/msystems.01240-26",
+      "https://doi.org/10.64898/2026.03.18.712700",
+      "https://huggingface.co/duttaprat/HViLM-base",
+      "https://github.com/duttaprat/HViLM",
+      "https://huggingface.co/datasets/duttaprat/HVUE"
+    ],
+    "note": ""
+  },
+  {
+    "id": "bfm-molgpf",
+    "name": "MolGPF",
+    "modality": "molecule",
+    "decision": "add",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "noncommercial": false,
+    "audit_state": "verified_with_limits",
+    "sources": [
+      "https://arxiv.org/abs/2612.00782",
+      "https://github.com/ShangChien/molgpf",
+      "https://github.com/ShangChien/molgpf/releases/tag/v1.1.0",
+      "https://pypi.org/project/molgpf/"
+    ],
+    "note": ""
+  },
+  {
+    "id": "bfm-hyff",
+    "name": "HyFF",
+    "modality": "molecule",
+    "decision": "add",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "noncommercial": false,
+    "audit_state": "verified_with_limits",
+    "sources": [
+      "https://arxiv.org/abs/2612.07616",
+      "https://github.com/Tencent-Hunyuan/Hyra-results/tree/main/AI4Science/hyff",
+      "https://github.com/Tencent-Hunyuan/Hyra-results/releases/tag/hyff-v0.2.0"
+    ],
+    "note": ""
+  },
+  {
+    "id": "bfm-nucengram",
+    "name": "NucEngram",
+    "modality": "dna",
+    "decision": "add",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "noncommercial": false,
+    "audit_state": "verified_with_limits",
+    "sources": [
+      "https://arxiv.org/abs/2612.08990",
+      "https://huggingface.co/FreakingPotato/NucEngram"
+    ],
+    "note": ""
+  },
+  {
+    "id": "bfm-proteinjepa",
+    "name": "ProteinJEPA",
+    "modality": "protein",
+    "decision": "add",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "noncommercial": true,
+    "audit_state": "verified_with_limits",
+    "sources": [
+      "https://arxiv.org/abs/2605.07554",
+      "https://openreview.net/forum?id=Y5mutDGK8R",
+      "https://huggingface.co/collections/GrimSqueaker/proteinjepa-6b2a6a8332507f1fad7f201d",
+      "https://huggingface.co/GrimSqueaker/ProteinJEPA-ESMC600M-continued-MLM-JEPA",
+      "https://huggingface.co/GrimSqueaker/ProteinJEPA-ESM2-150M-continued-MLM-JEPA",
+      "https://huggingface.co/GrimSqueaker/ProteinJEPA-ESMC600M-scratch-MLM-JEPA"
+    ],
+    "note": ""
+  },
+  {
+    "id": "bfm-alphagenome-2",
+    "name": "AlphaGenome 2",
+    "modality": "dna",
+    "decision": "add",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "noncommercial": true,
+    "audit_state": "verified_with_limits",
+    "sources": [
+      "https://doi.org/10.64898/2026.11.11.765857",
+      "https://github.com/google-deepmind/alphagenome",
+      "https://www.alphagenomedocs.com/",
+      "https://alphagenome.google/api",
+      "https://pypi.org/project/alphagenome/"
+    ],
+    "note": ""
+  },
+  {
+    "id": "bfm-simplefold2",
+    "name": "SimpleFold2",
+    "modality": "complex",
+    "decision": "add",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "noncommercial": true,
+    "audit_state": "verified_with_limits",
+    "sources": [
+      "https://arxiv.org/abs/2612.08478",
+      "https://arxiv.org/html/2612.08478",
+      "https://github.com/apple-aiml-research/ml-simplefold",
+      "https://raw.githubusercontent.com/apple/ml-simplefold/main/LICENSE",
+      "https://raw.githubusercontent.com/apple/ml-simplefold/main/LICENSE_MODEL",
+      "https://huggingface.co/api/models/apple/simplefold2_3b",
+      "https://huggingface.co/api/models/apple/simplefold2_confidence",
+      "https://huggingface.co/apple/simplefold2_3b",
+      "https://huggingface.co/apple/simplefold2_850m",
+      "https://huggingface.co/apple/simplefold2_410m",
+      "https://huggingface.co/apple/simplefold2_155m",
+      "https://huggingface.co/apple/simplefold2_confidence"
+    ],
+    "note": "Map proposed_id -> id, add date_added='2026-12-30' and audit_source='evidence/refresh-2026-12-30/candidate_decisions.json' per schema.json."
+  },
+  {
+    "id": "bfm-hydenovo-1-0",
+    "name": "HyDeNovo-1.0",
+    "modality": "complex",
+    "decision": "add",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "noncommercial": false,
+    "audit_state": "verified_with_limits",
+    "sources": [
+      "https://github.com/Tencent-Hunyuan/Hyra-results/tree/main/AI4Science/hydenovo",
+      "https://raw.githubusercontent.com/Tencent-Hunyuan/Hyra-results/main/AI4Science/hydenovo/README.md",
+      "https://raw.githubusercontent.com/Tencent-Hunyuan/Hyra-results/main/AI4Science/hydenovo/MODEL_CARD.md",
+      "https://raw.githubusercontent.com/Tencent-Hunyuan/Hyra-results/main/AI4Science/hydenovo/docs/CHECKPOINTS.md",
+      "https://raw.githubusercontent.com/Tencent-Hunyuan/Hyra-results/main/AI4Science/hydenovo/LICENSE",
+      "https://github.com/Tencent-Hunyuan/Hyra-results/blob/main/AI4Science/hydenovo/HyDeNovo_Technical_Report.pdf",
+      "https://github.com/Tencent-Hunyuan/Hyra-results/releases/tag/hydenovo-weights"
+    ],
+    "note": "Map proposed_id -> id, add date_added='2026-12-30' and audit_source='evidence/refresh-2026-12-30/candidate_decisions.json' per schema.json."
+  },
+  {
+    "id": "bfm-lq-molecule",
+    "name": "LQ-Molecule",
+    "modality": "complex",
+    "decision": "add",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "noncommercial": true,
+    "audit_state": "verified_with_limits",
+    "sources": [
+      "https://arxiv.org/abs/2612.11317",
+      "https://huggingface.co/api/models/LingQiongAILab/LQ-Molecule",
+      "https://huggingface.co/LingQiongAILab/LQ-Molecule/raw/main/README.md",
+      "https://huggingface.co/LingQiongAILab/LQ-Molecule/raw/main/LICENSE",
+      "https://huggingface.co/LingQiongAILab/LQ-Molecule/raw/main/NOTICE",
+      "https://raw.githubusercontent.com/LingQiong-AI-Lab/LQ-Molecule/main/LICENSE",
+      "https://huggingface.co/LingQiongAILab/LQ-Molecule",
+      "https://github.com/LingQiong-AI-Lab/LQ-Molecule"
+    ],
+    "note": "Map proposed_id -> id, add date_added='2026-12-30' and audit_source='evidence/refresh-2026-12-30/candidate_decisions.json' per schema.json."
+  },
+  {
+    "id": "bfm-complexmpnn",
+    "name": "ComplexMPNN",
+    "modality": "complex",
+    "decision": "add",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "noncommercial": false,
+    "audit_state": "verified_with_limits",
+    "sources": [
+      "https://arxiv.org/abs/2612.27676",
+      "https://github.com/OpenRaiser/ComplexMPNN",
+      "https://raw.githubusercontent.com/OpenRaiser/ComplexMPNN/main/README.md",
+      "https://raw.githubusercontent.com/OpenRaiser/ComplexMPNN/main/LICENSE",
+      "https://raw.githubusercontent.com/OpenRaiser/ComplexMPNN/main/weights/complexmpnn.pt",
+      "https://openraiser.github.io/ComplexMPNN/",
+      "https://www.modelscope.cn/datasets/yijiezhang/FineBio-Inv"
+    ],
+    "note": "Map proposed_id -> id, add date_added='2026-12-30' and audit_source='evidence/refresh-2026-12-30/candidate_decisions.json' per schema.json."
+  },
+  {
+    "id": "bfm-moozy",
+    "name": "MOOZY",
+    "modality": "spatial",
+    "decision": "add",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "noncommercial": true,
+    "audit_state": "verified_with_limits",
+    "sources": [
+      "https://arxiv.org/abs/2603.27048",
+      "https://github.com/AtlasAnalyticsLab/MOOZY",
+      "https://raw.githubusercontent.com/AtlasAnalyticsLab/MOOZY/main/LICENSE",
+      "https://huggingface.co/api/models/AtlasAnalyticsLab/MOOZY",
+      "https://pypi.org/pypi/moozy/json",
+      "https://huggingface.co/AtlasAnalyticsLab/MOOZY",
+      "https://pypi.org/project/moozy/"
+    ],
+    "note": "Map proposed_id -> id, add date_added='2026-12-30' and audit_source='evidence/refresh-2026-12-30/candidate_decisions.json' per schema.json."
+  },
+  {
+    "id": "bfm-pixcell",
+    "name": "PixCell",
+    "modality": "spatial",
+    "decision": "add",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "noncommercial": true,
+    "audit_state": "verified_with_limits",
+    "sources": [
+      "https://arxiv.org/abs/2506.05127",
+      "https://github.com/cvlab-stonybrook/PixCell",
+      "https://raw.githubusercontent.com/cvlab-stonybrook/PixCell/main/LICENSE",
+      "https://huggingface.co/api/models/StonyBrook-CVLab/PixCell-256",
+      "https://huggingface.co/api/models/StonyBrook-CVLab/PixCell-1024",
+      "https://huggingface.co/StonyBrook-CVLab/PixCell-256",
+      "https://huggingface.co/StonyBrook-CVLab/PixCell-1024"
+    ],
+    "note": "Map proposed_id -> id, add date_added='2026-12-30' and audit_source='evidence/refresh-2026-12-30/candidate_decisions.json' per schema.json."
+  },
+  {
+    "id": "bfm-spafoundation",
+    "name": "SpaFoundation",
+    "modality": "spatial",
+    "decision": "add",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "noncommercial": false,
+    "audit_state": "verified_with_limits",
+    "sources": [
+      "https://doi.org/10.1101/2025.08.07.669202",
+      "https://github.com/NingZhangCSUBio/SpaFoundation",
+      "https://raw.githubusercontent.com/NingZhangCSUBio/SpaFoundation/main/LICENSE",
+      "https://raw.githubusercontent.com/NingZhangCSUBio/SpaFoundation/main/README.md",
+      "https://huggingface.co/api/models/ZNfiona1997/SpaFoundation",
+      "https://huggingface.co/ZNfiona1997/SpaFoundation"
+    ],
+    "note": "Map proposed_id -> id, add date_added='2026-12-30' and audit_source='evidence/refresh-2026-12-30/candidate_decisions.json' per schema.json."
+  },
+  {
+    "id": "bfm-pathryoshka",
+    "name": "Pathryoshka",
+    "modality": "spatial",
+    "decision": "add",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "noncommercial": true,
+    "audit_state": "verified_with_limits",
+    "sources": [
+      "https://arxiv.org/abs/2511.23204",
+      "https://arxiv.org/html/2511.23204",
+      "https://huggingface.co/api/models/SchuefflerLab/Pathryoshka-B",
+      "https://huggingface.co/SchuefflerLab/Pathryoshka-B"
+    ],
+    "note": "Map proposed_id -> id, add date_added='2026-12-30' and audit_source='evidence/refresh-2026-12-30/candidate_decisions.json' per schema.json."
+  },
+  {
+    "id": "bfm-rna-zoo",
+    "name": "RNA Zoo",
+    "modality": "platform",
+    "decision": "add",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "noncommercial": true,
+    "audit_state": "verified_with_limits",
+    "sources": [
+      "https://doi.org/10.64898/2026.12.13.773717",
+      "https://github.com/ericmalekos/RNA-Zoo",
+      "https://raw.githubusercontent.com/ericmalekos/RNA-Zoo/main/README.md",
+      "https://raw.githubusercontent.com/ericmalekos/RNA-Zoo/main/LICENSE",
+      "https://ericmalekos.github.io/RNA-Zoo/"
+    ],
+    "note": "Map proposed_id -> id, add date_added='2026-12-30' and audit_source='evidence/refresh-2026-12-30/candidate_decisions.json' per schema.json."
+  },
+  {
+    "id": "bfm-heimdall",
+    "name": "Heimdall",
+    "modality": "platform",
+    "decision": "add",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "noncommercial": false,
+    "audit_state": "verified_with_limits",
+    "sources": [
+      "https://doi.org/10.1016/j.xgen.2026.101458",
+      "https://github.com/ma-compbio-lab/Heimdall",
+      "https://raw.githubusercontent.com/ma-compbio-lab/Heimdall/main/README.md",
+      "https://raw.githubusercontent.com/ma-compbio-lab/Heimdall/main/LICENSE",
+      "https://heimdall-doc.readthedocs.io/en/latest/"
+    ],
+    "note": "Map proposed_id -> id, add date_added='2026-12-30' and audit_source='evidence/refresh-2026-12-30/candidate_decisions.json' per schema.json."
+  },
+  {
+    "id": "bfm-sepia",
+    "name": "Sepia",
+    "modality": "benchmark",
+    "decision": "add",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "noncommercial": true,
+    "audit_state": "verified_with_limits",
+    "sources": [
+      "https://arxiv.org/abs/2612.16520",
+      "https://github.com/wearewaiv/sepia",
+      "https://raw.githubusercontent.com/wearewaiv/sepia/main/README.md",
+      "https://raw.githubusercontent.com/wearewaiv/sepia/main/LICENSE",
+      "https://wearewaiv.github.io/sepia/"
+    ],
+    "note": "Map proposed_id -> id, add date_added='2026-12-30' and audit_source='evidence/refresh-2026-12-30/candidate_decisions.json' per schema.json."
+  },
+  {
+    "id": "bfm-mislocus",
+    "name": "MisLocus",
+    "modality": "benchmark",
+    "decision": "add",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "noncommercial": true,
+    "audit_state": "verified_with_limits",
+    "sources": [
+      "https://arxiv.org/abs/2612.29218",
+      "https://github.com/carpenter-shen-lab/mislocus",
+      "https://raw.githubusercontent.com/carpenter-shen-lab/mislocus/main/LICENSE",
+      "https://raw.githubusercontent.com/carpenter-shen-lab/mislocus/main/README.md",
+      "https://huggingface.co/datasets/carpenter-shen-lab/MisLocus",
+      "https://huggingface.co/datasets/carpenter-shen-lab/MisLocus/raw/main/LICENSE",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13916794/",
+      "https://github.com/carpenter-shen-lab/mislocus-paper"
+    ],
+    "note": "Map proposed_id -> id, add date_added='2026-12-30' and audit_source='evidence/refresh-2026-12-30/candidate_decisions.json' per schema.json."
+  },
+  {
+    "id": "bfm-pace",
+    "name": "PaCE (Pathology Concept Examples)",
+    "modality": "benchmark",
+    "decision": "add",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "noncommercial": true,
+    "audit_state": "verified_with_limits",
+    "sources": [
+      "https://arxiv.org/abs/2612.32435",
+      "https://github.com/xinhez/pace",
+      "https://raw.githubusercontent.com/xinhez/pace/master/LICENSE",
+      "https://huggingface.co/api/datasets/xinhez/PaCE",
+      "https://huggingface.co/datasets/xinhez/PaCE/raw/main/README.md",
+      "https://huggingface.co/datasets/xinhez/PaCE",
+      "https://xinhez.github.io/pace/"
+    ],
+    "note": "Map proposed_id -> id, add date_added='2026-12-30' and audit_source='evidence/refresh-2026-12-30/candidate_decisions.json' per schema.json."
+  },
+  {
+    "id": "bfm-aido-protein-16b",
+    "name": "AIDO.Protein-16B",
+    "modality": "protein",
+    "decision": "correct_existing",
+    "update_type": "peer_reviewed_publication_and_alias",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-12-30",
+    "rationale": "Published in Nature Methods on 2026-12-15 (DOI 10.1038/s41592-026-03410-5, 'Mixture of experts enables efficient, effective and interpretable protein representation', Sun/Zou/Tao/Mahbub/Li/Zhuang/Wang/Cheng/Song/Xing) under the name ProteinMoE — exact match to bioRxiv 10.1101/2024.11.29.625425 (16B sparse-expert MoE PLM pretrained on 1.2T amino acids). Adding Nature Methods DOI and 'ProteinMoE' alias prevents duplicate ingestion and replaces reliance on challenge-gated OpenReview.",
+    "sources": [
+      "https://doi.org/10.1038/s41592-026-03410-5",
+      "https://api.biorxiv.org/details/biorxiv/10.1101/2024.11.29.625425",
+      "https://huggingface.co/genbio-ai/GB.Protein-16B"
+    ]
+  },
+  {
+    "id": "bfm-kermt",
+    "name": "KERMT (Contrastive KERMT)",
+    "modality": "molecule",
+    "decision": "correct_existing",
+    "update_type": "new_version_weights_and_release",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-10-10",
+    "verified": "2026-12-30",
+    "rationale": "On 2026-12-11, NVIDIA released KERMT v2.1.0 (github.com/NVIDIA-BioNeMo/KERMT/releases/tag/v2.1.0) and ungated checkpoint nvidia/NV-KERMT-70M-v2-1 (kermt_contrastive_v2.1.pt, pretrained on 10,059,020 molecules adding OpenADMET/PubChem/CYP sources) under the NVIDIA Open Model Agreement.",
+    "sources": [
+      "https://huggingface.co/nvidia/NV-KERMT-70M-v2-1",
+      "https://github.com/NVIDIA-BioNeMo/KERMT/releases/tag/v2.1.0",
+      "https://github.com/NVIDIA-BioNeMo/KERMT"
+    ]
+  },
+  {
+    "id": "bfm-teddy",
+    "name": "TEDDY",
+    "modality": "singlecell",
+    "decision": "correct_existing",
+    "update_type": "weights_confirmed_released",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-12-30",
+    "rationale": "Record previously stated 'model weight files not confirmed' (verified 2026-07-13). Live HF API inspection of Merck/TEDDY on 2026-12-30 confirms 3 ungated Apache-2.0 safetensors checkpoints inside subdirectories: teddy/models/teddy_g/70M/model.safetensors, 160M/model.safetensors, and 400M/model.safetensors.",
+    "sources": [
+      "https://huggingface.co/Merck/TEDDY",
+      "https://arxiv.org/abs/2503.03485"
+    ]
+  },
+  {
+    "id": "bfm-pinal-denovo-pinal",
+    "name": "Pinal (Denovo-Pinal)",
+    "modality": "protein",
+    "decision": "correct_existing",
+    "update_type": "peer_reviewed_publication",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-12-30",
+    "rationale": "bioRxiv API and Crossref confirm 10.1101/2024.08.01.606258 was published in Nature on 2026-10-21 (DOI 10.1038/s41586-026-11205-z, 'Programmable design of functional proteins from natural language'); raw GitHub LICENSE confirms Apache-2.0.",
+    "sources": [
+      "https://doi.org/10.1038/s41586-026-11205-z",
+      "https://api.biorxiv.org/details/biorxiv/10.1101/2024.08.01.606258",
+      "https://github.com/westlake-repl/Denovo-Pinal"
+    ]
+  },
+  {
+    "id": "bfm-ablang2-tcrlang",
+    "name": "AbLang2 / TCRLang",
+    "modality": "protein",
+    "decision": "correct_existing",
+    "update_type": "peer_reviewed_publication",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-12-30",
+    "rationale": "bioRxiv API and Crossref confirm 10.1101/2024.02.02.578678 was published in Bioinformatics (DOI 10.1093/bioinformatics/btae618, 2024-10-26); raw GitHub oxpig/AbLang2 LICENSE confirmed BSD-3-Clause.",
+    "sources": [
+      "https://doi.org/10.1093/bioinformatics/btae618",
+      "https://github.com/oxpig/AbLang2"
+    ]
+  },
+  {
+    "id": "bfm-nafm",
+    "name": "NaFM",
+    "modality": "molecule",
+    "decision": "correct_existing",
+    "update_type": "peer_reviewed_publication",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-12-30",
+    "rationale": "arXiv API and Crossref confirm arXiv:2503.17656 was published in Nature Machine Intelligence on 2026-04-29 (DOI 10.1038/s42256-026-01226-8, 'Pretraining a foundation model for small-molecule natural products'); TomAIDD/NaFM-Official raw LICENSE confirmed MIT.",
+    "sources": [
+      "https://doi.org/10.1038/s42256-026-01226-8",
+      "https://github.com/TomAIDD/NaFM-Official"
+    ]
+  },
+  {
+    "id": "bfm-chemdfm",
+    "name": "ChemDFM",
+    "modality": "molecule",
+    "decision": "correct_existing",
+    "update_type": "peer_reviewed_publication",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-12-30",
+    "rationale": "arXiv API and Crossref confirm arXiv:2401.14818 was published in Cell Reports Physical Science (DOI 10.1016/j.xcrp.2025.102523, 2025-04); OpenDFM/ChemDFM raw LICENSE confirmed Apache-2.0.",
+    "sources": [
+      "https://doi.org/10.1016/j.xcrp.2025.102523",
+      "https://github.com/OpenDFM/ChemDFM"
+    ]
+  },
+  {
+    "id": "bfm-gem-chemrl-gem",
+    "name": "GEM (ChemRL-GEM)",
+    "modality": "molecule",
+    "decision": "correct_existing",
+    "update_type": "peer_reviewed_publication",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-07-13",
+    "rationale": "arXiv API and Crossref confirm arXiv:2106.06130 was published in Nature Machine Intelligence (DOI 10.1038/s42256-021-00438-4, 2022-02-07). Preserving prior verified date (2026-07-13) because PaddleHelix model weights and non-commercial terms were not fully re-checked today.",
+    "sources": [
+      "https://doi.org/10.1038/s42256-021-00438-4"
+    ]
+  },
+  {
+    "id": "bfm-chatcell",
+    "name": "ChatCell",
+    "modality": "singlecell",
+    "decision": "correct_existing",
+    "update_type": "withdrawn_preprint_and_stale_audit_note",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-12-30",
+    "rationale": "Live check of arXiv:2402.08303 on 2026-12-30 reveals the author withdrew the preprint ('I have decided to temporarily withdraw this draft as I am in the process of making further revisions'). Additionally, audit_note still had stale wording 'but noncommercial:false' even though noncommercial is already true; HF zjunlp/chatcell-large remains ungated with license=None.",
+    "sources": [
+      "https://arxiv.org/abs/2402.08303",
+      "https://github.com/zjunlp/ChatCell",
+      "https://huggingface.co/zjunlp/chatcell-large"
+    ]
+  },
+  {
+    "id": "bfm-holocell",
+    "name": "HoloCell",
+    "modality": "singlecell",
+    "decision": "correct_existing",
+    "update_type": "licence_clarified_still_paper_only",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-12-30",
+    "rationale": "Live check of raw github.com/bjzgcai/HoloCell on 2026-12-30 confirms the repository now includes a GNU GPL v3.0 LICENSE file (resolving 'licence remains unresolved'), while the README still states 'currently under active preparation. Source code, pretrained model weights... will be released in a future update'.",
+    "sources": [
+      "https://github.com/bjzgcai/HoloCell",
+      "https://raw.githubusercontent.com/bjzgcai/HoloCell/HEAD/LICENSE"
+    ]
+  },
+  {
+    "id": "bfm-apicomplexan-gpn",
+    "name": "Apicomplexan GPN",
+    "modality": "dna",
+    "decision": "link_hygiene",
+    "update_type": "epmc_xml_to_pmc",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-12-04",
+    "verified": "2026-12-04",
+    "rationale": "Replace flaky Europe PMC fullTextXML (HTTP 503) in sources with verified HTTP 200 PMC article page https://pmc.ncbi.nlm.nih.gov/articles/PMC13802598/ (exact RELEASE_2026-12-20 bfm-omnibiote pattern).",
+    "url_replacement": {
+      "old": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13802598/fullTextXML",
+      "new": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13802598/"
+    }
+  },
+  {
+    "id": "bfm-chemical-dice-integrator",
+    "name": "Chemical Dice Integrator (CDI)",
+    "modality": "molecule",
+    "decision": "link_hygiene",
+    "update_type": "epmc_xml_to_pmc",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-12-04",
+    "verified": "2026-12-04",
+    "rationale": "Replace flaky Europe PMC fullTextXML (TimeoutError) in sources with verified HTTP 200 PMC article page https://pmc.ncbi.nlm.nih.gov/articles/PMC13683378/.",
+    "url_replacement": {
+      "old": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13683378/fullTextXML",
+      "new": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13683378/"
+    }
+  },
+  {
+    "id": "bfm-genna",
+    "name": "GenNA",
+    "modality": "dna",
+    "decision": "link_hygiene",
+    "update_type": "epmc_xml_to_pmc",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-12-04",
+    "verified": "2026-12-04",
+    "rationale": "Replace flaky Europe PMC fullTextXML (TimeoutError) in sources with verified HTTP 200 PMC article page https://pmc.ncbi.nlm.nih.gov/articles/PMC13781093/.",
+    "url_replacement": {
+      "old": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13781093/fullTextXML",
+      "new": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13781093/"
+    }
+  },
+  {
+    "id": "bfm-codonbert",
+    "name": "CodonBERT",
+    "modality": "rna",
+    "decision": "link_hygiene",
+    "update_type": "paywall_redirect_to_doi_pmc",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-07-13",
+    "rationale": "genome.cshlp.org/content/34/7/1027 returns 302 to paywall idp.sams-sigma.com; replace/supplement with Crossref-verified DOI https://doi.org/10.1101/gr.278870.123 and HTTP 200 PMC link https://pmc.ncbi.nlm.nih.gov/articles/PMC11368176/.",
+    "url_replacement": {
+      "old": "https://genome.cshlp.org/content/34/7/1027",
+      "new": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11368176/"
+    }
+  },
+  {
+    "id": "bfm-esm-1b-esm-1v",
+    "name": "ESM-1b / ESM-1v",
+    "modality": "protein",
+    "decision": "link_hygiene",
+    "update_type": "github_repo_move",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-07-13",
+    "rationale": "github.com/facebookresearch/esm permanently redirects to archived MIT repo github.com/Biohub/esm-archive (verified 2026-12-30; matches Dec-04 bfm-esm-2 update).",
+    "url_replacement": {
+      "old": "https://github.com/facebookresearch/esm",
+      "new": "https://github.com/Biohub/esm-archive"
+    }
+  },
+  {
+    "id": "bfm-esm-if1",
+    "name": "ESM-IF1",
+    "modality": "protein",
+    "decision": "link_hygiene",
+    "update_type": "github_repo_move",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-07-13",
+    "rationale": "github.com/facebookresearch/esm permanently redirects to archived MIT repo github.com/Biohub/esm-archive (verified 2026-12-30).",
+    "url_replacement": {
+      "old": "https://github.com/facebookresearch/esm",
+      "new": "https://github.com/Biohub/esm-archive"
+    }
+  },
+  {
+    "id": "bfm-esmfold",
+    "name": "ESMFold",
+    "modality": "protein",
+    "decision": "link_hygiene",
+    "update_type": "github_repo_move_and_crossref",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-07-13",
+    "rationale": "github.com/facebookresearch/esm redirects to archived MIT repo github.com/Biohub/esm-archive (verified 2026-12-30); also note api.crossref.org source returned 429 in link audit (keep science.org DOI link). Note: ESMFold2.1-Cutoff2025 belongs to bfm-esmfold2 (Lane B).",
+    "url_replacement": {
+      "old": "https://github.com/facebookresearch/esm",
+      "new": "https://github.com/Biohub/esm-archive"
+    }
+  },
+  {
+    "id": "bfm-msa-transformer",
+    "name": "MSA Transformer",
+    "modality": "protein",
+    "decision": "link_hygiene",
+    "update_type": "github_repo_move",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-07-13",
+    "rationale": "github.com/facebookresearch/esm permanently redirects to archived MIT repo github.com/Biohub/esm-archive (verified 2026-12-30).",
+    "url_replacement": {
+      "old": "https://github.com/facebookresearch/esm",
+      "new": "https://github.com/Biohub/esm-archive"
+    }
+  },
+  {
+    "id": "bfm-frameflow",
+    "name": "FrameFlow",
+    "modality": "protein",
+    "decision": "link_hygiene",
+    "update_type": "github_repo_move",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-09-11",
+    "verified": "2026-09-11",
+    "rationale": "github.com/microsoft/frame-flow moved to github.com/microsoft/protein-frame-flow (MIT LICENSE verified 2026-12-30).",
+    "url_replacement": {
+      "old": "https://github.com/microsoft/frame-flow",
+      "new": "https://github.com/microsoft/protein-frame-flow"
+    }
+  },
+  {
+    "id": "bfm-la-proteina",
+    "name": "La-Proteina",
+    "modality": "protein",
+    "decision": "link_hygiene",
+    "update_type": "github_org_move",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-07-13",
+    "rationale": "github.com/NVIDIA-Digital-Bio/la-proteina moved to github.com/NVIDIA-BioNeMo/la-proteina (README verified 2026-12-30; no root LICENSE file).",
+    "url_replacement": {
+      "old": "https://github.com/NVIDIA-Digital-Bio/la-proteina",
+      "new": "https://github.com/NVIDIA-BioNeMo/la-proteina"
+    }
+  },
+  {
+    "id": "bfm-gp-molformer",
+    "name": "GP-MoLFormer",
+    "modality": "molecule",
+    "decision": "link_hygiene",
+    "update_type": "github_org_move",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-07-13",
+    "rationale": "github.com/IBM/gp-molformer moved to github.com/IBM-Labs/gp-molformer (Apache-2.0 LICENSE verified 2026-12-30).",
+    "url_replacement": {
+      "old": "https://github.com/IBM/gp-molformer",
+      "new": "https://github.com/IBM-Labs/gp-molformer"
+    }
+  },
+  {
+    "id": "bfm-molformer",
+    "name": "MoLFormer",
+    "modality": "molecule",
+    "decision": "link_hygiene",
+    "update_type": "github_org_move",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-07-13",
+    "rationale": "github.com/IBM/molformer moved to github.com/IBM-Labs/molformer (Apache-2.0 LICENSE verified 2026-12-30).",
+    "url_replacement": {
+      "old": "https://github.com/IBM/molformer",
+      "new": "https://github.com/IBM-Labs/molformer"
+    }
+  },
+  {
+    "id": "bfm-mhg-ged",
+    "name": "MHG-GED (materials.mhg-ged)",
+    "modality": "molecule",
+    "decision": "link_hygiene",
+    "update_type": "github_org_move",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-12-04",
+    "verified": "2026-12-04",
+    "rationale": "github.com/IBM/materials moved to github.com/IBM-Labs/materials (Apache-2.0 LICENSE verified 2026-12-30).",
+    "url_replacement": {
+      "old": "https://github.com/IBM/materials",
+      "new": "https://github.com/IBM-Labs/materials"
+    }
+  },
+  {
+    "id": "bfm-selfies-ted",
+    "name": "SELFIES-TED (materials.selfies-ted)",
+    "modality": "molecule",
+    "decision": "link_hygiene",
+    "update_type": "github_org_move",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-12-04",
+    "verified": "2026-12-04",
+    "rationale": "github.com/IBM/materials moved to github.com/IBM-Labs/materials (Apache-2.0 LICENSE verified 2026-12-30).",
+    "url_replacement": {
+      "old": "https://github.com/IBM/materials",
+      "new": "https://github.com/IBM-Labs/materials"
+    }
+  },
+  {
+    "id": "bfm-smi-ssed-materials-smi-ssed",
+    "name": "SMI-SSED (materials.smi_ssed)",
+    "modality": "molecule",
+    "decision": "link_hygiene",
+    "update_type": "github_org_move",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-07-13",
+    "rationale": "github.com/IBM/materials moved to github.com/IBM-Labs/materials (Apache-2.0 LICENSE verified 2026-12-30).",
+    "url_replacement": {
+      "old": "https://github.com/IBM/materials",
+      "new": "https://github.com/IBM-Labs/materials"
+    }
+  },
+  {
+    "id": "bfm-smi-ted-materials-smi-ted",
+    "name": "SMI-TED (materials.smi-ted)",
+    "modality": "molecule",
+    "decision": "link_hygiene",
+    "update_type": "github_org_move",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-07-13",
+    "rationale": "github.com/IBM/materials moved to github.com/IBM-Labs/materials (Apache-2.0 LICENSE verified 2026-12-30).",
+    "url_replacement": {
+      "old": "https://github.com/IBM/materials",
+      "new": "https://github.com/IBM-Labs/materials"
+    }
+  },
+  {
+    "id": "bfm-ceno",
+    "name": "CENO",
+    "modality": "dna",
+    "decision": "link_hygiene",
+    "update_type": "hf_repo_rename",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-08-13",
+    "verified": "2026-08-13",
+    "rationale": "HF CladeTeam/CENO-1B-base renamed/redirects to CladeTeam/CENO-1.3B-A450M-base (live HF API HTTP 200, Apache-2.0, ungated, verified 2026-12-30).",
+    "url_replacement": {
+      "old": "https://huggingface.co/CladeTeam/CENO-1B-base",
+      "new": "https://huggingface.co/CladeTeam/CENO-1.3B-A450M-base"
+    }
+  },
+  {
+    "id": "bfm-xtrimopglm",
+    "name": "xTrimoPGLM",
+    "modality": "protein",
+    "decision": "link_hygiene",
+    "update_type": "hf_repo_rename",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-07-13",
+    "rationale": "HF biomap-research/xtrimopglm-1b-mlm renamed/redirects to biomap-research/proteinglm-1b-mlm (live HF API HTTP 200, verified 2026-12-30).",
+    "url_replacement": {
+      "old": "https://huggingface.co/biomap-research/xtrimopglm-1b-mlm",
+      "new": "https://huggingface.co/biomap-research/proteinglm-1b-mlm"
+    }
+  },
+  {
+    "id": "bfm-pxdesign",
+    "name": "PXDesign",
+    "modality": "protein",
+    "decision": "link_hygiene",
+    "update_type": "server_domain_redirect",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-07-13",
+    "rationale": "https://protenix-server.com/ redirects to https://models.anewlabs.tech/anewfold/ (live verified 2026-12-30).",
+    "url_replacement": {
+      "old": "https://protenix-server.com/",
+      "new": "https://models.anewlabs.tech/anewfold/"
+    }
+  },
+  {
+    "id": "bfm-boltzgen",
+    "name": "BoltzGen",
+    "modality": "protein",
+    "decision": "link_hygiene",
+    "update_type": "domain_redirect",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-07-13",
+    "rationale": "https://boltz.bio/boltzgen redirects to https://boltz.com/boltzgen (live verified 2026-12-30).",
+    "url_replacement": {
+      "old": "https://boltz.bio/boltzgen",
+      "new": "https://boltz.com/boltzgen"
+    }
+  },
+  {
+    "id": "bfm-boltzmol-1",
+    "name": "BoltzMol-1",
+    "modality": "molecule",
+    "decision": "link_hygiene",
+    "update_type": "domain_redirect",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-07-13",
+    "rationale": "boltz.bio URLs redirect to boltz.com (boltz.com/boltzmol-boltzprot-api, api.boltz.com/console, boltz.com/boltzmol1-technical-report.pdf; live verified 2026-12-30).",
+    "url_replacement": {
+      "old": "https://boltz.bio/boltzmol-boltzprot-api",
+      "new": "https://boltz.com/boltzmol-boltzprot-api"
+    }
+  },
+  {
+    "id": "bfm-boltzprot-1",
+    "name": "BoltzProt-1",
+    "modality": "protein",
+    "decision": "link_hygiene",
+    "update_type": "domain_redirect",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-07-13",
+    "rationale": "boltz.bio URLs redirect to boltz.com (boltz.com/boltzmol-boltzprot-api, api.boltz.com/console, boltz.com/boltzprot1-technical-report.pdf; live verified 2026-12-30).",
+    "url_replacement": {
+      "old": "https://boltz.bio/boltzmol-boltzprot-api",
+      "new": "https://boltz.com/boltzmol-boltzprot-api"
+    }
+  },
+  {
+    "id": "bfm-omni-p3x",
+    "name": "OMNI-P3x",
+    "modality": "molecule",
+    "decision": "link_hygiene",
+    "update_type": "docs_domain_redirect",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-12-04",
+    "verified": "2026-12-04",
+    "rationale": "http://mlatom.com/docs/tutorial_omnip3x.html redirects to https://aitomistic.com/mlatom/tutorial_omnip3x.html (live verified 2026-12-30).",
+    "url_replacement": {
+      "old": "http://mlatom.com/docs/tutorial_omnip3x.html",
+      "new": "https://aitomistic.com/mlatom/tutorial_omnip3x.html"
+    }
+  },
+  {
+    "id": "bfm-atacformer",
+    "name": "Atacformer",
+    "modality": "singlecell",
+    "decision": "link_hygiene",
+    "update_type": "docs_path_redirect",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-07-13",
+    "rationale": "https://docs.bedbase.org/atacformer/ redirects to https://docs.bedbase.org/geniml/atacformer/ (live verified 2026-12-30; HF databio/atacformer-base-hg38 still has license=None).",
+    "url_replacement": {
+      "old": "https://docs.bedbase.org/atacformer/",
+      "new": "https://docs.bedbase.org/geniml/atacformer/"
+    }
+  },
+  {
+    "id": "bfm-molmim",
+    "name": "MolMIM",
+    "modality": "molecule",
+    "decision": "link_hygiene",
+    "update_type": "docs_path_redirect",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-07-13",
+    "rationale": "https://docs.nvidia.com/nim/bionemo/molmim/latest/index.html redirects to https://docs.nvidia.com/nim/bionemo/molmim/overview (live verified 2026-12-30).",
+    "url_replacement": {
+      "old": "https://docs.nvidia.com/nim/bionemo/molmim/latest/index.html",
+      "new": "https://docs.nvidia.com/nim/bionemo/molmim/overview"
+    }
+  },
+  {
+    "id": "bfm-alphagenome",
+    "name": "AlphaGenome",
+    "modality": "dna",
+    "decision": "link_hygiene",
+    "update_type": "docs_path_redirect",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-07-13",
+    "rationale": "Google Cloud commercial doc URL redirects from /gemini-enterprise-agent-platform/models/open-models/alphagenome to https://docs.cloud.google.com/gemini/platform/models/alphagenome/alphagenome (live verified 2026-12-30). AlphaGenome 2 routed as separate candidate bfm-alphagenome-2.",
+    "url_replacement": {
+      "old": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/open-models/alphagenome",
+      "new": "https://docs.cloud.google.com/gemini/platform/models/alphagenome/alphagenome"
+    }
+  },
+  {
+    "id": "bfm-opendde-preview",
+    "name": "OpenDDE (OpenDDE-v2 / Preview)",
+    "modality": "complex",
+    "decision": "correct_existing",
+    "severity": "major_version_and_licence_change",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-12-30",
+    "summary": "OpenDDE 2.0.0 / v2.0.1 released (Dec 2026; HF aurekaresearch/OpenDDE updated 2026-12-09) with new technical report (assets/OpenDDE_v2.pdf) and new OpenDDE-v2 Community License (LICENSE-OpenDDE-v2.md) for v2 weights. Code & v1 remain Apache-2.0; v2 weights permit royalty-free internal commercial drug discovery and drug commercialization, while External Model Services require a written agreement or 14-day interim notice under Section 7.",
+    "checked_urls": [
+      "https://huggingface.co/api/models/aurekaresearch/OpenDDE",
+      "https://huggingface.co/aurekaresearch/OpenDDE/raw/main/LICENSE-OpenDDE-v2.md",
+      "https://huggingface.co/aurekaresearch/OpenDDE/raw/main/README.md",
+      "https://raw.githubusercontent.com/aurekaresearch/OpenDDE/main/README.md"
+    ]
+  },
+  {
+    "id": "bfm-heist",
+    "name": "HEIST",
+    "modality": "spatial",
+    "decision": "correct_existing",
+    "severity": "major_artifact_and_venue_update",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "prior_verified": "2026-10-10",
+    "verified": "2026-10-10",
+    "summary": "HF HirenMadhu/HEIST updated 2026-12-20 uploading the previously missing rebuilt checkpoints (marker_all, nonmarker_all, xenium_marker, nonmarker_all_iclr; MIT, ungated) after fixing a preprocessing bug, and cites ICLR 2026 acceptance (openreview.net/forum?id=lK82jpa8jr). GitHub repo Graph-and-Geometric-Learning/HEIST still lacks a root LICENSE file. Keep verified at 2026-10-10 because OpenReview full page is bot-challenged.",
+    "checked_urls": [
+      "https://huggingface.co/api/models/HirenMadhu/HEIST",
+      "https://huggingface.co/HirenMadhu/HEIST/raw/main/README.md",
+      "https://raw.githubusercontent.com/Graph-and-Geometric-Learning/HEIST/main/LICENSE"
+    ]
+  },
+  {
+    "id": "bfm-esmfold2",
+    "name": "ESMFold2",
+    "modality": "complex",
+    "decision": "correct_existing",
+    "severity": "material_checkpoint_update",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-07-13",
+    "summary": "Biohub updated biohub/ESMFold2.1 and ESMFold2.1-Fast on 2026-12-07 with retrained confidence heads fixing inflated pLDDT on disordered regions (issue #434), and published biohub/ESMFold2.1-Cutoff2025 and ESMFold2.1-Fast-Cutoff2025 on 2026-12-09 (MIT, ungated, PDB cutoff 2025-06-30; flagged by @fm-evidence-seq #32 and independently verified).",
+    "checked_urls": [
+      "https://huggingface.co/api/models/biohub/ESMFold2.1",
+      "https://huggingface.co/biohub/ESMFold2.1/raw/main/README.md",
+      "https://huggingface.co/api/models/biohub/ESMFold2.1-Cutoff2025",
+      "https://huggingface.co/api/models/biohub/ESMFold2.1-Fast-Cutoff2025"
+    ]
+  },
+  {
+    "id": "bfm-sam",
+    "name": "μSAM (Segment Anything for Microscopy)",
+    "modality": "spatial",
+    "decision": "correct_existing",
+    "severity": "material_version_update",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "prior_verified": "2026-12-04",
+    "verified": "2026-12-30",
+    "summary": "micro-sam v2.1.0 released 2026-12-25 (MIT, PyPI + GitHub): introduces new segmentation decoder for micro-sam2 models, interactive 3D tracking, foreground masks, WSI and local/remote OME-Zarr support, moves model/sample hosting to Hugging Face, and sets default model to hvit_l_cells (requires Python >=3.12). Nature Methods URL verified HTTP 200 (replacing 429 Crossref alert from #19).",
+    "checked_urls": [
+      "https://www.nature.com/articles/s41592-024-02580-4",
+      "https://raw.githubusercontent.com/computational-cell-analytics/micro-sam/master/RELEASE_OVERVIEW.md",
+      "https://pypi.org/pypi/micro-sam/json"
+    ]
+  },
+  {
+    "id": "bfm-k-fold",
+    "name": "K-Fold",
+    "modality": "complex",
+    "decision": "correct_existing",
+    "severity": "version_update",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "prior_verified": "2026-11-06",
+    "verified": "2026-11-06",
+    "summary": "Released v1.3.0 and v1.4.0 (2026-12-28 on GitHub & PyPI kfold==1.4.0, Apache-2.0), advancing from v1.2.0 recorded on 2026-12-04.",
+    "checked_urls": [
+      "https://pypi.org/pypi/kfold/json",
+      "https://raw.githubusercontent.com/kaist-ai-bio/kfold/v1.4.0/README.md"
+    ]
+  },
+  {
+    "id": "bfm-omnigene-4",
+    "name": "OmniGene-4",
+    "modality": "multimodal",
+    "decision": "correct_existing",
+    "severity": "checkpoint_bugfix",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "prior_verified": "2026-12-04",
+    "verified": "2026-12-04",
+    "summary": "HF dnagpt/OmniGene-4-SFT-v5-merged updated 2026-12-20 with corrected BF16 standalone weights fixing a LoRA merge bug in the original export (where all 235 target matrices matched the base Gemma reference). Apache-2.0 unchanged.",
+    "checked_urls": [
+      "https://huggingface.co/api/models/dnagpt/OmniGene-4-SFT-v5-merged",
+      "https://huggingface.co/dnagpt/OmniGene-4-SFT-v5-merged/raw/main/README.md"
+    ]
+  },
+  {
+    "id": "bfm-nvidia-bionemo-inference-runtime",
+    "name": "NVIDIA BioNeMo Inference Runtime (BioIR)",
+    "modality": "platform",
+    "decision": "correct_existing",
+    "severity": "version_and_redirect_update",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "prior_verified": "2026-12-04",
+    "verified": "2026-12-30",
+    "summary": "Released v0.3.0 (Apache-2.0; adds NVIDIA Vera Rubin GPU support and PyTorch 2.13 requirement) and canonicalized docs URL to https://docs.nvidia.com/bionemo/inference-runtime/overview.",
+    "checked_urls": [
+      "https://raw.githubusercontent.com/NVIDIA-BioNeMo/BioNeMo-Inference-Runtime/main/CHANGELOG.md",
+      "https://docs.nvidia.com/bionemo/inference-runtime/overview"
+    ]
+  },
+  {
+    "id": "bfm-proteindj",
+    "name": "ProteinDJ",
+    "modality": "platform",
+    "decision": "correct_existing",
+    "severity": "version_update",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "prior_verified": "2026-12-04",
+    "verified": "2026-12-04",
+    "summary": "GitHub tag v3.1.0 now exists (superseding v3.0.2 pinned in release 2.5.1). Note v3.1.0 release availability while preserving scope limit that full downstream-module licence re-verification of v3.1.0 remains pending.",
+    "checked_urls": [
+      "https://raw.githubusercontent.com/HardyLaboratory/proteindj/v3.1.0/README.md"
+    ]
+  },
+  {
+    "id": "bfm-ovo",
+    "name": "Ovo",
+    "modality": "platform",
+    "decision": "correct_existing",
+    "severity": "link_fix_and_version_check",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "prior_verified": "2026-12-04",
+    "verified": "2026-12-04",
+    "summary": "Replaces flaky Europe PMC fullTextXML source (network_error in link_audit.tsv; flagged in #19) with working NCBI PMC HTML https://pmc.ncbi.nlm.nih.gov/articles/PMC13658209/ (HTTP 200), matching the 2.5.1 OmniBioTE fix pattern; notes GitHub/PyPI 1.1.0.",
+    "checked_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13658209/",
+      "https://pypi.org/pypi/ovo/json"
+    ]
+  },
+  {
+    "id": "bfm-grelu",
+    "name": "gReLU",
+    "modality": "platform",
+    "decision": "correct_existing",
+    "severity": "link_fix_and_version_update",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "prior_verified": "2026-10-10",
+    "verified": "2026-10-10",
+    "summary": "Replaces flaky Europe PMC fullTextXML source (network_error in link_audit.tsv; flagged in #19) with working NCBI PMC HTML https://pmc.ncbi.nlm.nih.gov/articles/PMC12615257/ (HTTP 200); updates latest release to v1.2.0 (2026-11-23, MIT).",
+    "checked_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12615257/",
+      "https://pypi.org/pypi/grelu/json"
+    ]
+  },
+  {
+    "id": "bfm-openfold3",
+    "name": "OpenFold3",
+    "modality": "complex",
+    "decision": "correct_existing",
+    "severity": "redirect_and_version_update",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-07-13",
+    "summary": "Canonicalizes technical report URL from redirecting portal.openfold.omsf.io to https://portal.openfold.io/reports/of3p2_technical_report.pdf (HTTP 200; flagged in #19) and notes release 0.5.1 (Apache-2.0, Python 3.12+).",
+    "checked_urls": [
+      "https://portal.openfold.io/reports/of3p2_technical_report.pdf",
+      "https://pypi.org/pypi/openfold3/json"
+    ]
+  },
+  {
+    "id": "bfm-bend-2-0",
+    "name": "BEND 2.0",
+    "modality": "benchmark",
+    "decision": "correct_existing",
+    "severity": "preprint_revision",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "prior_verified": "2026-11-06",
+    "verified": "2026-11-06",
+    "summary": "arXiv:2611.03806 updated to v2 on 2026-12-25 (audit_note previously recorded v1 only).",
+    "checked_urls": [
+      "https://arxiv.org/abs/2611.03806"
+    ]
+  },
+  {
+    "id": "bfm-lambda",
+    "name": "LAMBDA (prophage benchmark)",
+    "modality": "benchmark",
+    "decision": "correct_existing",
+    "severity": "redirect_update",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "prior_verified": "2026-09-11",
+    "verified": "2026-09-11",
+    "summary": "Zenodo link https://zenodo.org/records/19236552 redirects to newer Zenodo record https://zenodo.org/records/21355242 (CC BY 4.0, updated 2026-07-14).",
+    "checked_urls": [
+      "https://zenodo.org/api/records/21355242"
+    ]
+  },
+  {
+    "id": "bfm-boltz-lab",
+    "name": "Boltz Lab / Boltz API",
+    "modality": "platform",
+    "decision": "correct_existing",
+    "severity": "redirect_update",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "prior_verified": "2026-08-13",
+    "verified": "2026-08-13",
+    "summary": "Canonicalize redirected URLs flagged in #19: boltz.com/platform -> https://lab.boltz.com/, boltz.com/api -> https://api.boltz.com/console, and note boltz.com/pricing redirects to https://boltz.com/.",
+    "checked_urls": [
+      "https://lab.boltz.com/",
+      "https://api.boltz.com/console",
+      "https://boltz.com/pricing"
+    ]
+  },
+  {
+    "id": "bfm-gpt-rosalind",
+    "name": "GPT-Rosalind",
+    "modality": "multimodal",
+    "decision": "correct_existing",
+    "severity": "redirect_update",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-07-13",
+    "summary": "Canonicalize redirected application link flagged in #19: openai.com/form/life-sciences-access/ -> https://chatgpt.com/rosalind/application (HTTP 200).",
+    "checked_urls": [
+      "https://chatgpt.com/rosalind/application"
+    ]
+  },
+  {
+    "id": "bfm-spora",
+    "name": "spora",
+    "modality": "benchmark",
+    "decision": "correct_existing",
+    "severity": "redirect_update",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "prior_verified": "2026-11-06",
+    "verified": "2026-11-06",
+    "summary": "Canonicalize redirected portal URL: https://spora.bioimagearchive.org -> https://spora.bioimagearchive.org/projects/spora (HTTP 200).",
+    "checked_urls": [
+      "https://spora.bioimagearchive.org/projects/spora"
+    ]
+  },
+  {
+    "id": "bfm-runs-n-poses",
+    "name": "Runs N' Poses",
+    "modality": "benchmark",
+    "decision": "correct_existing",
+    "severity": "dead_subpath_redirect",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "prior_verified": "2026-10-10",
+    "verified": "2026-10-10",
+    "summary": "sources[6] https://polarishub.io/datasets/plinder-org/runs-n-poses-dataset now redirects to generic https://polarishub.io/ homepage; remove stale Polaris dataset subpath (primary data remain live on GitHub and Zenodo 10.5281/zenodo.14794785 / 18366081).",
+    "checked_urls": [
+      "https://polarishub.io/datasets/plinder-org/runs-n-poses-dataset"
+    ]
+  },
+  {
+    "id": "bfm-helical",
+    "name": "Helical",
+    "modality": "platform",
+    "decision": "correct_existing",
+    "severity": "minor_version_and_redirect",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-07-13",
+    "summary": "PyPI helical reached v3.1.14 (2026-12-14, AGPL-3.0); docs redirect to https://helical.readthedocs.io/en/latest/.",
+    "checked_urls": [
+      "https://pypi.org/pypi/helical/json"
+    ]
+  },
+  {
+    "id": "bfm-scchat",
+    "name": "scChat",
+    "modality": "platform",
+    "decision": "curator_flagged_update",
+    "severity": "cross_catalogue_duplicate_and_scope",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "prior_verified": "2026-07-13",
+    "verified": "2026-12-30",
+    "summary": "HIGH cross-catalogue duplicate with asa-scchat (flagged in #19, confirmed with @asa-evidence-bio in #33). github.com/li-group/scChat (Wiley 10.1002/aic.70285) is an LLM-powered scRNA-seq co-pilot/agent with NO LICENSE file and no pretrained biological foundation model weights. Recommend curator deprecation/removal from Foundation_models (retaining asa-scchat in Autonomous_Agents as source-available); if retained in FM, replace inaccurate status ('Open code, unclear weights') with 'Public GitHub code with no LICENSE file (all rights reserved); LLM agent co-pilot with no pretrained FM weights.'",
+    "checked_urls": [
+      "https://raw.githubusercontent.com/li-group/scChat/main/README.md",
+      "https://raw.githubusercontent.com/li-group/scChat/main/LICENSE"
+    ]
+  },
+  {
+    "id": "bfm-ripple-perturbation",
+    "name": "Ripple (Perturbation)",
+    "modality": "singlecell",
+    "decision": "hold",
+    "reason_code": "multiple",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Post-trained Qwen3.5-9B model predicting ranked upregulated/downregulated HGNC gene sets for CRISPRi and small-molecule perturbations. MIT repo contains training code/data/splits, but (1) no released Ripple-9B checkpoint located on HF/GitHub; (2) pending same curator scope ruling as held bfm-cellgemma on perturbation-only LLM predictors; (3) name collides with RNA lead RIPPLE.",
+    "reconsider_when": "Ripple-9B pretrained weights are publicly released with explicit licence AND curator settles the scope rule for perturbation-response-only post-trained LLMs (alongside bfm-cellgemma).",
+    "sources": [
+      "https://arxiv.org/abs/2612.43743",
+      "https://github.com/Ori-Replication/Ripple"
+    ]
+  },
+  {
+    "id": "bfm-parnet-panrbpnet",
+    "name": "Parnet (PanRBPNet)",
+    "modality": "rna",
+    "decision": "hold",
+    "reason_code": "artifact",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Multi-task eCLIP-seq RBP-binding RNA foundation model from Helmholtz Munich (Marsico Lab). Code repo is Apache-2.0, but tutorials explicitly state 'Models and datasets are never committed. They are large, and several are unpublished', and no verified public pretrained checkpoint URL or primary Parnet DOI was confirmed.",
+    "reconsider_when": "Official pretrained Parnet/PanRBPNet checkpoints and the matching Parnet preprint/journal DOI are publicly published under explicit terms.",
+    "sources": [
+      "https://github.com/marsico-lab/parnet-marsico-lab",
+      "https://github.com/marsico-lab/parnet-tutorials"
+    ]
+  },
+  {
+    "id": "bfm-proteinchat",
+    "name": "ProteinChat",
+    "modality": "protein",
+    "decision": "hold",
+    "reason_code": "artifact",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Peer-reviewed multimodal LLM for free-form protein function prediction published in Nature Structural & Molecular Biology (2026-12-17, Guo/Huo/Ideker/Villa/Xie et al.). Both candidate GitHub URLs returned 404 on raw README/LICENSE fetch (GitHub API rate-limited; NSMB full text behind publisher paywall), so official code, pretrained weights, and licence could not be live-verified on 2026-12-30.",
+    "reconsider_when": "The NSMB Code Availability section's exact official repository URL, downloadable pretrained checkpoint weights, and explicit code/weight licence are live-verified.",
+    "sources": [
+      "https://doi.org/10.1038/s41594-026-01943-z",
+      "https://doi.org/10.1101/2024.08.19.608729"
+    ]
+  },
+  {
+    "id": "bfm-nucleo",
+    "name": "Nucleo",
+    "modality": "rna",
+    "decision": "hold",
+    "reason_code": "multiple",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Stanford / HHMI Janelia / NVIDIA RNA co-folding model. Apache-2.0 code and 8 ungated checkpoints on HF (updated 2026-12-09). Held purely on unresolved curator policy carried from 2026-12-04: (1) written rule on single-task structural models (consistency with held bfm-drfold / bfm-ofoldna) and (2) modality routing (rna vs complex).",
+    "reconsider_when": "Curator adopts a written structural-model scope rule and settles rna vs complex modality routing for RNA-centric co-folding models.",
+    "sources": [
+      "https://github.com/RNA-Structure-AI-HHMI/nucleo",
+      "https://huggingface.co/RNA-Structure-AI-HHMI/nucleo"
+    ]
+  },
+  {
+    "id": "bfm-lark",
+    "name": "LARK",
+    "modality": "molecule",
+    "decision": "hold",
+    "reason_code": "multiple",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Bond-electron reorganization pretraining framework unifying molecular and reaction representations (bioRxiv updated 2026-12-14, now directly verified via bioRxiv API). Carried from Dec-04 unpromoted lead: GitHub repo still ships NO LICENSE file and pretrained checkpoint (checkpoints/best.pt) is not confirmed publicly hosted.",
+    "reconsider_when": "Authors add an explicit LICENSE file to KazeDog/LARK and publish downloadable pretrained checkpoint weights.",
+    "sources": [
+      "https://doi.org/10.64898/2026.09.15.751932",
+      "https://github.com/KazeDog/LARK"
+    ]
+  },
+  {
+    "id": "bfm-pandora",
+    "name": "Pandora",
+    "modality": "singlecell",
+    "decision": "hold",
+    "reason_code": "multiple",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Peer-reviewed bulk RNA-seq foundation model in Advanced Science (2026-12-20, Kim et al., ~1M human bulk transcriptomes, 59,536 genes). Held because (1) no official public code repo, weights, or licence were confirmed via primary search/HF on 2026-12-30; (2) pending curator ruling on bulk-transcriptomic FMs (alongside bfm-geneicl / PRTS); (3) name collides with iqbal-lab-org/pandora bacterial pangenome tool.",
+    "reconsider_when": "Official code/weights URL and licence are verified from the Advanced Science article AND curator settles whether bulk-only transcriptomic FMs route to singlecell or multimodal.",
+    "sources": [
+      "https://doi.org/10.1002/advs.79354"
+    ]
+  },
+  {
+    "id": "bfm-devo",
+    "name": "Devo",
+    "modality": "singlecell",
+    "decision": "hold",
+    "reason_code": "artifact",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Generative conditional flow-matching spatiotemporal world model of cell state across development and disease (bioRxiv 2026-12-13, Stanford/Arc Institute). No public GitHub/Hugging Face repository, weights, or licence located yet (bioRxiv full text HTTP 403).",
+    "reconsider_when": "Official code repository, pretrained checkpoints, and explicit licence are publicly released and matched to 10.64898/2026.12.13.773672.",
+    "sources": [
+      "https://doi.org/10.64898/2026.12.13.773672",
+      "https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.13.773672"
+    ]
+  },
+  {
+    "id": "bfm-rnaprofile-q",
+    "name": "RNAProfile-Q",
+    "modality": "rna",
+    "decision": "hold",
+    "reason_code": "artifact",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Query-conditioned multi-assay RNA foundation model for post-transcriptional regulation (protein binding, structure, modification; bioRxiv 2026-12-11, ANU). No public repository, checkpoints, or licence located.",
+    "reconsider_when": "Official repository, pretrained weights, and explicit licence are published and matched to 10.64898/2026.12.09.772736.",
+    "sources": [
+      "https://doi.org/10.64898/2026.12.09.772736",
+      "https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.09.772736"
+    ]
+  },
+  {
+    "id": "bfm-bi-team",
+    "name": "Bi-TEAM",
+    "modality": "protein",
+    "decision": "hold",
+    "reason_code": "artifact",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Peer-reviewed unified cross-scale representation learning framework for chemically modified biomolecules, non-canonical amino acids, and PTMs (Advanced Science 2026-12-08). Candidate repo zjgao02/Bi-TEAM returned 404 on raw README/LICENSE fetch and no HF checkpoints were found.",
+    "reconsider_when": "Official public repository, pretrained weights, and explicit licence are verified live.",
+    "sources": [
+      "https://doi.org/10.1002/advs.79010"
+    ]
+  },
+  {
+    "id": "bfm-fishi-c",
+    "name": "FISHi-C",
+    "modality": "dna",
+    "decision": "hold",
+    "reason_code": "artifact",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Unified foundation model for cross-modal imputation and enhancement across integrated 3D genomic (Hi-C / chromatin) data (bioRxiv 2026-12-29). No public repository, weights, or licence located.",
+    "reconsider_when": "Official code, pretrained checkpoints, and licence are published and matched to 10.64898/2026.12.17.774990.",
+    "sources": [
+      "https://doi.org/10.64898/2026.12.17.774990",
+      "https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.17.774990"
+    ]
+  },
+  {
+    "id": "bfm-hyprot",
+    "name": "HyProt",
+    "modality": "protein",
+    "decision": "hold",
+    "reason_code": "artifact",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Long-context hybrid Attention-SSM protein language model (NeurIPS 2026 ML4Molecules workshop, arXiv 2026-12-07). No official GitHub repository or pretrained checkpoints linked in arXiv abstract/HTML or located on HF.",
+    "reconsider_when": "Official code repository, pretrained HyProt weights, and explicit licence are released.",
+    "sources": [
+      "https://arxiv.org/abs/2612.10718"
+    ]
+  },
+  {
+    "id": "bfm-fragbart",
+    "name": "FragBART",
+    "modality": "molecule",
+    "decision": "hold",
+    "reason_code": "artifact",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Fragment-masked denoising encoder-decoder molecular generator pretrained on SAFE strings (arXiv v1 2026-12-11, v2 2026-12-22). No official code repo or pretrained checkpoints found in arXiv metadata/HTML or on HF.",
+    "reconsider_when": "Official code repository, pretrained FragBART checkpoints, and explicit licence are publicly released.",
+    "sources": [
+      "https://arxiv.org/abs/2612.17958"
+    ]
+  },
+  {
+    "id": "bfm-longconv-dna",
+    "name": "LongConv-DNA (51.2M)",
+    "modality": "dna",
+    "decision": "hold",
+    "reason_code": "multiple",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Public ungated MIT-licensed 51.2M-parameter 64k-context Hyena-style causal DNA LM on HF (created 2026-12-11), but trained for only 180M tokens on 6 human chromosomes (132 min on 2x T4) with no preprint/technical report and no multi-task downstream evaluation.",
+    "reconsider_when": "A technical report or preprint with multi-task downstream evaluation is published (following Carbon-X and scRM precedents).",
+    "sources": [
+      "https://huggingface.co/BueormML/longconv-dna-51m-64k"
+    ]
+  },
+  {
+    "id": "bfm-single-domain-antibody-fm",
+    "name": "Single-Domain Antibody FM (arXiv:2612.44950)",
+    "modality": "protein",
+    "decision": "hold",
+    "reason_code": "artifact",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Preprint ('Sequence-Native Foundation Models for Single-Domain Antibody Representation and Design', 2026-12-28). No public repository, weights, or licence linked in arXiv abstract/HTML yet.",
+    "reconsider_when": "Official repository, pretrained nanobody/VHH model checkpoints, and explicit licence are publicly released.",
+    "sources": [
+      "https://arxiv.org/abs/2612.44950"
+    ]
+  },
+  {
+    "id": "bfm-looped-virtual-cell",
+    "name": "Looped Virtual Cell (Looped X-Cell)",
+    "modality": "singlecell",
+    "decision": "hold",
+    "reason_code": "multiple",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Recurrent gene-rollout virtual cell perturbation model (arXiv 2026-12-16). No public repository, weights, or licence located yet; also subject to pending curator scope rule on perturbation-only predictors.",
+    "reconsider_when": "Public code/checkpoints with licence are released AND curator settles perturbation-predictor scope policy.",
+    "sources": [
+      "https://arxiv.org/abs/2612.33491"
+    ]
+  },
+  {
+    "id": "bfm-metaalign",
+    "name": "MetaAlign",
+    "modality": "dna",
+    "decision": "hold",
+    "reason_code": "artifact",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Multimodal gut-microbiome foundation model aligning taxonomic composition and functional pathways for host phenotype prediction (bioRxiv 2026-12-08, Tianjin Univ.). No public repo, weights, or licence located.",
+    "reconsider_when": "Official repository, pretrained checkpoints, and licence are released (and modality routing dna vs multimodal confirmed).",
+    "sources": [
+      "https://doi.org/10.64898/2026.12.04.771530",
+      "https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.04.771530"
+    ]
+  },
+  {
+    "id": "bfm-primol",
+    "name": "PRIMOL",
+    "modality": "molecule",
+    "decision": "hold",
+    "reason_code": "artifact",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Prior-informed molecular representation learning for drug discovery (bioRxiv 2026-12-28, Harvard Medical School). No public repo, weights, or licence located.",
+    "reconsider_when": "Official code repository, pretrained PRIMOL checkpoints, and licence are publicly released.",
+    "sources": [
+      "https://doi.org/10.64898/2026.12.23.776306",
+      "https://api.biorxiv.org/details/biorxiv/10.64898/2026.12.23.776306"
+    ]
+  },
+  {
+    "id": "bfm-achillesfm",
+    "name": "AchillesFM",
+    "modality": "protein",
+    "decision": "hold",
+    "reason_code": "artifact",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Commercial proteomics foundation model announced by DeeproteoX in late Dec 2026 ('sample-and-compute' proteome reconstruction). No peer-reviewed paper, preprint, technical report, public repository, weights, API docs, or licence terms confirmed.",
+    "reconsider_when": "A primary technical report/paper and verifiable access route (weights or documented public API with explicit terms) are published.",
+    "sources": [
+      "https://www.deeproteox.com/"
+    ]
+  },
+  {
+    "id": "bfm-salsa",
+    "name": "SALSA (Semantically-Aware Latent Space Autoencoder)",
+    "modality": "molecule",
+    "decision": "hold",
+    "reason_code": "terms",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Re-checked Dec-04 unpromoted lead on 2026-12-30: 4 ungated MIT checkpoints remain on HF (molecularmodelinglab/SALSA, lastModified 2026-11-21), but github.com/molecularmodelinglab/SALSA STILL returns HTTP 404 on LICENSE (code remains unlicensed/all rights reserved).",
+    "reconsider_when": "github.com/molecularmodelinglab/SALSA adds an explicit LICENSE file so code and weight licences can both be verified.",
+    "sources": [
+      "https://huggingface.co/molecularmodelinglab/SALSA",
+      "https://github.com/molecularmodelinglab/SALSA"
+    ]
+  },
+  {
+    "id": "bfm-microatlas",
+    "name": "MicroAtlas",
+    "modality": "spatial",
+    "decision": "hold",
+    "reason_code": "terms",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "reason": "Generalizable cell segmentation foundation model across microscopy modalities (arXiv 2026-12-10; built on Cellpose; Apache-2.0 code). However, HF weights MicroAtlas/microatlas-model (ungated, lastModified 2026-07-01) have cardData=None and no LICENSE file, and MicroAtlas/MicroAtlas-2B dataset is manually gated with no licence metadata.",
+    "reconsider_when": "Authors state an explicit licence on MicroAtlas/microatlas-model (model card or LICENSE file) and clarify reuse terms for MicroAtlas-2B.",
+    "sources": [
+      "https://arxiv.org/abs/2612.19181",
+      "https://github.com/Luffy03/MicroAtlas",
+      "https://huggingface.co/MicroAtlas/microatlas-model",
+      "https://huggingface.co/datasets/MicroAtlas/MicroAtlas-2B"
+    ]
+  },
+  {
+    "id": "bfm-nanofold",
+    "name": "NanoFold (nanoFold Competition)",
+    "modality": "benchmark",
+    "decision": "hold",
+    "reason_code": "terms",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "reason": "Data-efficiency protein structure prediction benchmark (arXiv 2026-12-06; 10k train + 1k validation chains in ungated CC BY 4.0 HF dataset ChrisHayduk/nanofold-public). However, the official code and benchmark harness repo ChrisHayduk/nanoFold-Competition has NO LICENSE file and no README licence section (all rights reserved by default).",
+    "reconsider_when": "ChrisHayduk/nanoFold-Competition adds an explicit LICENSE file covering the benchmark evaluation code and submission harness.",
+    "sources": [
+      "https://arxiv.org/abs/2612.09436",
+      "https://github.com/ChrisHayduk/nanoFold-Competition",
+      "https://huggingface.co/datasets/ChrisHayduk/nanofold-public"
+    ]
+  },
+  {
+    "id": "bfm-pi-fold",
+    "name": "π-Fold",
+    "modality": "complex",
+    "decision": "hold",
+    "reason_code": "terms",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "reason": "Physics-informed GRPO reinforcement learning over Protenix co-folding diffusion (NeurIPS 2026; arXiv:2612.11813v2, 2026-12-01). Public code and ungated checkpoint tai-dang11/pifold/pifold.pt exist, but NEITHER the GitHub repository (no LICENSE file) nor the Hugging Face model repo (cardData=None, no LICENSE) declares a licence.",
+    "reconsider_when": "Authors add an explicit licence to newturing/pifold and tai-dang11/pifold (reconciling with upstream Protenix Apache-2.0 and Rosetta reward terms).",
+    "sources": [
+      "https://arxiv.org/abs/2612.11813",
+      "https://github.com/newturing/pifold",
+      "https://huggingface.co/tai-dang11/pifold"
+    ]
+  },
+  {
+    "id": "bfm-pathmambavlm",
+    "name": "PathMambaVLM",
+    "modality": "spatial",
+    "decision": "hold",
+    "reason_code": "terms",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "reason": "Whole-slide pathology vision-language model using Mamba token compression (arXiv 2026-12-20). HF checkpoint tienda02/PathMambaVLM is ungated and tagged apache-2.0, but the GitHub code repository HySonLab/pathmamba-vlm has no LICENSE file (all rights reserved by default).",
+    "reconsider_when": "HySonLab/pathmamba-vlm adds a LICENSE file matching or clarifying code vs weight terms and confirms provenance of tienda02/PathMambaVLM.",
+    "sources": [
+      "https://arxiv.org/abs/2612.32705",
+      "https://github.com/HySonLab/pathmamba-vlm",
+      "https://huggingface.co/tienda02/PathMambaVLM"
+    ]
+  },
+  {
+    "id": "bfm-pm1",
+    "name": "PM1 (Precision Medicine 1)",
+    "modality": "multimodal",
+    "decision": "hold",
+    "reason_code": "artifact",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "reason": "Biobank-scale multimodal foundation model for genomes, clinical phenotypes, and medical images (NeurIPS 2026; arXiv 2026-12-08; MIT code + CC BY-NC 4.0 RETFound module). README explicitly states that trained PM1 and encoder checkpoints cannot be redistributed under UK Biobank AI policy.",
+    "reconsider_when": "Pretrained PM1 weights trained on redistributable data or an authorized controlled-access UK Biobank distribution route with readable terms becomes available.",
+    "sources": [
+      "https://arxiv.org/abs/2612.12226",
+      "https://github.com/AI-sandbox/pm1"
+    ]
+  },
+  {
+    "id": "bfm-pathocellbench",
+    "name": "PathoCellBench (PhenoBench)",
+    "modality": "benchmark",
+    "decision": "hold",
+    "reason_code": "terms",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "reason": "Peer-reviewed MICCAI 2025 benchmark for cell phenotyping with pathology FMs (arXiv:2507.03532; MIT code; HF datasets PathoCell and phenobench tagged MIT behind auto-gate). However, the gated HF dataset card returns HTTP 401 without sign-in, preventing verification of third-party subset licences (e.g., PanNuke/Lizard CC BY-NC-SA 4.0) vs the top-level MIT tag.",
+    "reconsider_when": "Dataset card and third-party subset notices on Kainmueller-Lab/PathoCell are readable/verified so commercial vs non-commercial status (PanNuke/Lizard/ARCTIQUE) can be stated accurately.",
+    "sources": [
+      "https://doi.org/10.1007/978-3-032-04981-0_39",
+      "https://github.com/Kainmueller-Lab/Pathology-Foundation-Model-Benchmark",
+      "https://huggingface.co/datasets/Kainmueller-Lab/PathoCell"
+    ]
+  },
+  {
+    "id": "bfm-fusemap",
+    "name": "FuseMap",
+    "modality": "spatial",
+    "decision": "hold",
+    "reason_code": "artifact",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "reason": "Nature Methods (2026-12-21) spatial molecular foundation model of the brain with Apache-2.0 code (v1.2.0 / PyPI 1.1.3), CC BY 4.0 Zenodo archive (FuseMap-main.zip, 171 MB), and interactive molCCF portal. Held pending direct verification that a reusable pretrained reference checkpoint (not only training/mapping scripts) is distributed with explicit weight terms.",
+    "reconsider_when": "A standalone downloadable pretrained FuseMap reference checkpoint (inside Zenodo 22103552 or a model hub) and its weight licence are directly verified.",
+    "sources": [
+      "https://doi.org/10.1038/s41592-026-03322-4",
+      "https://github.com/wanglab-broad/FuseMap",
+      "https://doi.org/10.5281/zenodo.22103552"
+    ]
+  },
+  {
+    "id": "bfm-atomlm-9b",
+    "name": "AtomLM-9b / All-Atom Structure Tokenizer",
+    "modality": "complex",
+    "decision": "hold",
+    "reason_code": "multiple",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "reason": "Carried from Dec 4 lead: Scinetics all-atom structure tokenizer + Qwen3.5-9B structural LM. As of 2026-12-30, HF Scinetics-ai/all-atom-structure-tokenizer contains only Python source files (no weights, cardData.license=None) and Scinetics-ai/AtomLM-9B returns HTTP 401.",
+    "reconsider_when": "Public AtomLM-9b and tokenizer weights are released at an official locator with an explicit licence, and relation to HOLD bfm-chain-of-structures is clarified.",
+    "sources": [
+      "https://huggingface.co/Scinetics-ai/all-atom-structure-tokenizer"
+    ]
+  },
+  {
+    "id": "bfm-iterfold-v0-8",
+    "name": "IterFold-v0.8",
+    "modality": "complex",
+    "decision": "hold",
+    "reason_code": "artifact",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "reason": "Biomolecular interaction/complex structure predictor (bioRxiv 2026-12-18, IterMIX Labs; 77.4% FoldBench antibody-antigen). No public code, model weights, or self-serve API located as of 2026-12-30.",
+    "reconsider_when": "Public code, pretrained weights, or a documented self-serve inference endpoint with explicit terms is released.",
+    "sources": [
+      "https://doi.org/10.64898/2026.12.12.769985"
+    ]
+  },
+  {
+    "name": "Autoprior/rna-loop-148m (Loop-148M)",
+    "modality": "rna",
+    "decision": "reject",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Single-task model engineered specifically for RNA secondary-structure prediction on the CHANRG OOD benchmark (Apache-2.0, 2026-12-09); fails multi-task foundation-model criterion.",
+    "source": ""
+  },
+  {
+    "name": "ESM3Di",
+    "modality": "protein",
+    "decision": "reject",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Task-specific fine-tuned ESM-2 predictor of Foldseek 3Di structural tokens (and viral polyprotein cleavage) for structural phylogenetics; fails broad multi-task reusable foundation-model scope.",
+    "source": ""
+  },
+  {
+    "name": "AlphaSurf",
+    "modality": "protein",
+    "decision": "reject",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Geometric on-the-fly alpha-complex surface encoder codebase/architecture trained per benchmark (MIT); does not release a reusable general-purpose pretrained foundation checkpoint.",
+    "source": ""
+  },
+  {
+    "name": "OmegaRNA",
+    "modality": "rna",
+    "decision": "reject",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Narrow single-task RNA language model specifically for microRNA precursor recognition (and no public pretrained checkpoints located).",
+    "source": ""
+  },
+  {
+    "name": "KmerFormer",
+    "modality": "dna",
+    "decision": "reject",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Single-task supervised k-mer Transformer trained from scratch for genus-level short-read metagenomic taxonomic classification.",
+    "source": ""
+  },
+  {
+    "name": "Triloom RNASAE",
+    "modality": "rna",
+    "decision": "reject",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Mechanistic-interpretability TopK sparse autoencoder probe (MIT), not a biological foundation model.",
+    "source": ""
+  },
+  {
+    "name": "Heimdall",
+    "modality": "singlecell",
+    "decision": "reject",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Python toolkit for implementing and benchmarking single-cell FM tokenizers (Cell Genomics, MIT) — not a standalone pretrained single-cell foundation model. Handed off to @fm-evidence-img for platform/benchmark evaluation.",
+    "source": ""
+  },
+  {
+    "name": "FlashCellGemma",
+    "modality": "singlecell",
+    "decision": "reject",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Single-pass logit-readout and conformal-calibration inference wrapper over existing held model CellGemma, not a new pretrained foundation model.",
+    "source": ""
+  },
+  {
+    "name": "EPPT",
+    "modality": "singlecell",
+    "decision": "reject",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Downstream chemical-perturbation predictor combining frozen foundation models with database knowledge; not a reusable foundation model.",
+    "source": ""
+  },
+  {
+    "name": "BulkBridge",
+    "modality": "singlecell",
+    "decision": "reject",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Single-task predictor decoding bulk transcriptomes into proteome abundances.",
+    "source": ""
+  },
+  {
+    "name": "CatHamIP",
+    "modality": "molecule",
+    "decision": "reject",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Inorganic periodic-surface heterogeneous catalysis MLIP/Hamiltonian model outside biological small-molecule scope.",
+    "source": ""
+  },
+  {
+    "name": "google/gnm-v4 (Generative aNthropometric Model)",
+    "modality": "dna",
+    "decision": "reject",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Non-biological computer-vision 3D human head/body anthropometric mesh model caught via HF keyword/org sweep (verified card).",
+    "source": ""
+  },
+  {
+    "name": "organicresearch/genome-0",
+    "modality": "dna",
+    "decision": "reject",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-seq",
+    "reason": "Non-biological ML interpretability model recovering neural-network activation functions from classifier weights (verified card).",
+    "source": ""
+  },
+  {
+    "name": "mcDINO",
+    "modality": "spatial",
+    "decision": "reject",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "reason": "Zero-pretraining mid-fusion adaptation recipe over Meta's general-purpose DINOv3; README states DINOv3 weights are not included and no newly pretrained biological weights are released.",
+    "source": "https://arxiv.org/abs/2612.36713"
+  },
+  {
+    "name": "HistoGym",
+    "modality": "benchmark",
+    "decision": "reject",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "reason": "Out of scope for FM catalog — benchmarks autonomous whole-slide navigation agents under an observation budget (MIT). Handed off to @asa-evidence-bio in board #33.",
+    "source": "https://arxiv.org/abs/2612.18471"
+  },
+  {
+    "name": "OligoBench",
+    "modality": "benchmark",
+    "decision": "reject",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "reason": "Out of scope for FM catalog — benchmarks frontier general-purpose LLMs writing feature-engineering code for oligonucleotide knockdown, not biological foundation models (MIT). Handed off to @asa-evidence-bio in board #33.",
+    "source": "https://arxiv.org/abs/2612.36282"
+  },
+  {
+    "name": "Mettle 1.5",
+    "modality": "spatial",
+    "decision": "reject",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "reason": "Previously rejected on 2026-11-06 as a thin scanner-robust LoRA fine-tune of H-optimus-0 with no primary paper; still has no paper despite auto-gated CC BY-NC-ND 4.0 HF card and Dec 16 addition to Sepia.",
+    "source": "https://huggingface.co/slideflow-labs/mettle-1.5"
+  },
+  {
+    "name": "Matcha",
+    "modality": "complex",
+    "decision": "reject",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "reason": "Single-task protein-ligand molecular docking method, not a multi-task pretrained foundation model.",
+    "source": "https://doi.org/10.1093/bioinformatics/btag960"
+  },
+  {
+    "name": "GuideDock",
+    "modality": "complex",
+    "decision": "reject",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "reason": "Single-task rigid protein-protein docking method; no public weights/repo in arXiv HTML.",
+    "source": "https://arxiv.org/abs/2612.08281"
+  },
+  {
+    "name": "HydratedDock",
+    "modality": "complex",
+    "decision": "reject",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "reason": "Single-task solvation-aware molecular docking method; no public artifact located.",
+    "source": "https://doi.org/10.64898/2026.12.10.772941"
+  },
+  {
+    "name": "stGPTNet",
+    "modality": "spatial",
+    "decision": "reject",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "reason": "Downstream fine-tuning framework combining existing pretrained scFMs with spatial graph modeling for spatial domain identification rather than a standalone pretrained FM.",
+    "source": "https://doi.org/10.1093/bioinformatics/btag954"
+  },
+  {
+    "name": "PRIME",
+    "modality": "spatial",
+    "decision": "reject",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "reason": "Atlas-level single-cell/spatial batch integration method, not a pretrained foundation model.",
+    "source": "https://doi.org/10.1002/advs.79097"
+  },
+  {
+    "name": "FOLIA",
+    "modality": "spatial",
+    "decision": "reject",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "reason": "Domain-narrow plant leaf disease diagnosis VLM with no public repo/weights linked in arXiv HTML.",
+    "source": "https://arxiv.org/abs/2612.15949"
+  },
+  {
+    "name": "DinoMORPH / MetaAlign / CryoEmu / OpenFuse / PathDense / LACONIC / R2E",
+    "modality": "spatial/complex/multimodal/platform",
+    "decision": "reject",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "reason": "Screened Dec 2026 preprints (DinoMORPH 10.64898/2026.12.18.775346; MetaAlign 10.64898/2026.12.04.771530; CryoEmu 2612.44996; OpenFuse 2612.43182; PathDense 2612.30310; LACONIC 2612.31818; R2E 2612.23698) with no public code/weights found in arXiv HTML, HF, or web search by 2026-12-30; logged as unmaterialized paper-only leads rather than cluttering the HOLD register.",
+    "source": "https://arxiv.org/abs/2612.44996"
+  },
+  {
+    "name": "Already-catalogued duplicates screened out",
+    "modality": "all_lane_b",
+    "decision": "reject",
+    "reviewed": "2026-12-30",
+    "source_lane": "fm-evidence-img",
+    "reason": "LEMON (bfm-lemon), RFD4-Proteina (bfm-rfd4-proteina), DeCAF (bfm-decaf), PathBench (bfm-pathbench), GenBio-PathFM (bfm-genbio-pathfm), SQUALL (bfm-squall) confirmed already displayed; Dec 4 leads OpenPath (paper still in prep), E2GScore, GROVE, STGPT confirmed unchanged.",
+    "source": "Search_preview/source/Foundation_models/models_final.json"
+  }
+]

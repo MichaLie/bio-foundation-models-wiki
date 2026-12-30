@@ -87,6 +87,34 @@
     return false;
   }
 
+  function splitIO(io) {
+    const arrow = /\s*(?:<->|↔|⇆|⇄|->|→|=>)\s*/;
+    const inputs = [], outputs = [];
+    let seenArrow = false;
+    for (const clause of String(io || '').split(';')) {
+      if (arrow.test(clause)) {
+        const [head, ...tail] = clause.split(arrow);
+        inputs.push(head);
+        outputs.push(tail.join(' '));
+        seenArrow = true;
+      } else if (seenArrow) {
+        outputs.push(clause);
+      } else {
+        inputs.push(clause);
+      }
+    }
+    return {input: inputs.join(' ').trim(), output: outputs.join(' ').trim()};
+  }
+
+  const taskSearch = createTaskSearch({
+    records:rows, displayName:r=>r.name,
+    fields:r=>{
+      const {input, output} = splitIO(r.io);
+      return {input, primary:r.modality, output, topic:r.description, use:r.use_cases,
+        identity:[r.name,...(r.aliases || []),r.year,modalities[r.modality]].join(' ')};
+    }
+  });
+
   function search() {
     const query = fold(q.value);
     const key = compact(query);
@@ -114,19 +142,21 @@
     const pair = pairs.find(p => exact.has(p.current) || notices.has(p.pending));
     if (pair) notices.add(pair.pending);
     const words = query.split(' ').filter(Boolean);
+    const scores = taskSearch.begin(query, !precise && !notices.size && !missing);
     for (const row of rows) {
       if (exact.has(row.id)) {
         (passes(row) ? matches : hidden).push(row);
       } else if (!byId && !alternatives.includes(row.id)) {
         const text = keywords.get(row.id);
         const variant = key.length >= 3 && labels.get(row.id).some(name => name.includes(key));
-        const found = precise ? nameMention(text, query) || variant : words.every(t => text.includes(t)) || variant;
+        const found = scores ? scores.has(row.id) : precise ? nameMention(text, query) || variant : words.every(t => text.includes(t)) || variant;
         if (!found) continue;
         if (passes(row)) (precise ? mentions : matches).push(row);
         else if (query && !precise) excluded.push(row);
       }
     }
-    matches.sort(compare);
+    matches.sort(scores && !state.order ?
+      (a,b) => scores.get(b.id) - scores.get(a.id) || compare(a,b) : compare);
     if (state.keywords && mentions.length) matches.push(...mentions.sort(compare));
     return {matches, exact, named, precise, alternatives, notices, pair, hidden, mentions, excluded,
       missing:missing && !matches.length && !excluded.length && !notices.size};
@@ -274,7 +304,7 @@
             excluded.length + ' records match your search';
           lines.push(label + ' outside the selected filters. ' + action('unfilter','Show without filters'));
         } else if (fold(q.value)) {
-          lines.push('No published records match. Try a different name or keyword.');
+          lines.push('No published records match. Try fewer words or a broader term.');
         } else {
           lines.push('No records match this combination. ' + action('unfilter','Clear filters'));
         }
@@ -416,6 +446,9 @@
     $('count').textContent = elements.length + ' of ' + rows.length + ' records';
     syncControls();
     explain(result);
+    if (result.removed || result.missing) taskSearch.begin('',false);
+    taskSearch.describe(result.matches.length, !result.precise && !result.notices.size &&
+      !result.missing && !result.excluded?.length);
   }
 
   function dropRecordLink() {

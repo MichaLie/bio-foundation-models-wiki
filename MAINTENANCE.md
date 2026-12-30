@@ -47,6 +47,15 @@ Access wording must distinguish code, weights, data, API/server, gating, non-com
 
 A promotion from the under-review register must satisfy its recorded `reconsider_when` condition, refresh primary evidence, preserve the stable ID, and pass the full gate. The validator fails if a held ID appears in both stores or leaks into the displayed catalog.
 
+## Chrome fallback for source checks
+
+Use this check during each monthly update and for individual corrections. Keep the automated URL audit intact. After its retry, group unresolved URLs by exact address and retain every affected record ID and field. Include restricted responses, timeouts, network errors, server failures, apparent missing pages, unexpected redirects and pages that require JavaScript. Also use Chrome when the evidence needed to check a claim is missing from the automated response.
+
+1. Open each original public URL in Chrome. Check the final destination, title and relevant passage. Look for an error page behind a successful response, an unrelated redirect, a sign-in wall or a challenge. If a PDF preview is blank, check whether the downloaded document opens and contains the expected text. Respect access controls. If Chrome is unavailable or access remains blocked, record the limitation.
+2. Check the claim against current first-party evidence. Check the paper and model identity, released weights, access restrictions and separate licences for code, weights and data. Keep unresolved candidates on HOLD.
+3. Save a dated note or table in `evidence/` with the affected IDs and fields, original and final public URLs, automated result, Chrome outcome, source section, checked date and decision. Remove sensitive query parameters and keep any sign-in details out of the evidence. Distinguish a readable source from a supported, contradicted or unresolved claim.
+4. Keep a working link. For a moved or missing source, find and check an official replacement before editing the canonical data. If a claim remains uncertain, qualify it or follow this catalogue’s hold or removal rules. Keep the previous `verified` date until the record’s claims are checked. Never replace a failed automated result with a browser success or relax a release check. Report both outcomes and any unresolved issues in the handoff. Rebuild and revalidate changed data and downstream search packages.
+
 ## Local verification
 
 ```bash
@@ -85,3 +94,19 @@ Provenance separates `baseline_commit`/`baseline_commit_url` (the revision from 
 ## Publication boundary
 
 Local editing, building, testing, and commits are preparation. Push, merge, Pages deployment, DOI minting, release creation, and public FAIR badges require explicit human approval after the release validator and preview review pass. No agent instruction authorizes publication by itself.
+
+## Monthly reader search checks
+
+The three indexes each build their own offline search. The reader builds its term index from the current published records whenever the page opens. Adding, revising or removing a record needs no manual search entry. After the usual build, check one changed record by ID and by a realistic description of its inputs or result. Confirm that any removed record has disappeared from results and spelling suggestions. Check that a model using an embedding internally stays out of an embedding-output search. Keep under-review records separate from results.
+
+Edit the reader sources, `task_search.js` and `search_terms.json` only when changing search behaviour or vocabulary. Keep record IDs out of the vocabulary. Compare shared terms with the other readers and the Navigator vocabulary. A phrase may have several spellings but should have one meaning within this index. Keep supporting text specific to the claim. Preserve EDAM attribution and the CC BY-SA 4.0 licence on the adapted vocabulary.
+
+Run these checks with the reader's Playwright setup after rebuilding. The task check temporarily adds, changes and removes an in-memory fixture. Also check a misspelling, clear the search and try **Search as keywords** with existing filters on a phone and a desktop.
+
+```sh
+python3 -m unittest discover -s maintenance -p 'test_*.py'
+node maintenance/check_reader.cjs chromium
+node maintenance/check_task_search.cjs
+```
+
+The cross-catalogue browser and agent packages are separate snapshots. If data changed, refresh the portal lock and both packages together. Verify the three data hashes and check both Navigator links against that version before publication.

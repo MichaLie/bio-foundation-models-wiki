@@ -1,0 +1,1006 @@
+{
+  "credit": "Selected terms adapted from Research Tool Navigator, EDAM and EDAM Bioimaging contributors. Modified local groupings, CC BY-SA 4.0.",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://github.com/MichaLie/research-tool-navigator",
+  "terms": [
+    {
+      "key": "scrna",
+      "label": "single-cell RNA",
+      "field": "input",
+      "navigator": "inputs.single",
+      "edam": "http://edamontology.org/data_2603",
+      "phrases": [
+        "scrna seq",
+        "sc rna seq",
+        "sc rna",
+        "single cell rna sequencing",
+        "single cell gene expression",
+        "single cell rna counts",
+        "single cell transcriptome",
+        "single cell transcriptomes",
+        "single cell expression matrix",
+        "cell by gene counts",
+        "cell by gene matrix",
+        "single cell count data",
+        "single cell count matrices",
+        "scRNA",
+        "scRNAseq",
+        "scRNA-seq",
+        "single cell RNA",
+        "single-cell counts",
+        "single cell expression",
+        "single cell transcriptomics",
+        "single-cell count matrix",
+        "scRNA-seq count matrix",
+        "scRNA-seq count matrices",
+        "single cell RNA count matrices"
+      ],
+      "evidence": [
+        "scrna",
+        "scrnaseq",
+        "sc rna",
+        "single cell rna",
+        "single cell gene expression",
+        "single cell expression",
+        "single cell transcriptome",
+        "single cell transcriptomes",
+        "single cell transcriptomic",
+        "single cell transcriptomics",
+        "cell transcriptome",
+        "rna counts per cell",
+        "expression per cell",
+        "expressed genes per cell"
+      ]
+    },
+    {
+      "key": "counts",
+      "label": "count data",
+      "field": "input",
+      "phrases": [
+        "counts",
+        "count matrix",
+        "count matrices",
+        "umi counts",
+        "count data",
+        "gene counts",
+        "rna counts"
+      ],
+      "evidence": [
+        "counts",
+        "count matrix",
+        "count matrices",
+        "umi counts",
+        "count data",
+        "gene counts",
+        "count vector",
+        "count profile",
+        "count table"
+      ]
+    },
+    {
+      "key": "single",
+      "label": "single cells",
+      "field": "input",
+      "phrases": [
+        "single cell",
+        "single cells",
+        "singlecell"
+      ],
+      "evidence": [
+        "single cell",
+        "single cells",
+        "singlecell",
+        "scrna",
+        "scrnaseq",
+        "scatac",
+        "scatacseq"
+      ]
+    },
+    {
+      "key": "bulk",
+      "label": "bulk RNA",
+      "field": "input",
+      "navigator": "inputs.bulk",
+      "edam": "http://edamontology.org/data_2603",
+      "phrases": [
+        "bulk rnaseq",
+        "bulk rna sequencing",
+        "bulk gene expression",
+        "bulk RNA",
+        "bulk RNA-seq",
+        "bulk expression",
+        "bulk counts"
+      ],
+      "evidence": [
+        "bulk rna",
+        "bulk rnaseq",
+        "bulk expression",
+        "bulk gene expression",
+        "bulk transcriptomics"
+      ]
+    },
+    {
+      "key": "spatial",
+      "label": "spatial gene expression",
+      "field": "any",
+      "navigator": "inputs.spatial",
+      "edam": "http://edamontology.org/data_2603",
+      "phrases": [
+        "spatial gene expression",
+        "gene expression in tissue sections",
+        "gene expression across tissue",
+        "spatial transcriptomic",
+        "spatial transcriptomes",
+        "spatial rna",
+        "spatial transcriptome",
+        "spatial transcriptomics",
+        "spatial expression"
+      ],
+      "evidence": [
+        "spatial transcriptomics",
+        "spatial transcriptomic",
+        "spatial transcriptome",
+        "spatial gene expression",
+        "spatial expression",
+        "spatially resolved transcriptomics",
+        "spatial rna",
+        "visium"
+      ]
+    },
+    {
+      "key": "protein",
+      "label": "protein sequences",
+      "field": "input",
+      "navigator": "inputs.protein",
+      "edam": "http://edamontology.org/data_2976",
+      "phrases": [
+        "protein sequences",
+        "amino acid strings",
+        "sequences of amino acids",
+        "sequences of proteins",
+        "amino acid sequences",
+        "amino acid sequence",
+        "protein sequence"
+      ],
+      "evidence": [
+        "protein sequences",
+        "protein sequence",
+        "amino acid sequences",
+        "amino acid sequence",
+        "aa sequence",
+        "aa sequences",
+        "proteins as sequences"
+      ]
+    },
+    {
+      "key": "dna",
+      "label": "DNA sequences",
+      "field": "input",
+      "navigator": "inputs.dna",
+      "edam": "http://edamontology.org/data_3494",
+      "phrases": [
+        "dna sequences",
+        "genome sequence",
+        "genome sequences",
+        "genomic sequence",
+        "DNA sequence",
+        "genomic sequences",
+        "genomic DNA"
+      ],
+      "evidence": [
+        "dna sequence",
+        "dna sequences",
+        "genomic dna",
+        "genomic sequences",
+        "genomic sequence",
+        "dna window",
+        "genome sequence",
+        "genome sequences",
+        "dna windows"
+      ]
+    },
+    {
+      "key": "proteinData",
+      "label": "proteins",
+      "field": "input",
+      "phrases": [
+        "protein",
+        "proteins",
+        "amino acids"
+      ],
+      "evidence": [
+        "protein sequence",
+        "protein sequences",
+        "amino acid",
+        "amino acids",
+        "proteins",
+        "protein",
+        "aa sequence",
+        "aa sequences"
+      ]
+    },
+    {
+      "key": "structure",
+      "label": "structure prediction",
+      "field": "output",
+      "phrases": [
+        "structure prediction",
+        "prediction of structure",
+        "3d structure prediction",
+        "predict structure",
+        "predict 3d structure",
+        "folding",
+        "predict the structure",
+        "structure predictions"
+      ],
+      "evidence": [
+        "structure prediction",
+        "structure predictions",
+        "predicted structure",
+        "structure model",
+        "structure modeling",
+        "3d structure",
+        "3d structures",
+        "3d protein structure",
+        "3d protein structures",
+        "3d coordinates",
+        "predicted protein structure",
+        "protein folding",
+        "structure generation",
+        "predicted structures"
+      ]
+    },
+    {
+      "key": "dnaData",
+      "label": "DNA",
+      "field": "input",
+      "phrases": [
+        "dna",
+        "genomic dna data"
+      ],
+      "evidence": [
+        "dna",
+        "genomic sequence",
+        "genomic sequences",
+        "genome sequence",
+        "genome sequences",
+        "nucleotide sequence"
+      ]
+    },
+    {
+      "key": "rnaData",
+      "label": "RNA",
+      "field": "input",
+      "phrases": [
+        "rna",
+        "rna sequences",
+        "rna sequence"
+      ],
+      "evidence": [
+        "rna",
+        "transcripts",
+        "messenger rna",
+        "mrna",
+        "ribosomal rna",
+        "ncrna",
+        "lncrna"
+      ]
+    },
+    {
+      "key": "seq",
+      "label": "RNA sequencing",
+      "field": "input",
+      "phrases": [
+        "rna seq",
+        "rnaseq",
+        "rna sequencing"
+      ],
+      "evidence": [
+        "rna seq",
+        "rnaseq",
+        "scrna seq",
+        "scrnaseq",
+        "rna sequencing",
+        "transcriptomics"
+      ]
+    },
+    {
+      "key": "molecule",
+      "label": "small molecules",
+      "field": "input",
+      "phrases": [
+        "small molecule",
+        "small molecules",
+        "chemical structures",
+        "molecules"
+      ],
+      "evidence": [
+        "small molecule",
+        "small molecules",
+        "chemical structures",
+        "smiles",
+        "molecule",
+        "molecules",
+        "molecular graph"
+      ]
+    },
+    {
+      "key": "similarCells",
+      "label": "cell similarity search",
+      "field": "output",
+      "phrases": [
+        "similar cells",
+        "search for similar cells",
+        "cell similarity search",
+        "similar cell states",
+        "cell state search",
+        "similarity between cells",
+        "cell search",
+        "cell retrieval"
+      ],
+      "evidence": [
+        "similar cells",
+        "similar human cells",
+        "cell state search",
+        "cell search",
+        "cell similarity",
+        "cell retrieval",
+        "nearest atlas cells",
+        "cell nearest neighbors",
+        "cell nearest neighbours",
+        "cell state retrieval"
+      ]
+    },
+    {
+      "key": "tissue",
+      "label": "histology slides",
+      "field": "input",
+      "phrases": [
+        "histology slides",
+        "pathology slides",
+        "whole slide images",
+        "whole slide image",
+        "wsi",
+        "wsis",
+        "tissue slides",
+        "histopathology slides"
+      ],
+      "evidence": [
+        "histology",
+        "histopathology",
+        "pathology slides",
+        "pathology images",
+        "whole slide",
+        "wsi",
+        "wsis"
+      ]
+    },
+    {
+      "key": "he",
+      "label": "H&E images",
+      "field": "input",
+      "phrases": [
+        "h&e slides",
+        "h and e slides",
+        "h&e images",
+        "h&e slide",
+        "h&e stained slides",
+        "h&e histology slides",
+        "h&e",
+        "hematoxylin and eosin",
+        "haematoxylin and eosin"
+      ],
+      "evidence": [
+        "h&e",
+        "h and e",
+        "hematoxylin and eosin",
+        "haematoxylin and eosin"
+      ]
+    },
+    {
+      "key": "micro",
+      "label": "microscopy images",
+      "field": "input",
+      "navigator": "inputs.micro",
+      "edam": "http://edamontology.org/data_2968",
+      "phrases": [
+        "images of cells",
+        "cell images",
+        "micrograph",
+        "microscope image",
+        "microscopic images",
+        "images from a microscope",
+        "microscopy image",
+        "microscopy",
+        "micrographs",
+        "microscope images",
+        "bioimages",
+        "microscopy images",
+        "cell microscopy"
+      ],
+      "evidence": [
+        "microscopy",
+        "micrographs",
+        "micrograph",
+        "microscope",
+        "microscopic images",
+        "cell microscopy",
+        "cell imaging",
+        "cell images",
+        "bioimaging",
+        "cell painting",
+        "bioimages"
+      ]
+    },
+    {
+      "key": "embed",
+      "label": "embeddings",
+      "field": "output",
+      "navigator": "outputs.embed",
+      "phrases": [
+        "features",
+        "a vector for each",
+        "one vector for each",
+        "vectors for each",
+        "a vector per",
+        "one vector per",
+        "vectors per",
+        "feature extraction",
+        "extract features",
+        "extract embeddings",
+        "vector representations",
+        "embedding vectors",
+        "numeric vector",
+        "latent vectors",
+        "learned representations",
+        "embeddings",
+        "embedding",
+        "feature vectors",
+        "numeric vectors",
+        "latent vector",
+        "vector representation",
+        "feature vector"
+      ],
+      "evidence": [
+        "embeddings",
+        "embedding",
+        "feature vectors",
+        "feature vector",
+        "vector representations",
+        "representation learning",
+        "latent vectors",
+        "latent representations",
+        "latent space",
+        "learned representations"
+      ]
+    },
+    {
+      "key": "cellvec",
+      "label": "cell embeddings",
+      "field": "output",
+      "navigator": "outputs.embed",
+      "phrases": [
+        "one vector per cell",
+        "one vector for each cell",
+        "a vector for each cell",
+        "a vector per cell",
+        "vectors for each cell",
+        "vectors per cell",
+        "cell level embeddings",
+        "cell embedding",
+        "represent each cell as a vector",
+        "vector per cell",
+        "vector for each cell",
+        "cell vectors",
+        "cell vector",
+        "representation per cell",
+        "cell embeddings"
+      ],
+      "evidence": [
+        "cell embeddings",
+        "cell embedding",
+        "cell level embeddings",
+        "cell representations",
+        "cell representation",
+        "cell vectors",
+        "cell vector",
+        "cell state embeddings",
+        "per cell embeddings",
+        "cell gene embeddings",
+        "gene cell embeddings",
+        "cell and gene embeddings",
+        "cell level representation",
+        "cell level representations"
+      ]
+    },
+    {
+      "key": "label",
+      "label": "cell type annotation",
+      "field": "output",
+      "navigator": "outputs.labels",
+      "edam": "http://edamontology.org/operation_2990",
+      "phrases": [
+        "annotate cell types",
+        "predict cell types",
+        "identify cell types",
+        "annotate cells",
+        "label cells",
+        "cell type labels",
+        "cell classification",
+        "cell type label",
+        "cell annotation",
+        "cell type annotation",
+        "cell identity",
+        "cluster annotation",
+        "cell type prediction",
+        "cell type classification",
+        "cell typing",
+        "annotate clusters"
+      ],
+      "evidence": [
+        "cell type",
+        "cell types",
+        "cell annotation",
+        "cluster annotation",
+        "cell identity",
+        "cell labeling",
+        "cell labelling",
+        "cell typing",
+        "annotate cells",
+        "cell classification"
+      ]
+    },
+    {
+      "key": "segment",
+      "label": "image segmentation",
+      "field": "output",
+      "navigator": "outputs.masks",
+      "edam": "http://edamontology.org/operation_Image_segmentation",
+      "phrases": [
+        "segment images",
+        "segmenting images",
+        "segmentation masks",
+        "segment",
+        "image segmentation",
+        "segmentation",
+        "instance masks",
+        "instance segmentation"
+      ],
+      "evidence": [
+        "segmentation",
+        "segment",
+        "segmenting",
+        "instance masks",
+        "segmentation masks",
+        "cell masks",
+        "nuclei masks"
+      ]
+    },
+    {
+      "key": "cluster",
+      "label": "clustering",
+      "field": "output",
+      "navigator": "outputs.clusters",
+      "edam": "http://edamontology.org/operation_3432",
+      "phrases": [
+        "clusters",
+        "group into clusters",
+        "cluster",
+        "clustering",
+        "cluster analysis"
+      ],
+      "evidence": [
+        "cluster",
+        "clustering",
+        "clusters"
+      ]
+    },
+    {
+      "key": "qc",
+      "label": "quality control",
+      "field": "any",
+      "navigator": "outputs.qc",
+      "edam": "http://edamontology.org/data_3914",
+      "phrases": [
+        "check quality",
+        "check the quality",
+        "quality checks",
+        "QC",
+        "quality assessment",
+        "quality control",
+        "quality check"
+      ],
+      "evidence": [
+        "quality control",
+        "quality assessment",
+        "qc",
+        "quality checks",
+        "quality check"
+      ]
+    },
+    {
+      "key": "papers",
+      "label": "literature",
+      "field": "any",
+      "navigator": "inputs.papers",
+      "edam": "http://edamontology.org/data_0971",
+      "phrases": [
+        "academic papers",
+        "academic articles",
+        "a paper",
+        "article",
+        "publication",
+        "scientific literature",
+        "scientific articles",
+        "research papers",
+        "research paper",
+        "published papers",
+        "scientific paper",
+        "journal articles",
+        "journal papers",
+        "paper",
+        "papers",
+        "articles",
+        "published literature",
+        "publications",
+        "literature",
+        "scientific publications",
+        "scientific papers",
+        "research articles"
+      ],
+      "evidence": [
+        "paper",
+        "papers",
+        "literature",
+        "publications",
+        "articles",
+        "article",
+        "academic papers",
+        "scholarly documents",
+        "abstracts",
+        "pubmed"
+      ]
+    },
+    {
+      "key": "review",
+      "label": "review",
+      "field": "output",
+      "phrases": [
+        "review",
+        "reviews",
+        "reviewing",
+        "synthesise",
+        "synthesize",
+        "synthesis"
+      ],
+      "evidence": [
+        "review",
+        "reviews",
+        "synthesis",
+        "synthesize",
+        "synthesise",
+        "survey",
+        "reviewing",
+        "synthesizing",
+        "synthesising"
+      ]
+    },
+    {
+      "key": "survey",
+      "label": "literature review",
+      "field": "output",
+      "navigator": "outputs.papers",
+      "edam": "http://edamontology.org/operation_0305",
+      "phrases": [
+        "write a survey article",
+        "write a survey",
+        "survey article",
+        "evidence synthesis",
+        "review the literature",
+        "review papers",
+        "survey articles",
+        "review articles",
+        "survey papers",
+        "literature survey",
+        "write a literature review",
+        "write a review article",
+        "literature review"
+      ],
+      "evidence": [
+        "literature review",
+        "literature reviews",
+        "review articles",
+        "review article",
+        "survey articles",
+        "literature surveys",
+        "survey generation",
+        "literature survey",
+        "survey writing",
+        "evidence synthesis",
+        "literature synthesis",
+        "literature syntheses",
+        "research surveys"
+      ]
+    },
+    {
+      "key": "litSearch",
+      "label": "literature search",
+      "field": "any",
+      "navigator": "outputs.papers",
+      "edam": "http://edamontology.org/operation_0305",
+      "phrases": [
+        "scientific literature search",
+        "search scientific literature",
+        "search the literature",
+        "search for papers",
+        "search papers",
+        "search scientific papers",
+        "search articles",
+        "article search",
+        "paper search",
+        "scholarly search",
+        "find scientific papers",
+        "find relevant papers",
+        "literature search",
+        "publication search",
+        "literature retrieval"
+      ],
+      "evidence": [
+        "literature search",
+        "scientific search",
+        "search the literature",
+        "literature retrieval",
+        "scholarly search",
+        "scholarly retrieval",
+        "scholarly discovery",
+        "scholarly literature search",
+        "paper search",
+        "paper retrieval",
+        "paper discovery",
+        "article search",
+        "publication search",
+        "literature discovery",
+        "literature mining",
+        "literature searches",
+        "literature exploration",
+        "search papers",
+        "search literature",
+        "searching literature",
+        "searching the literature"
+      ]
+    },
+    {
+      "key": "retrieve",
+      "label": "search",
+      "field": "any",
+      "phrases": [
+        "retrieve",
+        "retrieval",
+        "search",
+        "searching",
+        "look up",
+        "search for"
+      ],
+      "evidence": [
+        "retrieve",
+        "retrieval",
+        "search",
+        "searching",
+        "searches",
+        "retrieves",
+        "find",
+        "finds",
+        "searchable",
+        "discovery"
+      ]
+    },
+    {
+      "key": "cited",
+      "label": "citations",
+      "field": "output",
+      "phrases": [
+        "citation",
+        "citations",
+        "cited",
+        "cite",
+        "citing",
+        "cite sources",
+        "cites sources",
+        "with references",
+        "with sources"
+      ],
+      "evidence": [
+        "cited",
+        "citations",
+        "citation",
+        "citing",
+        "referenced",
+        "with references",
+        "references",
+        "source citations",
+        "inline citations",
+        "cites"
+      ]
+    },
+    {
+      "key": "answer",
+      "label": "answers",
+      "field": "output",
+      "phrases": [
+        "answer questions",
+        "answer a question",
+        "answer my questions",
+        "answers to questions",
+        "answering questions",
+        "question answering",
+        "answers questions",
+        "answered questions",
+        "qa",
+        "answers",
+        "answer"
+      ],
+      "evidence": [
+        "answers",
+        "answer",
+        "question answering",
+        "qa",
+        "q&a",
+        "answering questions",
+        "answering",
+        "responses"
+      ]
+    },
+    {
+      "key": "summary",
+      "label": "summaries",
+      "field": "output",
+      "phrases": [
+        "summarise",
+        "summarize",
+        "summaries",
+        "summary",
+        "summarisation",
+        "summarization",
+        "summarizes",
+        "summarises",
+        "summarizing",
+        "summarising"
+      ],
+      "evidence": [
+        "summaries",
+        "summary",
+        "summarize",
+        "summarise",
+        "summarizes",
+        "summarises",
+        "summarisation",
+        "summarization",
+        "summarizing",
+        "summarising",
+        "summarized",
+        "summarised"
+      ]
+    },
+    {
+      "key": "hypothesis",
+      "label": "hypotheses",
+      "field": "output",
+      "navigator": "outputs.ideas",
+      "phrases": [
+        "form hypotheses",
+        "generate hypotheses",
+        "propose a hypothesis",
+        "hypothesis",
+        "generate a hypothesis",
+        "hypotheses",
+        "hypothesis generation",
+        "propose hypotheses"
+      ],
+      "evidence": [
+        "hypothesis",
+        "hypotheses"
+      ]
+    },
+    {
+      "key": "analysis",
+      "label": "analysis",
+      "field": "output",
+      "phrases": [
+        "analyze",
+        "analyse",
+        "analyses",
+        "analysis",
+        "analysing",
+        "analyzing",
+        "analysed",
+        "analyzed",
+        "analyser",
+        "analyzer"
+      ],
+      "evidence": [
+        "analysis",
+        "analyses",
+        "analyze",
+        "analyse",
+        "analysing",
+        "analyzing",
+        "analysed",
+        "analyzed",
+        "analytical",
+        "analytics",
+        "analyzes"
+      ]
+    },
+    {
+      "key": "workflow",
+      "label": "workflows",
+      "field": "any",
+      "navigator": "outputs.workflow",
+      "phrases": [
+        "workflows",
+        "pipeline",
+        "pipelines",
+        "workflow"
+      ],
+      "evidence": [
+        "workflows",
+        "pipeline",
+        "pipelines",
+        "workflow"
+      ]
+    },
+    {
+      "key": "plots",
+      "label": "plots",
+      "field": "output",
+      "phrases": [
+        "plot",
+        "plots",
+        "figures",
+        "visualise",
+        "visualize",
+        "chart",
+        "charts",
+        "visualisation",
+        "visualization"
+      ],
+      "evidence": [
+        "plot",
+        "plots",
+        "plotting",
+        "figures",
+        "visualise",
+        "visualize",
+        "charts",
+        "chart",
+        "visualizations",
+        "visualisations",
+        "visualization",
+        "visualisation",
+        "charting",
+        "graphs"
+      ]
+    },
+    {
+      "key": "sheets",
+      "label": "spreadsheets",
+      "field": "input",
+      "navigator": "inputs.tables",
+      "phrases": [
+        "spreadsheet files",
+        "spreadsheet data",
+        "spreadsheets",
+        "spreadsheet"
+      ],
+      "evidence": [
+        "spreadsheet",
+        "spreadsheets",
+        "excel",
+        "google sheets",
+        "workbook",
+        "workbooks",
+        "xlsx"
+      ]
+    }
+  ]
+}

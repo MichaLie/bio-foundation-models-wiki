@@ -233,6 +233,8 @@ def build(source, target):
         "REVIEWED": html.escape(resource["evidence_review_date"]),
         "READER_STYLE": (ROOT / "index_reader.css").read_text(encoding="utf-8"),
         "READER_DATA": script_json(content),
+        "SEARCH_TERMS": script_json(read_json(ROOT / "search_terms.json")),
+        "TASK_SCRIPT": (ROOT / "task_search.js").read_text(encoding="utf-8"),
         "READER_SCRIPT": (ROOT / "index_reader.js").read_text(encoding="utf-8"),
     }
     template = (ROOT / "index_reader.html").read_text(encoding="utf-8")

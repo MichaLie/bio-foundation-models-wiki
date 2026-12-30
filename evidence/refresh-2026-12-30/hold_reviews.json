@@ -1,0 +1,1708 @@
+[
+  {
+    "id": "bfm-deepsea",
+    "name": "DeepSEA",
+    "modality": "dna",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Reconsider when (a) a written historical-exception or supervised multi-task predictor policy is adopted in MAINTENANCE.md (displayed supervised sequence-to-function predictors such as bfm-enformer, bfm-borzoi and bfm-sei show that the open question is specifically about a superseded 2015 model); then re-confirm (b) that https://deepsea.princeton.edu/help/ and the standalone archive are still reachable, record terms as 'no licence stated (all rights reserved by default)', and confirm the trained-model file from an archive listing (this needs the ~803 MB download, so it is a curator-side step). If (a) is adopted but the host is unreachable again at that review, retire in favour of bfm-sei.",
+    "finding_2026_12_30": "Checked 2026-12-30: https://deepsea.princeton.edu/help/ returns HTTP 200; MAINTENANCE.md historical-exception policy unchanged since 2026-07-14. Keep HOLD.",
+    "checked_sources": [
+      "https://deepsea.princeton.edu/help/"
+    ]
+  },
+  {
+    "id": "bfm-chrombpnet",
+    "name": "ChromBPNet",
+    "modality": "dna",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Reconsider when MAINTENANCE.md gains a written scope policy that explicitly admits assay-specific sequence-to-function predictors or model compendia of per-dataset checkpoints (the artifact side is then already satisfied: HF ENCODE ChromBPNet Atlas, 1,512 public ungated repos, MIT in card metadata on all and the ENCODE data-use policy in card text, swept 2026-12-04; re-run the sweep at promotion), or when the developers release and document a single pretrained ChromBPNet-family accessibility model intended for reuse across datasets or cell contexts. A pretrained bias-only trunk (e.g. from the refactor's experimental 'bias pretrain') would not by itself qualify, because transferable reference bias models already existed when the hold was set. No further external evidence is needed for the scope branch.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv/GitHub/HF/Zenodo) on 2026-12-30 found no change satisfying reconsider_when; MAINTENANCE.md scope policy remains unchanged since 2026-07-14 (verified 2026-12-30). Keep HOLD.",
+    "checked_sources": [
+      "https://www.biorxiv.org/content/10.1101/2024.12.25.630221v4",
+      "https://www.biorxiv.org/content/10.1101/2024.12.25.630221v1",
+      "https://github.com/kundajelab/chrombpnet",
+      "https://github.com/kundajelab/chrombpnet-refactor"
+    ]
+  },
+  {
+    "id": "bfm-mistral-dna",
+    "name": "Mistral-DNA",
+    "modality": "dna",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Reconsider when a developer-authored primary description (paper, preprint or technical report/release note) of the released Mistral-DNA-v1 checkpoints (training corpus, objective, evaluation) is verified, or when the curator records in writing that developer-authored GTN tutorials (the fine-tuning and pretraining tutorials by Mourad & Batut) plus model cards suffice as primary documentation (precedent: MarinDNA accepted an official release write-up). Spot-check checkpoints and card licences again at promotion; a promoted record would carry the caveats that the GitHub code has no licence (all rights reserved by default) and that weight terms rest on card metadata. Resolution also unblocks the held Vir2vec lead, which is built on Mistral-DNA.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://github.com/raphaelmourad/Mistral-DNA",
+      "https://huggingface.co/RaphaelMourad/Mistral-DNA-v1-17M-hg38",
+      "https://huggingface.co/RaphaelMourad/Mistral-DNA-v1-422M-hg38",
+      "https://huggingface.co/RaphaelMourad"
+    ]
+  },
+  {
+    "id": "bfm-florabert",
+    "name": "FloraBERT",
+    "modality": "dna",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Reconsider only if the authors restore an official, reachable weight release with stated terms (e.g. a reachable Drive folder, or an author-owned hub repository or Zenodo deposit) and primary evidence shows the plant-promoter language model reused beyond maize tissue-expression regression. If the repository stays inactive and the weights unreachable at the first review on or after 2027-07-13 (one year on hold), consider retiring.",
+    "finding_2026_12_30": "Checked 2026-12-30: official Google Drive weights folder returned HTTP 404 for the 4th consecutive monthly check (Oct, Nov, Dec 4, Dec 30). Keep HOLD; flag for curator retirement consideration.",
+    "checked_sources": [
+      "https://raw.githubusercontent.com/benlevyx/florabert/main/README.md",
+      "https://drive.google.com/drive/folders/1qHwRfXxPVC1j2GcZ-wFOT3BmTmHRr_it?usp=sharing"
+    ]
+  },
+  {
+    "id": "bfm-drfold",
+    "name": "DRfold",
+    "modality": "rna",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Reconsider only if MAINTENANCE.md adopts a written structural-model exception, applied consistently to displayed trRosettaRNA, RhoFold+ and RNAPro. If the curator instead decides single-task structure predictors are out of scope, retire this residual (and re-review those three under the same rule). Another repository re-check will not move this record; only a recorded curator decision will.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv/GitHub/HF/Zenodo) on 2026-12-30 found no change satisfying reconsider_when; MAINTENANCE.md scope policy remains unchanged since 2026-07-14 (verified 2026-12-30). Keep HOLD.",
+    "checked_sources": [
+      "https://www.nature.com/articles/s41467-023-41303-9",
+      "https://github.com/leeyang/DRfold",
+      "https://www.nature.com/articles/s41467-023-41303-9",
+      "https://github.com/leeyang/DRfold"
+    ]
+  },
+  {
+    "id": "bfm-protriever",
+    "name": "Protriever",
+    "modality": "protein",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Reconsider when the authors release executable Protriever code with reusable weights or a documented retrieval index (in OATML-Markslab/Protriever, or a hub repository it or the PMLR Software link points to) and state licence terms. A training script elsewhere (e.g. scripts/train_protriever.py in debbiemarkslab/PROSE) does not count unless the Protriever repository or PMLR record links it and it comes with weights or an index.",
+    "finding_2026_12_30": "Checked 2026-12-30: OATML-Markslab/Protriever remains a 58-byte placeholder README. Keep HOLD.",
+    "checked_sources": [
+      "https://raw.githubusercontent.com/OATML-Markslab/Protriever/main/README.md"
+    ]
+  },
+  {
+    "id": "bfm-protgps",
+    "name": "ProtGPS",
+    "modality": "protein",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Reconsider only if MAINTENANCE.md adopts a written task-specific exception, or if the authors release and document a ProtGPS encoder as a general-purpose representation model evaluated on tasks beyond localization. The successor the README says is in development should be assessed as a new candidate once it is public. Any future record must quote the deduplicated performance, not the original 0.899 macro AUC.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv/GitHub/HF/Zenodo) on 2026-12-30 found no change satisfying reconsider_when; MAINTENANCE.md scope policy remains unchanged since 2026-07-14 (verified 2026-12-30). Keep HOLD.",
+    "checked_sources": [
+      "https://www.science.org/doi/10.1126/science.adq2634",
+      "https://doi.org/10.1101/2024.04.15.589616",
+      "https://github.com/pgmikhael/protgps",
+      "https://doi.org/10.5281/zenodo.14795444"
+    ]
+  },
+  {
+    "id": "bfm-uni-mol-docking-v2",
+    "name": "Uni-Mol Docking V2",
+    "modality": "complex",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Reconsider only if MAINTENANCE.md adopts a written structural/docking exception (applied consistently with the displayed docking predictors bfm-diffdock, bfm-diffdock-l and bfm-flowdock), or if an official release documents reuse beyond binding-pose prediction. If maintainers decide against a docking exception, retire rather than re-hold, and re-review those displayed records under the same rule. Another repository re-check will not move this record; only a recorded maintainer decision will.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv/GitHub/HF/Zenodo) on 2026-12-30 found no change satisfying reconsider_when; MAINTENANCE.md scope policy remains unchanged since 2026-07-14 (verified 2026-12-30). Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2405.11769",
+      "https://doi.org/10.1007/978-3-032-04552-2_5",
+      "https://github.com/deepmodeling/Uni-Mol/tree/main/unimol_docking_v2",
+      "https://arxiv.org/abs/2405.11769"
+    ]
+  },
+  {
+    "id": "bfm-abodybuilder3",
+    "name": "ABodyBuilder3",
+    "modality": "protein",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Reconsider only if MAINTENANCE.md adopts a written structural-model exception (applied consistently, including to displayed bfm-igfold), or if an official release by the authors documents reuse beyond paired-Fv structure prediction. Third-party ports (e.g. ABodyBuilder3-DGX-Spark) do not count.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv/GitHub/HF/Zenodo) on 2026-12-30 found no change satisfying reconsider_when; MAINTENANCE.md scope policy remains unchanged since 2026-07-14 (verified 2026-12-30). Keep HOLD.",
+    "checked_sources": [
+      "https://academic.oup.com/bioinformatics/article/40/10/btae576/7810444",
+      "https://arxiv.org/abs/2405.20863",
+      "https://github.com/Exscientia/abodybuilder3",
+      "https://zenodo.org/records/11354577"
+    ]
+  },
+  {
+    "id": "bfm-scdiva",
+    "name": "ScDiVa",
+    "modality": "singlecell",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Promote when an official source (GitHub, the hub repo or a release announced by the authors) publishes the 41,818-gene vocabulary or tokenization code that maps new expression data to the checkpoint's gene IDs. Record then as Apache-2.0 code and weights, noting in the audit note if the hub model card or hub-hosted loader still shows the superseded random-init fallback. Keep disambiguation from unrelated scDIVA methods (e.g. the bioRxiv tumor-immune scDIVA integration method). If nothing is released by the first review in or after February 2027 (one year after the weights release), the maintainer should consider retiring the hold, citing the ICML availability statement.",
+    "finding_2026_12_30": "Checked 2026-12-30: HF warming666/ScDiVa unchanged since 2026-02-05; GitHub unchanged; 41,818-gene vocabulary still absent. Keep HOLD (review for retirement at Feb 2027 cycle).",
+    "checked_sources": [
+      "https://raw.githubusercontent.com/wangmingxuan666/ScDiVa/main/README.md",
+      "https://huggingface.co/api/models?author=warming666&sort=lastModified&direction=-1&limit=10"
+    ]
+  },
+  {
+    "id": "bfm-pearl",
+    "name": "Pearl",
+    "modality": "complex",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Reconsider when Genesis releases Pearl weights or code, or documents a public or self-serve Pearl API with stated terms. Partner-only or GEMS-platform access does not qualify, and neither do releases of other Genesis models or data (DeCAF-Boltz, Pairmixer, zPocket, Ruby, GenesisPotency-2026). Check both official GitHub orgs (Genesis-Molecular-AI and genesistherapeutics) and the genesisml Hugging Face org.",
+    "finding_2026_12_30": "Checked 2026-12-30: HF genesisml org still lists only zPocket, decaf, and pairmixer (none updated since Oct 2026); web search confirms Pearl weights/code remain proprietary. Keep HOLD.",
+    "checked_sources": [
+      "https://huggingface.co/api/models?author=genesisml&sort=lastModified&direction=-1&limit=10"
+    ]
+  },
+  {
+    "id": "bfm-sctranslator",
+    "name": "scTranslator",
+    "modality": "singlecell",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Curator scope decision: promote only if a pretrained transcriptome-to-proteome translation model is accepted as broader than one task under MAINTENANCE.md. If accepted, display with the corrected terms wording (the paper states Apache-2.0 for the code; the repository has no LICENSE file and its README says all rights reserved; the checkpoints carry no stated terms) as verified_with_limits. Revisit terms if the repository adds a LICENSE file or the authors state terms for the checkpoints.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv/GitHub/HF/Zenodo) on 2026-12-30 found no change satisfying reconsider_when; MAINTENANCE.md scope policy remains unchanged since 2026-07-14 (verified 2026-12-30). Keep HOLD.",
+    "checked_sources": [
+      "https://www.nature.com/articles/s41551-025-01528-z",
+      "https://www.biorxiv.org/content/10.1101/2023.07.04.547619v1",
+      "https://github.com/TencentAILabHealthcare/scTranslator",
+      "https://www.nature.com/articles/s41551-025-01528-z"
+    ]
+  },
+  {
+    "id": "bfm-genecompass",
+    "name": "GeneCompass",
+    "modality": "singlecell",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Reconsider when the official repository or paper states explicit code terms, or when the curator records in writing that licensed weights with unlicensed code may be displayed (the practice already applied to displayed bfm-novomolgen, bfm-lucacell, bfm-heist and bfm-dnabert-s). On either, promote with status 'ODC-BY 1.0 pretrained checkpoints (6- and 12-layer) on ScienceDB; the GitHub code repository has no licence (all rights reserved by default) and the Google Drive prior-knowledge embeddings used by the README examples carry no stated terms; no API' as verified_with_limits.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://www.nature.com/articles/s41422-024-01034-y",
+      "https://www.biorxiv.org/content/10.1101/2023.09.26.559542v1",
+      "https://github.com/xCompass-AI/GeneCompass",
+      "https://doi.org/10.57760/sciencedb.09005"
+    ]
+  },
+  {
+    "id": "bfm-genemamba",
+    "name": "GeneMamba",
+    "modality": "singlecell",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Reconsider when the official GitHub repository carries a licence file and the Hugging Face weights carry unambiguous terms (verbatim standard licence text, or card metadata/README naming the licence), or the authors otherwise state explicit reuse terms covering both code and weights. Curator alternative: if the curator rules in writing that unlicensed code plus weights under an altered Apache-titled licence can be displayed with the status stating it (displayed records with no licence at all include bfm-mgm2, bfm-protgpt3, bfm-protcell and bfm-limber), promote as verified_with_limits with status 'Public code on GitHub with no licence (all rights reserved by default); ungated Hugging Face weights (one checkpoint, about 66M parameters) whose LICENSE is titled Apache-2.0 but departs from the standard text, with no licence in card metadata or README; no API'. Artifacts unchanged for three monthly cycles: a quarterly check suffices.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2504.16956",
+      "https://doi.org/10.1109/ijcnn69854.2026.11728763",
+      "https://github.com/MineSelf2016/GeneMamba",
+      "https://huggingface.co/mineself2016/GeneMamba"
+    ]
+  },
+  {
+    "id": "bfm-scmmgpt",
+    "name": "scMMGPT",
+    "modality": "singlecell",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Reconsider when the authors release scMMGPT weights through an official channel (the syr-cn repository, the KDD-cited segmenttree9 fork, a repository the paper or its KDD/ICLR versions link, or an author hub account) with explicit terms. An empty or third-party same-name repository (e.g. vousmevoyezlll/scMMGPT, empty on 2026-12-04) or an anonymised review mirror does not qualify. The record would then carry noncommercial=true (paper states CC BY-NC for the work's assets) and name the LLaMA-2 7B dependency (Llama 2 licence).",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2503.09427",
+      "https://doi.org/10.1145/3770855.3819031",
+      "https://github.com/syr-cn/scMMGPT",
+      "https://arxiv.org/abs/2503.09427"
+    ]
+  },
+  {
+    "id": "bfm-plip-pathology-language-image-pretraining",
+    "name": "PLIP (Pathology Language-Image Pretraining)",
+    "modality": "spatial",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Reconsider when explicit reuse terms for the official PLIP weights are published: a licence tag or licence text on vinid/plip or on an author-controlled successor linked from the paper or repository; or when Michaela records in writing a decision to align this record with the displayed precedent for MIT code plus unlicensed public weights (bfm-moderngena, bfm-perturbgen). The MIT tag on the demo Space vinid/webplip, which holds no weight files, does not by itself count as weight terms. If promoted, quote the CLIP-inherited deployed-use clause verbatim in the status and keep noncommercial true.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://www.nature.com/articles/s41591-023-02504-3",
+      "https://github.com/PathologyFoundation/plip",
+      "https://www.nature.com/articles/s41591-023-02504-3",
+      "https://github.com/PathologyFoundation/plip"
+    ]
+  },
+  {
+    "id": "bfm-next-mol",
+    "name": "NExT-Mol",
+    "modality": "molecule",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Reconsider when explicit reuse terms appear for both the code and the weights: a LICENSE file or README licence section in acharkq/NExT-Mol, plus a licence on the acharkq/MoLlama card (YAML licence field or card text) and a licence on OSF project gqy39 (https://osf.io/gqy39/), or repository terms that state in words that they cover the OSF checkpoints and the Hugging Face weights. A citation request, a dated 'open sourcing in progress' note, or a licence granted by email to one requester does not qualify. Record any non-commercial wording and set noncommercial accordingly.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2502.12638",
+      "https://github.com/acharkq/NExT-Mol",
+      "https://huggingface.co/acharkq/MoLlama",
+      "https://osf.io/gqy39/"
+    ]
+  },
+  {
+    "id": "bfm-lingshu-cell",
+    "name": "Lingshu-Cell",
+    "modality": "singlecell",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Reconsider when (a) the authors release a general pretrained checkpoint or training/fine-tuning code through an official channel (the DAMO collection or the official repository's designated weights link), or the curator rules that author-designated per-setting checkpoints with inference code qualify as a reusable generative model; AND (b) the terms for the weights are unambiguous relative to the official repository's CC BY-NC-ND 4.0 code licence (the weights card aligned with the repository, or an official statement of the weights licence). If promoted, noncommercial=true.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2603.25240",
+      "https://github.com/alibaba-damo-academy/Lingshu-Cell",
+      "https://huggingface.co/bibona/lingshu-cell",
+      "https://alibaba-damo-academy.github.io/lingshu-cell-homepage/"
+    ]
+  },
+  {
+    "id": "bfm-aqaffinity",
+    "name": "AQAffinity",
+    "modality": "complex",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Both needed: (1) a primary paper, preprint or dated technical report that documents AQAffinity itself (architecture, training data, evaluation), re-checked in arXiv, Europe PMC, Crossref and OpenAlex; a work that only mentions, uses or benchmarks AQAffinity does not qualify; or MAINTENANCE.md adopts a written rule that a first-party vendor release post can serve as the primary source; and (2) MAINTENANCE.md adopts a written rule that single-capability prediction heads built on another model's backbone are in scope, since the current scope excludes single-task predictors. If the curator declines (2), retire the record as out of scope. A hub API and licence check is then enough to re-verify the artifact.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://huggingface.co/SandboxAQ/AQAffinity",
+      "https://huggingface.co/SandboxAQ/AQAffinity",
+      "https://huggingface.co/api/models/SandboxAQ/AQAffinity",
+      "https://www.sandboxaq.com/post/aqaffinity-open-source-structure-to-affinity-built-on-openfold3-by-sandboxaq"
+    ]
+  },
+  {
+    "id": "bfm-planthelixseek",
+    "name": "PlantHelixSeek",
+    "modality": "dna",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "A primary document becomes public: the Molecular Plant article (manuscript MOLECULAR-PLANT-D-26-00999, under revision as of November 2026) with a resolvable DOI, any preprint of it, or a dated technical report for PlantHelixSeek or the shared HelixSeek architecture (which would also cover bfm-fungihelixseek). A submission number, an 'under revision' statement or repository documentation (benchmark documents, model and dataset cards, CITATION.cff) does not qualify. Accept then with modality dna, noncommercial true, and a status naming the CC BY-NC 4.0 weights and MIT code, after checking that the paper's code and data availability points to zhangtaolab/PlantHelixSeek.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv/GitHub/HF/Zenodo) on 2026-12-30 found no change satisfying reconsider_when; MAINTENANCE.md scope policy remains unchanged since 2026-07-14 (verified 2026-12-30). Keep HOLD.",
+    "checked_sources": [
+      "https://huggingface.co/zhangtaolab/PlantHelixSeek",
+      "https://github.com/zhangtaolab/PlantHelixSeek",
+      "https://huggingface.co/zhangtaolab/PlantHelixSeek",
+      "https://github.com/zhangtaolab/PlantHelixSeek"
+    ]
+  },
+  {
+    "id": "bfm-seqlens-v2",
+    "name": "SeqLens v2 (with mgxLens v2)",
+    "modality": "dna",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The larger v2 family members (Base ~100M and/or Large ~400M) are publicly released with a stated licence, and a v2 primary document (preprint, paper or dated technical report naming authors) appears. Ownership is already evidenced through the seqSight org membership of the v1 authors. Reassess mgxLens separately only if it is relicensed and re-scoped as a reusable model.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://doi.org/10.1093/molbev/msag139",
+      "https://huggingface.co/seqSight/seqlens-v2-micro-16k",
+      "https://doi.org/10.1093/molbev/msag139",
+      "https://huggingface.co/seqSight/seqlens-v2-micro-16k"
+    ]
+  },
+  {
+    "id": "bfm-screenshot",
+    "name": "ScreenShot",
+    "modality": "singlecell",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Both needed: (1) a LICENSE file appears in the official repository, or the paper or model directory states explicit terms for the released weights; and (2) the curator rules that functional-screening perturbation-response models, released as per-cohort checkpoints, belong in the index (singlecell slot if admitted).",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2608.12219",
+      "https://github.com/tansey-lab/screenshot",
+      "https://arxiv.org/abs/2608.12219",
+      "https://github.com/tansey-lab/screenshot"
+    ]
+  },
+  {
+    "id": "bfm-x-cell",
+    "name": "X-Cell / X-Cell-Ultra",
+    "modality": "singlecell",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The official Xaira-Therapeutics/X-Cell hub repo (or another Xaira-owned repo) lists an actual checkpoint file, and the official package's from_pretrained()/predict() are implemented, with the coming-soon banner removed. Third-party reproductions such as zongting/Open-X-Cell, a populated X-Atlas/Pisces dataset, a bioRxiv revision or a journal version do not count on their own. Then: (1) record which variant is public (X-Cell Mini 55M, X-Cell-Ultra 4.9B, or both) and each one's terms (repository and hub card currently CC BY-NC-SA-4.0; preprint text CC BY-NC); (2) confirm the official PyPI package name, because 'xcell' on PyPI is an unrelated package.",
+    "finding_2026_12_30": "Checked 2026-12-30: HF Xaira-Therapeutics/X-Cell unchanged since 2026-03-16; GitHub HEAD unchanged; no checkpoint files published. Keep HOLD.",
+    "checked_sources": [
+      "https://raw.githubusercontent.com/Xaira-Therapeutics/X-Cell/main/README.md",
+      "https://huggingface.co/api/models?author=Xaira-Therapeutics&sort=lastModified&direction=-1&limit=10"
+    ]
+  },
+  {
+    "id": "bfm-scmamba-snrna",
+    "name": "scMamba (snRNA-seq, neurodegeneration)",
+    "modality": "singlecell",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The pretrained checkpoint is published at a public locator (hub, Zenodo, or a repository release asset) with readable terms, replacing the email-request gate. Any catalog entry keeps the disambiguated name, because the arXiv 2506.20697 scMamba (published as scPMMI, bfm-scmamba-multiomics) is a different model. Curator decision point at the May 2027 review: if the checkpoint is still email-only and the repository has no commits after 2025-03-04, consider retiring this hold as a dormant, never-released artifact; the name disambiguation is carried by the scPMMI record.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2502.19429",
+      "https://github.com/okt0711/scMamba",
+      "https://arxiv.org/abs/2502.19429",
+      "https://github.com/okt0711/scMamba"
+    ]
+  },
+  {
+    "id": "bfm-framediff",
+    "name": "FrameDiff",
+    "modality": "protein",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Only if MAINTENANCE.md adopts a written structural/generative-model exception (applied consistently, including to displayed bfm-proteus), or if an official FrameDiff release documents a second reusable inference mode with weights. Cheap triggers: a change to MAINTENANCE.md (last modified 2026-07-14) or any push, tag or release on jasonkyuyim/se3_diffusion (frozen at 2023-07-03).",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv/GitHub/HF/Zenodo) on 2026-12-30 found no change satisfying reconsider_when; MAINTENANCE.md scope policy remains unchanged since 2026-07-14 (verified 2026-12-30). Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2302.02277",
+      "https://github.com/jasonkyuyim/se3_diffusion",
+      "https://arxiv.org/abs/2302.02277",
+      "https://github.com/jasonkyuyim/se3_diffusion"
+    ]
+  },
+  {
+    "id": "bfm-succeed",
+    "name": "SUCCEED",
+    "modality": "dna",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "A licence for the current code is added to the repository (or confirmed by the authors), and reuse terms for the pretrained checkpoints are stated in the repository, the Drive folder or a model-hub card. Alternatively, Michaela relaxes the condition to match displayed records that state 'checkpoint reuse terms unresolved' (e.g. PlantCaduceus). Cheap triggers: a new commit or release on bioczsun/SUCCEED, a second Zenodo version, or a first bioczsun Hugging Face card.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://www.nature.com/articles/s41467-026-73129-6",
+      "https://github.com/bioczsun/SUCCEED",
+      "https://drive.google.com/drive/folders/1wNIeZ9o5yW-bpPdHB7Ke0_O2q2ssthd9?usp=sharing",
+      "https://doi.org/10.5281/zenodo.18857226"
+    ]
+  },
+  {
+    "id": "bfm-iggm2",
+    "name": "IgGM2",
+    "modality": "protein",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Verify an official IgGM2 checkpoint, code release or public inference endpoint with explicit access and reuse terms. Cheap triggers, in order: a new commit, tag, release or README News entry on TencentAI4S/IgGM; a new repository in the TencentAI4S organisation; a Hugging Face model or space under TencentAI4S; a v2 or journal version of bioRxiv 10.64898/2026.07.09.737510. Still untried: ModelScope and Gitee mirrors (their search API returned 404 on 2026-12-04). The SJTU group organisation Thinklab-SJTU was enumerated on 2026-12-04 and holds nothing relevant, so it need not be re-checked unless the preprint's affiliations change. On release, also decide whether bfm-iggm2 stays a separate record or is linked as successor to displayed bfm-iggm.",
+    "finding_2026_12_30": "Checked official HF author/org listing and Europe PMC on 2026-12-30: no newly published weights, code, or primary paper found. Keep HOLD.",
+    "checked_sources": [
+      "https://www.biorxiv.org/content/10.64898/2026.07.09.737510v1",
+      "https://www.biorxiv.org/content/10.64898/2026.07.09.737510v1"
+    ]
+  },
+  {
+    "id": "bfm-ainn-p1",
+    "name": "AINN-P1",
+    "modality": "protein",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Verify an official AINN-P1 checkpoint or self-serve public inference endpoint with exact reuse terms. Cheap triggers: bioRxiv 10.64898/2026.03.26.714619 showing a v2 or a journal publication, a first Hugging Face model under Ainnocence, a first public GitHub repository for that user, or a change in the vendor PDF's SHA-256 (c1642aed0713c4c342c7cbc130d1991a9f30d2de36f54765a80f35b9528715bf). Partnership or pilot engagements, the CDA data room and early-access-by-request channels do not qualify.",
+    "finding_2026_12_30": "Checked official HF author/org listing and Europe PMC on 2026-12-30: no newly published weights, code, or primary paper found. Keep HOLD.",
+    "checked_sources": [
+      "https://www.biorxiv.org/content/10.64898/2026.03.26.714619v1",
+      "https://www.ainnocence.com/assets/press/AINN-P1_bioRxiv_submission.pdf",
+      "https://www.ainnocence.com/news-ainn-p1"
+    ]
+  },
+  {
+    "id": "bfm-alice",
+    "name": "ALICE",
+    "modality": "spatial",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Reconsider when an author-controlled code repository and model artifact are publicly reachable: the restored WonderLandxD/ALICE or JWonderLand/ALICE, or a replacement linked from a new arXiv version, a journal version, the author homepage (wonderlandxd.github.io) or the HF paper page. The exact licence and access wording must be readable on those primary pages; re-read it rather than reusing the August 2026 CC BY-NC-ND 4.0 / manual-gating record. Cached search snippets and third-party summaries do not count (web search still shows the old gated-page title although the live page returns 401). If neither artifact is reachable by the May 2027 review, the curator may consider retiring the record as withdrawn.",
+    "finding_2026_12_30": "UPDATED EVIDENCE (blocker shifted from 404 to explicit upstream-licence weight withholding). github.com/WonderLandxD/ALICE was restored on 2026-12-05 (no longer 404; still no root LICENSE). README now explicitly states: 'The licenses of the pretrained teacher models do not allow us to release the ALICE model weights on Hugging Face. To request access, contact jw-li24@mails.tsinghua.edu.cn. We will update the training code so that ALICE can be reproduced and will release a version with an open-source license.' HF JWonderLand/ALICE still returns HTTP 401. Keep HOLD until public weights with clear licence are released.",
+    "checked_sources": [
+      "https://raw.githubusercontent.com/WonderLandxD/ALICE/main/README.md",
+      "https://github.com/WonderLandxD/ALICE/commits.atom",
+      "https://huggingface.co/api/models/JWonderLand/ALICE"
+    ]
+  },
+  {
+    "id": "bfm-neuralplexer3",
+    "name": "NeuralPLexer3",
+    "modality": "complex",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Reconsider only when Iambic documents a public or self-serve access route to NeuralPLexer3 with stated terms (hosted API, web server or licensed download, including academic self-registration), or reverses the NeurIPS 2025 non-release statement by publishing inference code or weights (own GitHub org or a model hub card). Partnership, 'Technology Enablement' or beta access via partnerships@iambic.ai, the NPBench benchmark code and data, and further publication of the same report do not qualify. Because the developers state in the NeurIPS 2025 paper that the weights will not be released, the code/weights branch is effectively closed. If no qualifying route exists by the May 2027 review, consider retiring the record as a proprietary internal model outside scope; the curator may bring this forward.",
+    "finding_2026_12_30": "Checked 2026-12-30 via web/HF/GitHub: no public NeuralPLexer3 weights, code, or self-serve API released. Keep HOLD.",
+    "checked_sources": [
+      "https://raw.githubusercontent.com/iambic-therapeutics/np-bench/master/LICENSE"
+    ]
+  },
+  {
+    "id": "bfm-molexar",
+    "name": "Molexar",
+    "modality": "molecule",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The authors restore github.com/fairydance/Molexar and github.com/fairydance/Fragment-SELFIES, or an official source (an arXiv revision, either Hugging Face/ModelScope card, or molexar.com) names a replacement code location with a readable licence, or the checkpoints gain a self-contained loading route (auto_map / remote code / a published package). Then re-verify loading and Fragment-SELFIES-to-SMILES decoding and promote under the same ID. A third-party mirror such as sateeshs/Molexar does not satisfy this unless an official source designates it. If nothing changes by the May 2027 review, consider the integrator alternative recorded in October: display the weights alone as verified_with_limits without the code link.",
+    "finding_2026_12_30": "Checked 2026-12-30: fairydance/Molexar still returns HTTP 404; arXiv:2606.25865 unchanged. Keep HOLD pending May 2027 review.",
+    "checked_sources": [
+      "https://github.com/fairydance/Molexar/commits.atom",
+      "https://raw.githubusercontent.com/fairydance/Molexar/main/README.md"
+    ]
+  },
+  {
+    "id": "bfm-protein-uq",
+    "name": "Protein UQ",
+    "modality": "benchmark",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The curator approves a policy admitting method-comparison benchmarks in which a pretrained model is only an input representation, or the authors release a maintained harness or leaderboard that evaluates multiple pretrained protein models (representation choice is currently hard-coded to one-hot or ESM-1b). If neither has happened by the May 2027 review, the curator may consider retiring the record: it is a completed study with a repository unchanged since January 2025, and its FLIP data are already covered by the displayed bfm-flip record.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv/GitHub/HF/Zenodo) on 2026-12-30 found no change satisfying reconsider_when; MAINTENANCE.md scope policy remains unchanged since 2026-07-14 (verified 2026-12-30). Keep HOLD.",
+    "checked_sources": [
+      "https://doi.org/10.1371/journal.pcbi.1012639",
+      "https://www.biorxiv.org/content/10.1101/2023.04.17.536962v1",
+      "https://github.com/microsoft/protein-uq",
+      "https://doi.org/10.5281/zenodo.7839141"
+    ]
+  },
+  {
+    "id": "bfm-vista-path",
+    "name": "VISTA-PATH",
+    "modality": "spatial",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The authors publish a paper revision, technical report or model card that reports evaluation results (held-out or external benchmarks) for the released Mask2Former/PLIP-text/SAM-prompt checkpoint (sha256 d263cf07...), or officially re-release the paper-described PLIP-image-encoder checkpoint with documentation. Released training code or architecture documentation alone does not meet this. Promotion must also restate the Penn licence terms and the PLIP dependency terms.",
+    "finding_2026_12_30": "UPDATED EVIDENCE, blocker unresolved. Added finetune.py on 2026-12-12, but arXiv:2601.16451 remains v1 and no paper revision, technical report, or model card reports held-out evaluation results for the released Mask2Former/PLIP-text/SAM-prompt checkpoint. Penn Academic Software License and unlicensed PLIP dependency unchanged. Keep HOLD.",
+    "checked_sources": [
+      "https://github.com/zhihuanglab/VISTA-PATH/commits.atom",
+      "https://raw.githubusercontent.com/zhihuanglab/VISTA-PATH/main/README.md",
+      "https://huggingface.co/zhihuanglab/VISTA-PATH/raw/main/README.md"
+    ]
+  },
+  {
+    "id": "bfm-pfarena",
+    "name": "PFArena",
+    "modality": "benchmark",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "A licence file is added to AMix-Bio/PFArena and licence terms for the dataset are published where they can be read without signing in (the dataset card, the repository or the paper), including how the AlphaFold3-derived structures are handled.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2609.28921",
+      "https://github.com/AMix-Bio/PFArena",
+      "https://huggingface.co/datasets/AMix-Bio/PFArena",
+      "https://huggingface.co/spaces/AMix-Bio/PFArena-Leaderboard"
+    ]
+  },
+  {
+    "id": "bfm-cellpath-bench",
+    "name": "CellPath-Bench",
+    "modality": "benchmark",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Benchmark code and processed data are pushed to Bokai-Zhao/CellPath-bench with a licence, or the dashboard repo fills its LICENSE placeholder and ships the run-level results and extraction pipeline its README promises.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2608.21060",
+      "https://bokai-zhao.github.io/CellPath-benchboard/",
+      "https://github.com/Bokai-Zhao/CellPath-bench",
+      "https://arxiv.org/abs/2608.21060"
+    ]
+  },
+  {
+    "id": "bfm-pathscalebench",
+    "name": "PathScaleBench",
+    "modality": "benchmark",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "A licence (LICENSE file or explicit licence statement) is added to Great-sophie/PathScaleBench and covers the sampling manifests and reference result tables as well as the scripts.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://doi.org/10.1007/s10278-026-02354-8",
+      "https://github.com/Great-sophie/PathScaleBench",
+      "https://api.crossref.org/works/10.1007/s10278-026-02354-8",
+      "https://github.com/Great-sophie/PathScaleBench"
+    ]
+  },
+  {
+    "id": "bfm-scdrugperturb-bench",
+    "name": "scDrugPerturb-Bench",
+    "modality": "benchmark",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "A licence is added to mindflow-cn/scDrugPerturb-Bench and the full versioned dataset (181 datasets, 423 cases) is publicly released, through the data portal, Hugging Face or an archive, with explicit reuse terms beyond the current 'other' licence that grants no rights.",
+    "finding_2026_12_30": "UPDATED EVIDENCE, both blockers unresolved. Active repo commits through 2026-12-30 and HF dataset updated 2026-12-14, but GitHub still has no LICENSE file, HF dataset stays license='other', and the full 181-dataset / 423-case benchmark remains available only by contacting authors (only 20-case sample public). Keep HOLD.",
+    "checked_sources": [
+      "https://github.com/mindflow-cn/scDrugPerturb-Bench/commits.atom",
+      "https://raw.githubusercontent.com/mindflow-cn/scDrugPerturb-Bench/main/README.md",
+      "https://huggingface.co/api/datasets/mindflow-cn/scDrugPerturb-Bench",
+      "https://huggingface.co/datasets/mindflow-cn/scDrugPerturb-Bench/raw/main/README.md"
+    ]
+  },
+  {
+    "id": "bfm-ambimodbench",
+    "name": "AmbiModBench",
+    "modality": "benchmark",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "After the ICLR 2027 decision on OpenReview submission zhuPXttc8G: a de-anonymized, attributable official repository is public with its licence (CITATION.cff and the Hugging Face card currently name github.com/ambimod/ambimod, which returned 404 on 2026-12-04), and the released data or splits cover the paper's Norman setting as well as K562 and RPE1.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2609.32527",
+      "https://anonymous.4open.science/r/ambimod-4D5B/",
+      "https://huggingface.co/datasets/wozhen/ambimod",
+      "https://arxiv.org/abs/2609.32527"
+    ]
+  },
+  {
+    "id": "bfm-rnadynbench",
+    "name": "RNADynBench",
+    "modality": "benchmark",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "A data licence and a dataset DOI are published for RNADynBench (guide, release.json or the Box README), ideally with the evaluation code; RNADynNet would need released code and weights to be considered as a separate model record. Re-check after the ICLR 2027 review outcome, since the authors' rebuttal promises a further data release.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2610.03712",
+      "https://circle-group.github.io/research/RNADynBench/",
+      "https://imperialcollegelondon.box.com/v/rnadynbench-v1",
+      "https://arxiv.org/abs/2610.03712"
+    ]
+  },
+  {
+    "id": "bfm-openbind",
+    "name": "OpenBind (first release)",
+    "modality": "benchmark",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "OpenBind releases data for a second target under stated terms (first candidate: the Zika NS2B-NS3 Blind Challenge reference structures, expected after the challenge closes on 16 Dec 2026), and the record is rescoped to the multi-target resource; or the maintainer accepts single-target benchmarks. AF3-derived files are then flagged as in SABLE.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv/GitHub/HF/Zenodo) on 2026-12-30 found no change satisfying reconsider_when; MAINTENANCE.md scope policy remains unchanged since 2026-07-14 (verified 2026-12-30). Keep HOLD.",
+    "checked_sources": [
+      "https://doi.org/10.64898/2026.08.27.747600",
+      "https://zenodo.org/records/22142262",
+      "https://zenodo.org/records/20798528",
+      "https://github.com/OpenBind-Consortium/EV-A71_2A_benchmark"
+    ]
+  },
+  {
+    "id": "bfm-longevitybench",
+    "name": "LongevityBench",
+    "modality": "benchmark",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Maintainer decides whether LLM benchmarks on text-rendered omics belong in the benchmark modality (precedent: PG-LLM). Artifact and terms need no further evidence; re-check only licence and gating when the decision is made.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv/GitHub/HF/Zenodo) on 2026-12-30 found no change satisfying reconsider_when; MAINTENANCE.md scope policy remains unchanged since 2026-07-14 (verified 2026-12-30). Keep HOLD.",
+    "checked_sources": [
+      "https://doi.org/10.1016/j.cell.2026.08.026",
+      "https://huggingface.co/datasets/insilicomedicine/longebench",
+      "https://doi.org/10.1016/j.cell.2026.08.026",
+      "https://huggingface.co/datasets/insilicomedicine/longebench"
+    ]
+  },
+  {
+    "id": "bfm-dart-eval",
+    "name": "DART-Eval",
+    "modality": "benchmark",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "A licence is added to the GitHub repository or the Synapse project, or the maintainer accepts a benchmark whose code and data both lack a licence, with precise status wording. ViroBench is only a partial precedent: its code lacks a licence but its data are CC BY 4.0.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://doi.org/10.52202/079017-1981",
+      "https://arxiv.org/abs/2412.05430",
+      "https://github.com/kundajelab/DART-Eval",
+      "https://www.synapse.org/Synapse:syn59522070"
+    ]
+  },
+  {
+    "id": "bfm-scvision",
+    "name": "scVision",
+    "modality": "singlecell",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The authors release code and encoder weights with stated terms (the preprint promises a code release with a persistent identifier upon journal publication), or publish API documentation and terms of use for the hosted service (its inputs and outputs are already described on the project page).",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2607.14163",
+      "https://islamlab.org/scvision",
+      "https://app.islamlab.org/scvision/",
+      "https://arxiv.org/abs/2607.14163"
+    ]
+  },
+  {
+    "id": "bfm-eventhorizon",
+    "name": "EventHorizon",
+    "modality": "singlecell",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Weights are deposited at a public or controlled-access locator (model hub, repository release, Zenodo or similar), or the authors publish a formal controlled-access procedure with stated licence/DUA terms. The current by-request statement, whose outcome 'cannot be guaranteed', does not qualify.",
+    "finding_2026_12_30": "UPDATED EVIDENCE, artifact blocker unchanged. Preprint 10.64898/2026.06.18.733197 updated 2026-12-20 (flagged by @fm-evidence-seq); web/HF/GitHub search finds no public code, weights, or formal controlled-access locator. Keep HOLD.",
+    "checked_sources": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.64898/2026.06.18.733197%22&format=json&resultType=core"
+    ]
+  },
+  {
+    "id": "bfm-geneicl",
+    "name": "GeneICL",
+    "modality": "multimodal",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The curator rules whether bulk-transcriptomic tabular in-context models are in scope and confirms the modality (proposed: multimodal, as for OmicsFM). Artifacts and terms were re-verified on 2026-12-04, so a positive ruling plus a same-day artifact re-check is enough to promote.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv/GitHub/HF/Zenodo) on 2026-12-30 found no change satisfying reconsider_when; MAINTENANCE.md scope policy remains unchanged since 2026-07-14 (verified 2026-12-30). Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2610.08694",
+      "https://github.com/BoevaLab/GeneICL",
+      "https://pypi.org/project/geneicl/",
+      "https://arxiv.org/abs/2610.08694"
+    ]
+  },
+  {
+    "id": "bfm-proteintalks",
+    "name": "ProteinTalks",
+    "modality": "multimodal",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The curator assigns a modality (proposed: multimodal, as for OmicsFM) and confirms that perturbation-proteomics virtual-cell models are in scope when the released checkpoint is a task-coupled drug-response model trained on breast-cancer cell lines. The paper-to-repository link was confirmed on 2026-12-04 from the Nature Code availability statement.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv/GitHub/HF/Zenodo) on 2026-12-30 found no change satisfying reconsider_when; MAINTENANCE.md scope policy remains unchanged since 2026-07-14 (verified 2026-12-30). Keep HOLD.",
+    "checked_sources": [
+      "https://doi.org/10.1038/s41586-026-11001-9",
+      "https://www.biorxiv.org/content/10.1101/2025.02.07.637070v2.full",
+      "https://github.com/guomics-lab/PTV-1",
+      "http://db.prottalks.com"
+    ]
+  },
+  {
+    "id": "bfm-wilson",
+    "name": "WILSON",
+    "modality": "spatial",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "WILSON weights or a documented access route are published with readable licence/access terms. Journal publication alone does not qualify, because release is also conditional on Mayo Clinic Ethics Office clearance.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2609.25123",
+      "https://arxiv.org/abs/2609.25123",
+      "https://arxiv.org/html/2609.25123"
+    ]
+  },
+  {
+    "id": "bfm-haiku",
+    "name": "Haiku",
+    "modality": "spatial",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "PROPOSE_PROMOTE",
+    "baseline_reconsider_when": "A licence covering Haiku's own code or weights appears (a root LICENSE file or README licence statement in zhihuanglab/Haiku; the vendored src/virtues/LICENSE.md covers only VirTues), or the Haiku/Haiku-Bi hub cards state readable licence or gate terms (public card text, or license_name, license_link or extra_gated_prompt in the hub metadata).",
+    "finding_2026_12_30": "RECONSIDER CONDITION MET. Release v1.0.0 (2026-12-25) added a root LICENSE file (6,031 B: PENN ACADEMIC SOFTWARE LICENSE AGREEMENT FOR \"Haiku\" — internal research and non-commercial use only, no redistribution without Penn written permission, derivatives owned by Penn) and an explicit ## License section in README.md, plus updated zhihuanglab/Haiku-demo-data (2026-12-24). HF weight repos zhihuanglab/Haiku (3.2 GB) and zhihuanglab/Haiku-Bi (2.8 GB) remain manually gated (gated=manual, license='other') and bundle MUSK (CC-BY-NC-ND-4.0) and VirTues (src/virtues/LICENSE.md, CC BY-NC-ND 4.0). Promote preserving reserved ID bfm-haiku with noncommercial=true and audit_state=verified_with_limits.",
+    "checked_sources": [
+      "https://raw.githubusercontent.com/zhihuanglab/Haiku/main/LICENSE",
+      "https://raw.githubusercontent.com/zhihuanglab/Haiku/main/README.md",
+      "https://github.com/zhihuanglab/Haiku",
+      "https://huggingface.co/api/models/zhihuanglab/Haiku",
+      "https://huggingface.co/api/models/zhihuanglab/Haiku-Bi",
+      "https://huggingface.co/api/datasets/zhihuanglab/Haiku-demo-data",
+      "https://arxiv.org/abs/2605.00925"
+    ]
+  },
+  {
+    "id": "bfm-gitiii-scale",
+    "name": "GITIII-scale",
+    "modality": "spatial",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Both: (1) a licence covering the code and the released checkpoints is added (repository LICENSE or explicit weight terms), and (2) the checkpoints move to a persistent archive or model hub (for example Zenodo, Hugging Face or a GitHub release asset).",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2608.26208",
+      "https://github.com/lugia-xiao/GITIII_scale",
+      "https://arxiv.org/abs/2608.26208",
+      "https://github.com/lugia-xiao/GITIII_scale"
+    ]
+  },
+  {
+    "id": "bfm-slicechat",
+    "name": "SLICEChat",
+    "modality": "spatial",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The curator sets a written policy for slide-level pathology MLLM/VQA assistants (the licence part of the original condition was met on 2026-12-04). If such assistants are admitted, promote as verified_with_limits with noncommercial=true and the readable licence terms; if excluded, retire.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv/GitHub/HF/Zenodo) on 2026-12-30 found no change satisfying reconsider_when; MAINTENANCE.md scope policy remains unchanged since 2026-07-14 (verified 2026-12-30). Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2609.24894",
+      "https://github.com/ali-kerem/SLICEChat",
+      "https://github.com/ali-kerem/SLICEChat-encoder",
+      "https://huggingface.co/alike01b/SLICEChat"
+    ]
+  },
+  {
+    "id": "bfm-ofoldna",
+    "name": "OFoldNA",
+    "modality": "complex",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Pretrained OFoldNA weights become publicly downloadable through an official route (oteam/ofoldna on Hugging Face as named in the OFoldX model card, or the OTeam-AI4S/OFoldNA repository), with explicit weight terms read from that route. The code part was met on 2026-12-04 (OTeam-AI4S/OFoldX, AGPL-3.0-or-later plus License FAQ addendum). At promotion, state the weight terms exactly (the OFoldX FAQ treats hosted weight files as object code under the same agreement) and record the scope reading explicitly: November's discovery lane rejected OFoldNA as a single-task structural model, while the leads lane judged it comparable to displayed RoseTTAFoldNA.",
+    "finding_2026_12_30": "UPDATED EVIDENCE, weights still unreleased. OTeam-AI4S/OFoldX active through 2026-12-29, but HF oteam/ofoldna still returns HTTP 401 and oteam org lists no OFoldNA weights. Keep HOLD.",
+    "checked_sources": [
+      "https://github.com/OTeam-AI4S/OFoldX/commits.atom",
+      "https://raw.githubusercontent.com/OTeam-AI4S/OFoldX/main/ofoldx/models/ofoldna/README.md",
+      "https://huggingface.co/api/models/oteam/ofoldna"
+    ]
+  },
+  {
+    "id": "bfm-jepa-dna",
+    "name": "JEPA-DNA (NV-JEPA-DNA)",
+    "modality": "dna",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "A maintainer records a rule for continual-pretraining frameworks whose released checkpoints are same-architecture continuations of displayed parents (own record versus a note on bfm-ntv3, bfm-dnabert-2 and bfm-hyenadna), distinguishing them from displayed domain-shift derivatives such as bfm-minerva and bfm-scgpt-spatial, and applies it consistently to DNT. At promotion, re-read the card terms, since the release-review clause may change them.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv/GitHub/HF/Zenodo) on 2026-12-30 found no change satisfying reconsider_when; MAINTENANCE.md scope policy remains unchanged since 2026-07-14 (verified 2026-12-30). Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2602.17162",
+      "https://github.com/NVIDIA-BioNeMo/JEPA-DNA",
+      "https://huggingface.co/nvidia/NV-JEPA-DNA-NTv3",
+      "https://huggingface.co/nvidia/NV-JEPA-DNA-DNABERT2"
+    ]
+  },
+  {
+    "id": "bfm-vir2vec",
+    "name": "Vir2vec",
+    "modality": "dna",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "bfm-mistral-dna is resolved (promoted), or the curator records in writing that Vir2vec's own preprint, MIT code and documented manual gate suffice while the parent's documentation hold stays open. The licence and gate parts were met on 2026-12-04; at promotion, re-check that the gate still asks only for an institutional e-mail and intended use and that the card still tags MIT, and name the manual gate in the status.",
+    "finding_2026_12_30": "GitHub README/LICENSE and HEAD live-checked on 2026-12-30 (unchanged); Zenodo API timed out during check (partially verified). Keep HOLD.",
+    "checked_sources": [
+      "https://doi.org/10.64898/2025.12.12.693901",
+      "https://huggingface.co/pabloarozarenad/Vir2vec",
+      "https://github.com/pabloarozarena/Vir2vec",
+      "https://huggingface.co/datasets/pabloarozarenad/vGUE-benchmark"
+    ]
+  },
+  {
+    "id": "bfm-fungihelixseek",
+    "name": "FungiHelixSeek",
+    "modality": "dna",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "A primary document (preprint, article or dated technical report) for FungiHelixSeek or the shared HelixSeek architecture appears with a resolvable identifier; a manuscript number or a self-referential citation does not qualify. Review together with PlantHelixSeek (bfm-planthelixseek).",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv/GitHub/HF/Zenodo) on 2026-12-30 found no change satisfying reconsider_when; MAINTENANCE.md scope policy remains unchanged since 2026-07-14 (verified 2026-12-30). Keep HOLD.",
+    "checked_sources": [
+      "https://github.com/zhangtaolab/FungiHelixSeek",
+      "https://huggingface.co/zhangtaolab/FungiHelixSeek",
+      "https://github.com/zhangtaolab/FungiHelixSeek",
+      "https://huggingface.co/zhangtaolab/FungiHelixSeek"
+    ]
+  },
+  {
+    "id": "bfm-sckite",
+    "name": "scKITE",
+    "modality": "singlecell",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "A licence covering the Stage 2 weights is stated in the place a user would look: a model card with a licence field on Baojiecau/scKITE, or an explicit weight-terms statement in the GitHub README that replaces the current exclusion. The repository's own roadmap items are the natural trigger - publication of the Stage 1 checkpoint with a complete artifact manifest, and documentation of third-party code, dataset and resource licences - and the three companion dataset repositories should get cards at the same time.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2609.14970",
+      "https://github.com/BaoJiee/scKITE",
+      "https://huggingface.co/Baojiecau/scKITE",
+      "https://arxiv.org/abs/2609.14970"
+    ]
+  },
+  {
+    "id": "bfm-omnitcr",
+    "name": "OmniTCR",
+    "modality": "protein",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "A licence covering both the inference code and the published checkpoints appears in the two places a user would look: a LICENSE file in GuoBioinfoLab/OmniTCR (so the repository licence field stops being null) and a licence field in the loveCloud/OmniTCR card that replaces the current '[Add the model-weight license ...]' placeholder. The README's own pending items - the final citation and the Zenodo DOI - and a card that finally cites the 2026-09-13 preprint would be the accompanying signals.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://doi.org/10.64898/2026.09.10.750588",
+      "https://github.com/GuoBioinfoLab/OmniTCR",
+      "https://huggingface.co/loveCloud/OmniTCR",
+      "https://api.biorxiv.org/details/biorxiv/10.64898/2026.09.10.750588"
+    ]
+  },
+  {
+    "id": "bfm-mitospace",
+    "name": "MitoSpace (MitoSpace4D)",
+    "modality": "spatial",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The weights are re-released under the final post-publication terms the Review License promises - a licence or licence_name on schoeneberglab/mitospace that is not review-license-uc-regents-2026, ungated or gated under terms that permit research reuse, or an equivalent grant in the repository LICENSE - so that a reusable access route exists; and curators decide whether an organelle-level live-cell imaging encoder belongs in the spatial modality. A documented inference or download route on mitospace.ai with stated terms would also count for the access clause.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://doi.org/10.1016/j.cell.2026.08.028",
+      "https://github.com/schoeneberglab/MitoSpace4D",
+      "https://huggingface.co/schoeneberglab/mitospace",
+      "https://mitospace.ai/"
+    ]
+  },
+  {
+    "id": "bfm-sincaa",
+    "name": "SinCAA",
+    "modality": "molecule",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The repository adds a licence covering the code and the committed pretrained weights, or the authors state weight terms elsewhere (note for the next reviewer: the repository has not been touched since 2026-02-22 and the LICENSE entry in the README's structure diagram has never existed in the tree, so re-check the tree rather than the README).",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://doi.org/10.1002/advs.77511",
+      "https://github.com/Zoesgithub/SinCAA",
+      "https://api.crossref.org/works/10.1002/advs.77511",
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1002/advs.77511%22&format=json&resultType=lite"
+    ]
+  },
+  {
+    "id": "bfm-focus-3d",
+    "name": "FOCUS-3D",
+    "modality": "spatial",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Curators confirm that generalist pretrained cell-segmentation models qualify, as for the displayed bfm-cellsam. The weight-terms half of the original condition is satisfied: the public model card states Apache License 2.0 for the weights, with the files behind a login-and-accept gate.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv/GitHub/HF/Zenodo) on 2026-12-30 found no change satisfying reconsider_when; MAINTENANCE.md scope policy remains unchanged since 2026-07-14 (verified 2026-12-30). Keep HOLD.",
+    "checked_sources": [
+      "https://api.biorxiv.org/details/biorxiv/10.64898/2026.08.25.746907",
+      "https://github.com/yu-lab-vt/FOCUS-3D",
+      "https://huggingface.co/Qinghua-thu/FOCUS-3D",
+      "https://api.biorxiv.org/details/biorxiv/10.64898/2026.08.25.746907"
+    ]
+  },
+  {
+    "id": "bfm-rose",
+    "name": "ROSE (1H NMR)",
+    "modality": "molecule",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Curators decide whether small-molecule analytical-spectroscopy encoders (NMR, IR) belong in the molecule modality, now that DreaMS (MS/MS) is displayed; decide this record together with the UltraIR lead, whose released downstream heads are mostly non-biological.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv/GitHub/HF/Zenodo) on 2026-12-30 found no change satisfying reconsider_when; MAINTENANCE.md scope policy remains unchanged since 2026-07-14 (verified 2026-12-30). Keep HOLD.",
+    "checked_sources": [
+      "https://doi.org/10.26434/chemrxiv.15007823/v1",
+      "https://github.com/romboai/rose-1h-nmr",
+      "https://huggingface.co/romboai/rose-1h-nmr",
+      "https://api.crossref.org/works/10.26434/chemrxiv.15007823/v1"
+    ]
+  },
+  {
+    "id": "bfm-chemeleon-rxn",
+    "name": "CheMeleon-Rxn",
+    "modality": "molecule",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The official MSD repository (MSDLLCpapers/chemeleon-rxn) links the released checkpoint, or an MSD-controlled hub repository or release publishes the paper's own pretrained weights, so the distributed artifact is traceable to the paper's training run and not only to the first author's independent MIT re-training.",
+    "finding_2026_12_30": "GitHub README/LICENSE and HEAD live-checked on 2026-12-30 (unchanged); Zenodo API timed out during check (partially verified). Keep HOLD.",
+    "checked_sources": [
+      "https://doi.org/10.26434/chemrxiv.15008692/v1",
+      "https://github.com/MSDLLCpapers/chemeleon-rxn",
+      "https://huggingface.co/akshatzalte/chemeleon-rxn",
+      "https://zenodo.org/records/23923146"
+    ]
+  },
+  {
+    "id": "bfm-motif-x",
+    "name": "MoTIF-X",
+    "modality": "molecule",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "A licence covering both the code and the v1.0.0 pretrained assets is added to the repository, the release notes, or an official deposit of those assets (Hugging Face or Zenodo).",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2609.37384",
+      "https://github.com/Bin-Chen-Lab/Motif-X",
+      "https://export.arxiv.org/api/query?id_list=2609.37384",
+      "https://arxiv.org/html/2609.37384v1"
+    ]
+  },
+  {
+    "id": "bfm-cagenmol-2",
+    "name": "CAGenMol-2",
+    "modality": "molecule",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The weight terms are reconciled: the Hugging Face repository states the same terms as LICENSE/license_weights.txt (NVIDIA Open Model License), or adds that licence file, or the authors state the governing weight licence in the paper or in a repository release note.",
+    "finding_2026_12_30": "UPDATED EVIDENCE, blocker unresolved. Repository released v2.1.0 (2026-12-28) and arXiv updated to 2609.34301v4 (2026-12-21). However, HF lyt12/CAGenMol-2 is unchanged since 2026-07-10 and still declares 'license: apache-2.0' in YAML front matter, conflicting with repo LICENSE/license_weights.txt (NVIDIA Open Model License Agreement), and arXiv v4 HTML contains zero mention of NVIDIA/Apache weight terms or Hugging Face. Keep HOLD.",
+    "checked_sources": [
+      "https://github.com/Lee612-1/CAGenMol-2/releases.atom",
+      "https://raw.githubusercontent.com/Lee612-1/CAGenMol-2/main/README.md",
+      "https://raw.githubusercontent.com/Lee612-1/CAGenMol-2/main/LICENSE/license_weights.txt",
+      "https://huggingface.co/api/models/lyt12/CAGenMol-2",
+      "https://huggingface.co/lyt12/CAGenMol-2/raw/main/README.md",
+      "https://arxiv.org/html/2609.34301v4"
+    ]
+  },
+  {
+    "id": "bfm-hifi-mol",
+    "name": "HiFi-Mol",
+    "modality": "molecule",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Fingerprint-encoder weights are released, or the repository or Zenodo record adds a pipeline that computes contextualised fingerprints for arbitrary new molecules rather than only the precomputed benchmark embeddings.",
+    "finding_2026_12_30": "GitHub README/LICENSE and HEAD live-checked on 2026-12-30 (unchanged); Zenodo API timed out during check (partially verified). Keep HOLD.",
+    "checked_sources": [
+      "https://doi.org/10.1145/3799682.3840948",
+      "https://arxiv.org/abs/2609.15611",
+      "https://github.com/knhc1234/HiFi-Mol",
+      "https://zenodo.org/records/20044253"
+    ]
+  },
+  {
+    "id": "bfm-scfoundry",
+    "name": "scFoundry",
+    "modality": "platform",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Svvord/scFoundry adds a licence file (or a PyPI release declares licence metadata) matching the preprint's MIT statement. Then confirm the wrapped-model terms and promote. The scFoundation checkpoint route is already non-commercial, so noncommercial stays true, as in bfm-scunify.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://www.biorxiv.org/content/10.64898/2026.01.06.698060v2",
+      "https://github.com/Svvord/scFoundry",
+      "https://pypi.org/project/scfoundry/",
+      "https://www.biorxiv.org/content/10.64898/2026.01.06.698060v2"
+    ]
+  },
+  {
+    "id": "bfm-iona",
+    "name": "Iona",
+    "modality": "protein",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The Iona paper becomes attributable: the ICLR 2027 submission (OpenReview zNQW5l7c8z) is de-anonymised, or a named-author preprint or technical report appears, and the paper or the model cards link the Gaolaboratory checkpoints. Then confirm the Apache-2.0 card terms (iona-denovo-76m declares none) and choose which variants to catalogue.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://openreview.net/forum?id=zNQW5l7c8z",
+      "https://huggingface.co/Gaolaboratory/iona-base-400m",
+      "https://huggingface.co/Gaolaboratory/iona-base-400m",
+      "https://huggingface.co/api/models?author=Gaolaboratory&limit=100&full=true"
+    ]
+  },
+  {
+    "id": "bfm-rnaseek",
+    "name": "RNASeek",
+    "modality": "rna",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "A licence is declared for RNASeek's own checkpoints and code: a root LICENSE or card license field on JoyXiangLab/rnaseek-full. A LICENSE in a GitHub code repository alone covers code, not weights. Then decide which checkpoint is catalogued as the pretrained artifact. The archive has no pretraining-only language-model checkpoint: RNASeek-lm-pretrained is byte-identical to a ribozyme GRPO checkpoint, and RNASeek-regression-pretrained is the shared regression initialization.",
+    "finding_2026_12_30": "Checked 2026-12-30: HF JoyXiangLab/rnaseek-full unchanged since 2026-10-12 (lic=None, no root LICENSE). Keep HOLD.",
+    "checked_sources": [
+      "https://huggingface.co/api/models/JoyXiangLab/rnaseek-full"
+    ]
+  },
+  {
+    "id": "bfm-virtual-cell-challenge-2",
+    "name": "Virtual Cell Challenge (residual)",
+    "modality": "benchmark",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Arc publicly releases the 2026 edition data (control and held-out perturbation profiles for the validation and test cell lines) with an explicit licence, for example in the Arc Virtual Cell Atlas as it did for the 2025 data, verifiable without registration. Then update the status of bfm-virtual-cell-challenge; no separate record is needed.",
+    "finding_2026_12_30": "Checked 2026-12-30: no post-challenge 2026 dataset release with an explicit licence found via site or web search. Keep HOLD.",
+    "checked_sources": [
+      "https://virtualcellchallenge.org/",
+      "https://raw.githubusercontent.com/ArcInstitute/cell-eval/main/LICENSE"
+    ]
+  },
+  {
+    "id": "bfm-scvi-hub",
+    "name": "scvi-hub",
+    "modality": "platform",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The curator decides whether hubs serving pretrained task-defined reference models (not foundation models) belong in the platform modality (same question the Kipoi rejection raised).",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv/GitHub/HF/Zenodo) on 2026-12-30 found no change satisfying reconsider_when; MAINTENANCE.md scope policy remains unchanged since 2026-07-14 (verified 2026-12-30). Keep HOLD.",
+    "checked_sources": [
+      "https://doi.org/10.1038/s41592-025-02799-9",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12446071/",
+      "https://doi.org/10.1101/2024.03.01.582887",
+      "https://github.com/scverse/scvi-tools"
+    ]
+  },
+  {
+    "id": "bfm-carbon-x",
+    "name": "Carbon-X",
+    "modality": "dna",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "A Carbon-X preprint or technical report appears, and its relation to bfm-carbon is settled (separate multimodal record with a family note, or an alias).",
+    "finding_2026_12_30": "Checked 2026-12-30: HuggingFaceBio/Carbon-X-Release Space README still states 'Draft of the Carbon release blog post. Highlighted values are placeholders.' No Carbon-X paper or finished technical report found. Keep HOLD.",
+    "checked_sources": [
+      "https://huggingface.co/spaces/HuggingFaceBio/Carbon-X-Release/raw/main/README.md",
+      "https://huggingface.co/HuggingFaceBio/Carbon-X/raw/main/README.md"
+    ]
+  },
+  {
+    "id": "bfm-vermeer",
+    "name": "Vermeer",
+    "modality": "spatial",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "All released checkpoints carry a model card and licence (5 of 6 currently state none), and a paper or report establishes scope beyond a single virtual-staining task.",
+    "finding_2026_12_30": "UPDATED EVIDENCE, blocker unresolved. README updated 2026-12-22, but only microsoft/vermeer-B has a model card and MIT licence; vermeer-L, vermeer-L-CA, and vermeer-L-esm6B-multiscale still have cardData=None and no README/licence (unchanged since 2026-11-30). Keep HOLD.",
+    "checked_sources": [
+      "https://github.com/microsoft/Vermeer/commits.atom",
+      "https://raw.githubusercontent.com/microsoft/Vermeer/main/README.md",
+      "https://huggingface.co/api/models/microsoft/vermeer-B",
+      "https://huggingface.co/api/models/microsoft/vermeer-L-CA",
+      "https://huggingface.co/api/models/microsoft/vermeer-L-esm6B-multiscale",
+      "https://huggingface.co/api/models/microsoft/vermeer-L"
+    ]
+  },
+  {
+    "id": "bfm-rumifold",
+    "name": "RumiFold",
+    "modality": "multimodal",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The curator rules whether LoRA or delta checkpoints over a third-party general-purpose LLM count as reusable foundation models (decides Chain of Structures, Calpha and RumiFold together), or a standalone checkpoint is released.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv/GitHub/HF/Zenodo) on 2026-12-30 found no change satisfying reconsider_when; MAINTENANCE.md scope policy remains unchanged since 2026-07-14 (verified 2026-12-30). Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2611.29444",
+      "https://rumifold.baulab.info",
+      "https://github.com/kevinlu4588/RumiFold",
+      "https://huggingface.co/RumiFold/RumiFold_Models"
+    ]
+  },
+  {
+    "id": "bfm-cellgemma",
+    "name": "CellGemma",
+    "modality": "singlecell",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The curator records the pending rule on perturbation-response-only predictors (same question as the UPM and PIE leads); if they qualify, accept as drafted.",
+    "finding_2026_12_30": "UPDATED EVIDENCE, scope blocker unchanged. Primary bioRxiv preprint posted 2026-12-07 (DOI 10.64898/2026.12.02.770332, 'Predicting Transcriptional Responses to Diverse Perturbations with CellGemma'); independent critique posted 2026-12-08 (arXiv:2612.44078v1, 'CellGemma-E4B degrades its baseline input on cross-cell drug responses'). Curator policy ruling on perturbation-response-only predictors still pending. Keep HOLD.",
+    "checked_sources": [
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.64898/2026.12.02.770332%22&format=json&resultType=core",
+      "https://arxiv.org/abs/2612.44078"
+    ]
+  },
+  {
+    "id": "bfm-autoencodix",
+    "name": "AUTOENCODIX",
+    "modality": "platform",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The curator decides whether an autoencoder framework with a hub of small pretrained single-cell autoencoders belongs under platform, and the licences of all 8 organisation datasets are settled (some are CC-BY-NC or unknown).",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://www.biorxiv.org/content/10.64898/2026.11.26.769509v1",
+      "https://doi.org/10.1038/s43588-025-00916-4",
+      "https://github.com/jan-forest/autoencodix_package",
+      "https://jan-forest.github.io/autoencodix_package/"
+    ]
+  },
+  {
+    "id": "bfm-subcellpert",
+    "name": "SubcellPert",
+    "modality": "benchmark",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The Hugging Face data snapshot (king159/SubcellPert) or the repository states a licence for the redistributed data and lists the source terms of the 14 datasets.",
+    "finding_2026_12_30": "Checked 2026-12-30: HF king159/SubcellPert unchanged since 2026-10-19 (lic=None, no dataset licence). Keep HOLD.",
+    "checked_sources": [
+      "https://huggingface.co/api/datasets/king159/SubcellPert",
+      "https://raw.githubusercontent.com/king159/SubcellPert/main/LICENSE"
+    ]
+  },
+  {
+    "id": "bfm-cellplex",
+    "name": "CellPlex",
+    "modality": "benchmark",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "A licence file is added to zjgao02/CellPlex covering the code, splits and panels (then spot-check the per-cohort source terms listed in data/README.md at the source releases).",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2611.02506",
+      "https://github.com/zjgao02/CellPlex",
+      "https://huggingface.co/gaozijun/CellPlex",
+      "https://arxiv.org/abs/2611.02506"
+    ]
+  },
+  {
+    "id": "bfm-pathlang",
+    "name": "PathLang",
+    "modality": "benchmark",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "A named, attributable public repository (and dataset, if separate) replaces the anonymous mirror and states a licence for the prompt corpus, candidate pools, embeddings and evaluation code.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2610.11329",
+      "https://anonymous.4open.science/r/PathLang",
+      "https://arxiv.org/abs/2610.11329",
+      "https://anonymous.4open.science/r/PathLang"
+    ]
+  },
+  {
+    "id": "bfm-primo",
+    "name": "PRIMO",
+    "modality": "benchmark",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "A readable primary paper or technical report describing PRIMO itself (tasks, cohorts, protocol, maintainers) is public, or the OpenReview paper linked from the Space is read and shown to describe PRIMO, or the curator decides that a leaderboard documented only by its repository, Space and website may be listed without a paper.",
+    "finding_2026_12_30": "UPDATED EVIDENCE, blocker unresolved. PRIMOmics/primo-eval released v0.1.9 (2026-12-14, PyPI primomics 0.1.9, Apache-2.0) with leaderboard fixes on 2026-12-22. The linked OpenReview submission (id=v2SA8gHwqo, titled 'Toward a Shared Objective for Omics Foundation Models: The PRIMO Benchmark' per search snippet) still returns HTTP 403/bot challenge to automated fetches and API queries, so primary paper text remains unreadable without browser/manual access. Keep HOLD.",
+    "checked_sources": [
+      "https://github.com/PRIMOmics/primo-eval/releases.atom",
+      "https://pypi.org/pypi/primomics/json",
+      "https://primomics.org/",
+      "https://huggingface.co/spaces/PRIMOmics/primo-eval/raw/main/README.md",
+      "https://openreview.net/pdf?id=v2SA8gHwqo"
+    ]
+  },
+  {
+    "id": "bfm-virogym",
+    "name": "ViroGym",
+    "modality": "benchmark",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "A licence is added to GSK-AI/viroGym covering the processed benchmark tables and scripts, with explicit terms for the redistributed GISAID-derived aggregate tables (or the curator accepts the record with 'no licence' wording because the paper now names the repository).",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2603.06740",
+      "https://github.com/GSK-AI/viroGym",
+      "https://arxiv.org/abs/2603.06740",
+      "https://arxiv.org/html/2603.06740v3"
+    ]
+  },
+  {
+    "id": "bfm-cellbridge",
+    "name": "CellBridge",
+    "modality": "spatial",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The curator decides whether a cross-modal LoRA adapter of an indexed pathology FM (bfm-uni-uni2-h), evaluated on one task family, counts as a separate reusable model; AND either the authors reconcile the Apache-2.0 adapter tag with the UNI2-h CC BY-NC-ND 4.0 derivative terms or the curator accepts a record that states the non-commercial constraint as binding; preferably the full text is read to confirm the 16M-cell pretraining and conformal coverage claims.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://doi.org/10.64898/2026.10.20.760347",
+      "https://github.com/Lotfollahi-lab/cellbridge",
+      "https://huggingface.co/ogutsevda/cellbridge",
+      "https://api.biorxiv.org/details/biorxiv/10.64898/2026.10.20.760347"
+    ]
+  },
+  {
+    "id": "bfm-psichic",
+    "name": "PSICHIC+",
+    "modality": "complex",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "All three must hold: (a) a readable code/data availability statement in the preprint, its next version or a journal article names github.com/huankoh/psichic_plus (retry the bioRxiv full text / JATS XML, or Europe PMC once the full text is deposited); (b) the repository states explicit terms for the distributed PSICHIC+ checkpoint and removes the LICENSE / sub-README contradiction, or publishes the weights on a model hub with a licence field; (c) the curator settles whether a sequence-only bioactivity/affinity foundation model is in scope, which would also settle held bfm-aqaffinity.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://doi.org/10.64898/2026.10.26.762100",
+      "https://github.com/huankoh/psichic_plus",
+      "https://api.biorxiv.org/details/biorxiv/10.64898/2026.10.26.762100",
+      "https://doi.org/10.64898/2026.10.26.762100"
+    ]
+  },
+  {
+    "id": "bfm-glycoweave",
+    "name": "GlycoWeave",
+    "modality": "complex",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Either (a) a code repository or weight release for GlycoWeave appears with explicit licence terms, or (b) the web application publishes terms of use / a licence and a documented access route (re-check the bundle and any added terms page); in both cases the curator must also confirm that a protein-glycan co-folding model counts as in scope, since no structural-model exception is written in MAINTENANCE.md.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2610.37410",
+      "https://cadd.zju.edu.cn/glycoweave/",
+      "https://arxiv.org/abs/2610.37410",
+      "https://export.arxiv.org/api/query?id_list=2610.37410"
+    ]
+  },
+  {
+    "id": "bfm-hevo",
+    "name": "hEVO",
+    "modality": "dna",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "MulinLab opens the hEVO checkpoints beyond peer review (ungated, or a self-service gate anyone can pass) and states a licence for the weights - re-check the two Hugging Face model APIs for gated status and a licence field, and the GitHub README for the replaced 'weight license has not yet been confirmed' line; a journal version with a data-availability statement would also settle the paper-to-artifact link.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://www.biorxiv.org/content/10.64898/2026.10.19.760276v1.full",
+      "https://github.com/mulinlab/hEVO",
+      "https://huggingface.co/MulinLab/hEVO-base-o",
+      "https://huggingface.co/MulinLab/hEVO-large-o"
+    ],
+    "cross_lane_note_fm_evidence_seq": "MATCHES EXISTING RESERVED HOLD ID `bfm-hevo` in `records_under_review.json` (Lane B owns HOLD register). Re-checked on 2026-12-30 after bioRxiv update (2026-12-08): all three MulinLab HF repos remain manually gated (gated=manual) with license=None and unreadable model cards; blocker unchanged — KEEP_HOLD under `bfm-hevo`."
+  },
+  {
+    "id": "bfm-aintibody-challenge",
+    "name": "AIntibody challenge",
+    "modality": "benchmark",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The organisers publish the challenge datasets with an evaluation protocol as a citable hosted release (repository, Zenodo or figshare record, or a standing leaderboard) rather than only article supplementary files, or a further AIntibody round establishes a reusable protocol; alternatively the curator decides that a concluded one-off challenge with fully open supplementary data belongs in the benchmark modality (precedent: bfm-virtual-cell-challenge).",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv/GitHub/HF/Zenodo) on 2026-12-30 found no change satisfying reconsider_when; MAINTENANCE.md scope policy remains unchanged since 2026-07-14 (verified 2026-12-30). Keep HOLD.",
+    "checked_sources": [
+      "https://www.nature.com/articles/s41587-026-03238-6",
+      "https://github.com/AurekaBio/Aureka-AIntibody-Challenges",
+      "https://github.com/Wang-lab-UCSD/aintibody_competition_code",
+      "https://github.com/XenInc/Xencor-AIntibody-Challenges"
+    ]
+  },
+  {
+    "id": "bfm-barcodemae",
+    "name": "BarcodeMAE+",
+    "modality": "dna",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Curators decide whether DNA-barcode encoders for specimen identification and species clustering (the BarcodeBERT/BarcodeMAE/BarcodeMamba family) belong in the dna modality. The closest displayed precedent is DNABERT-S (bfm-dnabert-s; species clustering and classification; admitted 2026-11-06 with a borderline-scope note). If yes, re-check the Drive folder and the README paper link, then promote with the no-weight-licence caveat.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv/GitHub/HF/Zenodo) on 2026-12-30 found no change satisfying reconsider_when; MAINTENANCE.md scope policy remains unchanged since 2026-07-14 (verified 2026-12-30). Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2609.35877",
+      "https://github.com/bioscan-ml/BarcodeMAE-plus",
+      "https://drive.google.com/drive/folders/1MlclOKRBw9m3TPZVg_iSGMpzOse90-3P?usp=sharing",
+      "https://arxiv.org/abs/2609.35877"
+    ]
+  },
+  {
+    "id": "bfm-bioreason-pro-2",
+    "name": "BioReason-Pro 2",
+    "modality": "multimodal",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The promised BioReason-Pro 2 paper or technical report appears (the model card says it will link it) AND the curator decides the record shape: promote as its own record, or fold it into displayed bfm-bioreason-pro as a version/alias note with the NVIDIA repositories and OpenMDW-1.1 terms. Terms and artifacts need no further checking: nvidia/BioReason-Pro-2-9B-SFT and -RL are ungated OpenMDW-1.1, code MIT, corpus CC BY 4.0 (verified 2026-12-04).",
+    "finding_2026_12_30": "UPDATED EVIDENCE, blockers unchanged. Commit 2026-12-07 updated Goodfire blog citation only; README still displays 'Paper: Coming Soon' badge and curator record-shape decision vs bfm-bioreason-pro remains open. Keep HOLD.",
+    "checked_sources": [
+      "https://github.com/NVIDIA-BioNeMo/BioReason-Pro-2/commits.atom",
+      "https://raw.githubusercontent.com/NVIDIA-BioNeMo/BioReason-Pro-2/main/README.md"
+    ]
+  },
+  {
+    "id": "bfm-ofantibody",
+    "name": "OFAntibody",
+    "modality": "protein",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "OFAntibody checkpoint weights are published at a public, author-controlled locator with readable terms - an oteam (or OFoldX) Hugging Face repository, a release asset, or a documented download - replacing the 'authorized checkpoint' gate and the card's ban on publishing converted parameters. If instead only an application or request route appears, record its exact terms; a converted third-party upload does not qualify.",
+    "finding_2026_12_30": "UPDATED EVIDENCE, weights still withheld. OTeam-AI4S/OFoldX active through 2026-12-29, but HF oteam/ofantibody still returns HTTP 401 and card retains explicit ban on uploading converted weights. Keep HOLD.",
+    "checked_sources": [
+      "https://github.com/OTeam-AI4S/OFoldX/commits.atom",
+      "https://raw.githubusercontent.com/OTeam-AI4S/OFoldX/main/ofoldx/models/ofantibody/README.md",
+      "https://huggingface.co/api/models/oteam/ofantibody"
+    ]
+  },
+  {
+    "id": "bfm-venusgenome",
+    "name": "VenusGenome",
+    "modality": "dna",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The paper (a new version or the published article) or an official Venus/AI4Protein page names the Hugging Face checkpoints, the inference repository becomes public with a code licence, and a weight licence is declared on the model cards.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2611.05405",
+      "https://huggingface.co/z-liang/VenusGenome-1.05B",
+      "https://huggingface.co/z-liang/VenusGenome-512M",
+      "https://huggingface.co/z-liang/VenusGenome-85M"
+    ]
+  },
+  {
+    "id": "bfm-gengram",
+    "name": "Gengram",
+    "modality": "dna",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The curator decides whether Gengram-10B is a Genos-family variant (alias or update of bfm-genos) or a separate record, and the authors document a loading route for inference or embedding extraction (for example a converted Hugging Face checkpoint or an inference script) beyond the Megatron pre-training checkpoints.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://doi.org/10.18653/2026.emnlp-main.1464",
+      "https://arxiv.org/abs/2601.22203",
+      "https://github.com/zhejianglab/Gengram",
+      "https://huggingface.co/ZhejiangLab/Gengram"
+    ]
+  },
+  {
+    "id": "bfm-pie",
+    "name": "PIE (Arc Institute)",
+    "modality": "singlecell",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The curator rules whether a perturbation-effect predictor whose released checkpoints are per-experiment benchmark runs meets the 'pretrained, reusable, broader than one task' test (STATE is the nearest displayed precedent), or Arc releases a single general pretrained PIE checkpoint not tied to one benchmark split.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv/GitHub/HF/Zenodo) on 2026-12-30 found no change satisfying reconsider_when; MAINTENANCE.md scope policy remains unchanged since 2026-07-14 (verified 2026-12-30). Keep HOLD.",
+    "checked_sources": [
+      "https://doi.org/10.64898/2026.10.02.756297",
+      "https://github.com/ArcInstitute/pie",
+      "https://huggingface.co/collections/arcinstitute/pie",
+      "https://pypi.org/project/arc-pie/"
+    ]
+  },
+  {
+    "id": "bfm-zao",
+    "name": "ZAO",
+    "modality": "molecule",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "A primary paper, preprint or vendor technical report describing the architecture, pretraining corpus and evaluation becomes citable, and the licence position is re-read (whether SG-TVAR-1.0 still limits use to technical verification and academic research behind a gated download).",
+    "finding_2026_12_30": "UPDATED EVIDENCE, blockers unchanged. Minor spelling commit on 2026-12-10 and HF touch 2026-12-07; still no primary paper or vendor technical report, and weights remain auto-gated under SG-TVAR-1.0. Keep HOLD.",
+    "checked_sources": [
+      "https://github.com/syntheticgestalt/zao/commits.atom",
+      "https://raw.githubusercontent.com/syntheticgestalt/zao/main/README.md",
+      "https://huggingface.co/api/models/syntheticgestalt/zao"
+    ]
+  },
+  {
+    "id": "bfm-s23d",
+    "name": "S23D",
+    "modality": "molecule",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The curator decides whether conformer-generation-only models belong in the molecule modality (the catalog already displays Megalodon and ShEPhERD-2 there). If yes, promote on this evidence after re-reading the two Hugging Face cards and the IBM/S23D licence; if no, reject, since MAINTENANCE.md grants no structural- or conformer-generation exception.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv/GitHub/HF/Zenodo) on 2026-12-30 found no change satisfying reconsider_when; MAINTENANCE.md scope policy remains unchanged since 2026-07-14 (verified 2026-12-30). Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2506.19834",
+      "https://github.com/IBM/S23D",
+      "https://huggingface.co/ibm-research/S23D.8m.v1",
+      "https://huggingface.co/ibm-research/S23D.25m.v1"
+    ]
+  },
+  {
+    "id": "bfm-amaro-v2",
+    "name": "AMARO v2",
+    "modality": "molecule",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The AMARO2 card (or the code repository) states a licence covering the v2 checkpoints, and the card stops contradicting its own file listing by confirming the release; then re-read the card, the licence and the preprint and confirm the modality (molecule versus complex).",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2610.37606",
+      "https://github.com/compsciencelab/amaro",
+      "https://huggingface.co/compsciencelab/AMARO2",
+      "https://arxiv.org/abs/2610.37606"
+    ]
+  },
+  {
+    "id": "bfm-trion-1",
+    "name": "Trion-1",
+    "modality": "multimodal",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "An official repository, model hub entry or documented access route for Trion-1 appears from the authors (Tsinghua GenSI/AIR, Shanghai AI Laboratory), or a later arXiv version adds a code and weights statement. Then verify the licence of code and weights separately, and the terms of the Qwen3-4B base and the DPLM-2 structure tokenizer.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2610.31215",
+      "https://arxiv.org/abs/2610.31215",
+      "https://arxiv.org/html/2610.31215v1"
+    ]
+  },
+  {
+    "id": "bfm-mutual",
+    "name": "MUTUAL",
+    "modality": "singlecell",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Code or weights for MUTUAL are released with readable terms, or a revised preprint names a repository or access route. Then check whether use requires scFoundation weights under its non-commercial model licence (set noncommercial accordingly) and the EpiAgent terms.",
+    "finding_2026_12_30": "Checked 2026-12-30 via Europe PMC (no Dec 2026 journal version or linked repo); bioRxiv full text restricted (HTTP 403). Keep HOLD.",
+    "checked_sources": [
+      "https://doi.org/10.64898/2026.10.28.762297"
+    ]
+  },
+  {
+    "id": "bfm-biobridge-2",
+    "name": "BioBridge (protein-LLM, Wang et al. 2025)",
+    "modality": "multimodal",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The authors document which released Hugging Face components make up the BIBM 2025 model (LLM checkpoint plus stage-2 projector) and give an inference route; a licence for the GitHub code would also remove the all-rights-reserved caveat. Then admit it under a curator-assigned disambiguated name and add a disambiguating note to bfm-biobridge.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://doi.org/10.1109/bibm66473.2025.11356714",
+      "https://arxiv.org/abs/2602.17680",
+      "https://github.com/Yuccaaa/biobridge",
+      "https://huggingface.co/yuccaaa/biobridge"
+    ]
+  },
+  {
+    "id": "bfm-chain-of-structures",
+    "name": "Chain of Structures (COS)",
+    "modality": "protein",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Scinetics adds a licence to the code repository and a documented load/inference route for the delta checkpoint (or releases a standalone pretrained model), and the curator rules whether a delta over unmodified third-party base models counts as a reusable foundation model rather than a design pipeline; a journal or conference version, or evaluation beyond enzyme design, would also settle the breadth question.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://www.biorxiv.org/content/10.64898/2026.10.09.758133v2",
+      "https://github.com/Scinetics-ai/chain-of-structures",
+      "https://huggingface.co/Scinetics-ai/chain-of-structures",
+      "https://api.biorxiv.org/details/biorxiv/10.64898/2026.10.09.758133"
+    ]
+  },
+  {
+    "id": "bfm-dplm-3",
+    "name": "DPLM (dynamics-aware protein language model)",
+    "modality": "protein",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The authors state licence terms for the Hugging Face weights, the fitted task head and the processed ATLAS data (a card licence field or a LICENSE file in those repositories), which is the only blocker left; the scope question is answered by the S-PLM precedent and the documented 1280-d embedding route. Re-check the hub file listings and the ATLAS source terms at the same time, and resolve the name clash with bfm-dplm before display.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://www.biorxiv.org/content/10.64898/2026.04.29.721692v2",
+      "https://github.com/yuexujiang/DPLM_release",
+      "https://huggingface.co/Yuexuhug/DPLM",
+      "https://huggingface.co/datasets/Yuexuhug/DPLM"
+    ]
+  },
+  {
+    "id": "bfm-cradle-1",
+    "name": "CRADLE-1",
+    "modality": "platform",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The curator rules whether a lab-in-the-loop commercial protein-engineering service with no released model belongs as a platform record on the OpenProtein.AI pattern, and Cradle makes platform terms or pricing readable without an account (or releases a model, weights or self-serve access). A journal version and a re-read of the v3 availability and competing-interest statements should be done at the same time.",
+    "finding_2026_12_30": "Checked 2026-12-30: https://www.cradle.bio/ returns HTTP 200; curator platform-scope ruling and public pricing/terms remain unchanged. Keep HOLD.",
+    "checked_sources": [
+      "https://www.cradle.bio/"
+    ]
+  },
+  {
+    "id": "bfm-mdrnacat",
+    "name": "mdRNAcat",
+    "modality": "benchmark",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The curator explicitly decides that molecular-dynamics training corpora for ML potentials/coarse-grained models fall under the benchmark routing (and applies it consistently, e.g. to ATLAS/mdCATH-type resources), or the authors release defined splits, an evaluation protocol or results for biological foundation models on mdRNAcat.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2610.35204",
+      "https://huggingface.co/datasets/HelmholtzAI-FZJ/mdRNAcat",
+      "https://doi.org/10.57967/hf/11233",
+      "https://github.com/SDLAML/mdRNAcat"
+    ]
+  },
+  {
+    "id": "bfm-upm",
+    "name": "UPM",
+    "modality": "singlecell",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The curator records whether perturbation-response-only virtual-cell predictors, with no separately reusable cell embedding or generative cell model, count as broader than one task; the same ruling governs the held PIE record and the October rejections of VCLMU and PerturbLDM. If they qualify, refresh the preprint version and the hub listing and promote as drafted, and re-read the card's 'authorized access' sentence, which contradicts the ungated repository.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv/GitHub/HF/Zenodo) on 2026-12-30 found no change satisfying reconsider_when; MAINTENANCE.md scope policy remains unchanged since 2026-07-14 (verified 2026-12-30). Keep HOLD.",
+    "checked_sources": [
+      "https://doi.org/10.64898/2026.10.25.761625",
+      "https://github.com/youlab2025/UPM",
+      "https://huggingface.co/youlab2025/UPM",
+      "https://api.biorxiv.org/details/biorxiv/10.64898/2026.10.25.761625"
+    ]
+  },
+  {
+    "id": "bfm-biomod",
+    "name": "BioMod",
+    "modality": "singlecell",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The ctcatlas/BioMod repository publishes a LICENSE file or licence text behind 'license: other' (its own release checklist lists adding it), or the maintainers state the terms for code, weights and bundled data; then record the exact terms and promote if they permit reuse.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://doi.org/10.64898/2026.10.12.758490",
+      "https://huggingface.co/ctcatlas/BioMod",
+      "https://doi.org/10.64898/2026.10.12.758490",
+      "https://api.biorxiv.org/details/biorxiv/10.64898/2026.10.12.758490"
+    ]
+  },
+  {
+    "id": "bfm-gb-jepa",
+    "name": "GB-JEPA",
+    "modality": "singlecell",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "An official GitHub or hub repository linked from the arXiv record (or owned by the paper's authors) publishes the GB-JEPA checkpoint, graph and vocabulary with stated code and weight licences.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://arxiv.org/abs/2608.05928",
+      "https://arxiv.org/abs/2608.05928",
+      "https://arxiv.org/abs/2608.05928v1",
+      "https://arxiv.org/html/2608.05928"
+    ]
+  },
+  {
+    "id": "bfm-alhena",
+    "name": "ALHENA",
+    "modality": "spatial",
+    "reviewed": "2026-12-30",
+    "check_level": "automated_live_probe",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "Curators decide whether LoRA-adapter releases on an indexed base encoder that add a new training objective and embedding space qualify (contrast the SPECTRA rejection with the DistillPath and XMAG acceptances; decide together with the CellBridge lead), and the UNI2-h licensors' terms are confirmed to permit distributing these adapters, or the record states the binding NC/ND constraint.",
+    "finding_2026_12_30": "Automated primary-source probe (arXiv batch API, GitHub commits.atom / raw.githubusercontent.com README & LICENSE, HF API, Zenodo API) on 2026-12-30 found no post-2026-12-04 release, licence addition, or paper update satisfying reconsider_when. Keep HOLD.",
+    "checked_sources": [
+      "https://doi.org/10.64898/2026.10.20.760439",
+      "https://github.com/prism-oncology/ALHENA",
+      "https://huggingface.co/prism-oncology/ALHENA",
+      "https://doi.org/10.64898/2026.10.20.760439"
+    ]
+  },
+  {
+    "id": "bfm-microclip",
+    "name": "MicroCLIP",
+    "modality": "spatial",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The authors publish the MicroCLIP checkpoint (hub repository or release asset linked from Y2R-mv1p/MicroCLIP or the project page) with a stated weight licence; then record the DFN2B-CLIP (Apple research licence) derivative terms.",
+    "finding_2026_12_30": "Checked 2026-12-30: HF Y2R-mv1p has 0 models; arXiv:2610.17866 still v1; no checkpoint published. Keep HOLD.",
+    "checked_sources": [
+      "https://raw.githubusercontent.com/Y2R-mv1p/MicroCLIP/main/README.md",
+      "https://huggingface.co/api/models?author=Y2R-mv1p&sort=lastModified&direction=-1&limit=10"
+    ]
+  },
+  {
+    "id": "bfm-past",
+    "name": "PAST",
+    "modality": "spatial",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The authors add a LICENSE file to Changchun-Yang/past_sc and state one licence for the released encoders across Hugging Face (AGPL-3.0; Apache-2.0 copy) and Zenodo (CC BY 4.0), and the paper (Cell Systems version) or repository states how the image encoder was initialised. If it is UNI-derived, the curator decides whether to display it with noncommercial=true and the UNI derivative terms named, as done for XMAG and DistillPath.",
+    "finding_2026_12_30": "Checked 2026-12-30: Changchun-Yang/past_sc still has no root LICENSE file (404); HF Boyoungc/PAST unchanged since 2026-10-18; Zenodo 23448720 unchanged since 2026-10-18 (CC BY 4.0); Cell Systems paper published 2026-12-02 (10.1016/j.cels.2026.101786) but code/weight licence conflict remains unresolved. Keep HOLD.",
+    "checked_sources": [
+      "https://raw.githubusercontent.com/Changchun-Yang/past_sc/main/LICENSE",
+      "https://raw.githubusercontent.com/Changchun-Yang/past_sc/main/README.md",
+      "https://huggingface.co/api/models?author=Boyoungc&sort=lastModified&direction=-1&limit=10",
+      "https://zenodo.org/api/records/23448720"
+    ]
+  },
+  {
+    "id": "bfm-stamp",
+    "name": "STAMP (Spatial Transcriptomics-Augmented Multimodal Pathology)",
+    "modality": "spatial",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The authors state licences for the code repository and the hub checkpoint (model card or licence metadata), and say whether the checkpoint contains UNI-derived weights and how UNI's CC BY-NC-ND 4.0 terms apply.",
+    "finding_2026_12_30": "Checked 2026-12-30: Hanminghao/STAMP still has no LICENSE file (404) and minghaofdu/STAMP unchanged since 2026-02-27. Keep HOLD.",
+    "checked_sources": [
+      "https://raw.githubusercontent.com/Hanminghao/STAMP/main/LICENSE",
+      "https://huggingface.co/api/models?author=minghaofdu&sort=lastModified&direction=-1&limit=10"
+    ]
+  },
+  {
+    "id": "bfm-histodiffusion",
+    "name": "HistoDiffusion++",
+    "modality": "spatial",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The authors state the licence that covers the released checkpoints (README, Drive folder or a Hugging Face card) and correct or confirm the repository LICENSE, which is now headed 'PixCell Code Repository' / Stony Brook University.",
+    "finding_2026_12_30": "Checked 2026-12-30: PengJin95/HistoDiffusion_Plusplus root LICENSE still begins 'PixCell Code Repository Copyright (c) 2026 Stony Brook University' and no checkpoint licence reconciliation found. Keep HOLD.",
+    "checked_sources": [
+      "https://raw.githubusercontent.com/PengJin95/HistoDiffusion_Plusplus/main/LICENSE"
+    ]
+  },
+  {
+    "id": "bfm-epic",
+    "name": "EPIC (Eukaryotic Promoter and transcription Initiation prediction Challenge)",
+    "modality": "benchmark",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "After the challenge closes (31 Dec 2026, or any announced extension) and winners are announced: test labels or a post-challenge data release under terms that reconcile the Zenodo CC BY 4.0 label with the data usage agreement, a licence on the scoring code, and a stable evaluation protocol.",
+    "finding_2026_12_30": "Checked 2026-12-30: challenge deadline is 2026-12-31 (1 day after evidence cutoff); Zenodo 22285753 unchanged since 2026-09-03 (CC BY 4.0). Re-check in January 2027 after close and winner/test-label release. Keep HOLD.",
+    "checked_sources": [
+      "https://epic.autosome.org/",
+      "https://zenodo.org/api/records/22285753"
+    ]
+  },
+  {
+    "id": "bfm-crisp",
+    "name": "CRISP",
+    "modality": "spatial",
+    "reviewed": "2026-12-30",
+    "check_level": "deep_live_verified",
+    "recommendation": "KEEP_HOLD",
+    "baseline_reconsider_when": "The maintainer rules on continual-pretraining derivatives of displayed parents (the open rule behind bfm-jepa-dna; bfm-cytoformer, a UNI2-h fine-tune with a recorded upstream-terms conflict, is displayed), and either the authors state weight terms that cover the embedded Virchow2 backbone (terms compatible with CC BY-NC-ND 4.0, or documented Paige permission) or the maintainer accepts the recorded MIT versus CC BY-NC-ND 4.0 conflict with noncommercial=true, as for bfm-cytoformer.",
+    "finding_2026_12_30": "Checked 2026-12-30: HF model and dataset unchanged since 2026-05-13 (auto-gated, MIT vs embedded Virchow2 CC BY-NC-ND 4.0 conflict unresolved; curator derivative ruling pending). Keep HOLD.",
+    "checked_sources": [
+      "https://huggingface.co/api/models/FTZhou/CRISP",
+      "https://huggingface.co/api/datasets/FTZhou/CRISP"
+    ]
+  }
+]
